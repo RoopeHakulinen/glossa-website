@@ -1,0 +1,95 @@
+{
+  "title": "Exámenes de práctica de alemán: Goethe-Zertifikat y TestDaF · Glossa",
+  "description": "Exámenes de práctica con tiempo para el Goethe-Zertifikat del A1 al C2 y el TestDaF, con un curso de alemán en español del A1 al C1. Qué piden y qué no cubren.",
+  "card": { "title": "Goethe y TestDaF (alemán)", "text": "Exámenes de práctica para los seis niveles del Goethe-Zertifikat y para el TestDaF, el examen para estudiar en Alemania." },
+  "eyebrow": "Preparación de exámenes · Alemán",
+  "heading": "Prepárate para el <em>Goethe-Zertifikat</em> y el TestDaF.",
+  "lead": "Exámenes de práctica con tiempo de las pruebas de comprensión lectora, comprensión auditiva y expresión escrita del Goethe-Zertifikat en todos los niveles del A1 al C2 y del TestDaF. Detrás hay un curso de alemán explicado en español, del A1 al C1, para trabajar lo que los exámenes te muestren que te falta.",
+  "fineprint": "El curso de alemán es gratuito. Los exámenes de práctica forman parte de Premium, por 8,99 € al mes o 69,99 € al año. También disponible para angloparlantes y para quienes hablan ruso, finés, ucraniano o turco, con exámenes de práctica del DTZ y de telc además de estos.",
+  "panel": {
+    "label": "Del examen de práctica 1 del Goethe-Zertifikat B1, comprensión lectora",
+    "lang": "de",
+    "title": "Bohrmaschine statt Roman",
+    "text": "Seit dem Frühjahr kann man in der Stadtbücherei einer hessischen Kleinstadt nicht nur Bücher und Filme ausleihen, sondern auch Dinge, die man nur selten braucht: eine Bohrmaschine, ein Zelt, eine Nähmaschine oder einen Beamer für den Filmabend im Garten. Die Idee hatte die Bibliothekarin Sabine Roth.",
+    "question": "In diesem Text geht es darum, dass …",
+    "options": ["eine Bibliothek gebrauchte Geräte verkauft.", "Bürger in der Bibliothek kaputte Geräte reparieren.", "man in einer Bibliothek auch Gegenstände ausleihen kann."]
+  },
+  "sections": [
+    {
+      "type": "table",
+      "eyebrow": "Los exámenes",
+      "heading": "Qué exámenes cubren",
+      "intro": "Hay dos exámenes de práctica para cada uno de siete exámenes: los seis niveles del Goethe-Zertifikat, del Goethe-Institut, y el TestDaF, del TestDaF-Institut. En total son 14, con las instrucciones en español.",
+      "columns": ["Examen", "Qué es", "En los exámenes de práctica de Glossa"],
+      "rows": [
+        ["Goethe-Zertifikat A1 a C2", "Seis niveles, del A1 (<span lang=\"de\">Start Deutsch 1</span>) al C2 (<span lang=\"de\">Großes Deutsches Sprachdiplom</span>). Desde el B1, cuatro módulos (comprensión lectora, comprensión auditiva, expresión escrita y expresión oral) que se hacen y se aprueban por separado.", "Dos exámenes por nivel. Comprensión lectora y auditiva con más o menos la mitad de la extensión, expresión escrita completa, sin expresión oral."],
+        ["TestDaF", "El examen para estudiar en una universidad alemana, que se hace en computadora en un centro examinador. Comprensión lectora, comprensión auditiva, expresión escrita y expresión oral, cada una con su resultado: por debajo de TDN 3, TDN 3, TDN 4 o TDN 5 (B2 a C1), sin resultado global ni aprobado.", "Dos exámenes. Comprensión lectora más corta, cuatro de los siete tipos de tarea de comprensión auditiva, las dos tareas de expresión escrita, sin expresión oral y sin niveles TDN."]
+      ],
+      "note": "Según las descripciones, los reglamentos y los modelos de examen publicados por el Goethe-Institut y el TestDaF-Institut, revisados en octubre de 2026. Consúltalos para conocer el formato vigente antes de tu examen."
+    },
+    {
+      "type": "table",
+      "eyebrow": "Un nivel en detalle",
+      "heading": "Qué pide el Goethe-Zertifikat B1",
+      "intro": "El Goethe-Zertifikat B1 tiene cuatro módulos; cada uno se puede hacer y repetir por separado y tiene su propio certificado. Cada módulo vale 100 puntos y se aprueba con 60. No se permiten diccionarios ni otras ayudas.",
+      "columns": ["Módulo", "Qué haces", "En los exámenes de práctica de Glossa"],
+      "rows": [
+        ["Comprensión lectora <span lang=\"de\">(Lesen)</span>", "5 partes, 30 ítems en 65 minutos: una entrada de blog o un correo, textos de prensa, anuncios que se asignan a situaciones, comentarios de lectores y normas o instrucciones.", "Las cinco partes con más o menos la mitad de los ítems, en 33 minutos."],
+        ["Comprensión auditiva <span lang=\"de\">(Hören)</span>", "4 partes, 30 ítems en unos 40 minutos: textos breves, una visita guiada o una charla, una conversación y un debate radiofónico. Algunas partes se oyen dos veces, otras una.", "Las cuatro partes con más o menos la mitad de los ítems, en 20 minutos."],
+        ["Expresión escrita <span lang=\"de\">(Schreiben)</span>", "3 tareas en 60 minutos: un correo informal (unas 80 palabras), una entrada de foro con tu opinión (unas 80 palabras) y un correo semiformal (unas 40 palabras).", "Las tres tareas y los 60 minutos completos, calificadas por IA."],
+        ["Expresión oral <span lang=\"de\">(Sprechen)</span>", "3 partes en parejas, 15 minutos tras 15 de preparación: planificar algo juntos, presentar un tema y dar una opinión sobre la presentación del otro.", "No incluida. Como cada módulo se aprueba por separado, los otros tres se evalúan igual que en el examen."]
+      ],
+      "note": "Según el reglamento de exámenes y el modelo de examen B1 del Goethe-Institut, revisados en octubre de 2026."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Estudiar en Alemania",
+      "heading": "Qué significan los resultados del TestDaF para la universidad",
+      "intro": "El TestDaF no se aprueba ni se suspende. Cada una de las cuatro secciones recibe su propio resultado, y el certificado no caduca.",
+      "items": [
+        "<b>Cada universidad fija sus requisitos.</b> El más habitual es TDN 4 en las cuatro secciones.",
+        "<b>Una universidad puede aceptar menos o pedir más</b> en una destreza concreta, así que consulta el requisito de la carrera a la que te postulas.",
+        "<b>Los exámenes de práctica del TestDaF de Glossa muestran solo la proporción de puntos.</b> El TestDaF-Institut no publica una forma de convertir puntuaciones de práctica en niveles TDN, así que Glossa no las convierte."
+      ]
+    },
+    {
+      "type": "reasons",
+      "eyebrow": "Qué incluye",
+      "heading": "Exámenes para practicar y un curso para aprender",
+      "items": [
+        { "title": "Dos exámenes de práctica por examen", "text": "14 en total, con el formato de las tareas de cada examen y textos y grabaciones originales: la vida cotidiana y el trabajo en los niveles bajos, y temas académicos en el TestDaF." },
+        { "title": "Expresión escrita calificada por IA", "text": "Una IA califica tus textos, según los criterios del examen cuando el organismo los publica, y te dice qué mejorar. Es una estimación, no la nota de un examinador." },
+        { "title": "Un curso pensado para hispanohablantes", "text": "48 módulos en ocho fases, del A1 al C1, centrados en lo que el alemán tiene de nuevo para un hispanohablante: los casos, el orden de las palabras, las terminaciones del adjetivo, el <span lang=\"de\">Konjunktiv II</span> y la pasiva, para que cada punto débil tenga un módulo al que volver." },
+        { "title": "Correcciones que explican el porqué", "text": "Cada respuesta del curso recibe una explicación y un enlace a la regla gramatical. Cada palabra alemana se puede tocar para ver su género, sus formas, su significado y su audio." }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Límites, sin rodeos",
+      "heading": "En qué se diferencian de los exámenes reales",
+      "items": [
+        "<b>Sin nota ni nivel.</b> Cada examen de práctica muestra la proporción de puntos. Donde el examen se aprueba con el 60 %, aplica esa nota a las partes que tiene, pero no puede decirte qué nota, resultado o nivel TDN obtendrías.",
+        "<b>La comprensión lectora y la auditiva son más cortas</b> que en los exámenes reales del Goethe-Institut y del TestDaF, por lo general con la mitad de los ítems y el tiempo reducido en proporción. Faltan algunos tipos de tarea, como tres de los tipos de comprensión auditiva del TestDaF y la reseña de un libro del Goethe C2.",
+        "<b>No hay prueba oral.</b> Donde la regla de aprobado de un examen incluye la expresión oral, el examen de práctica se evalúa solo con la parte escrita.",
+        "<b>Las grabaciones se pueden repetir, y las leen voces sintéticas,</b> una sola voz con los nombres de los hablantes. Ponla tantas veces como el examen real y luego responde."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Preguntas",
+      "heading": "Preguntas frecuentes",
+      "items": [
+        { "question": "¿Glossa tiene relación con el Goethe-Institut o el TestDaF-Institut?", "answer": "No. Glossa no está afiliada a ninguno de ellos ni cuenta con su respaldo. Los exámenes de práctica siguen sus descripciones y modelos de examen publicados, con contenido original." },
+        { "question": "¿Goethe-Zertifikat o TestDaF?", "answer": "Quien te pide el certificado, sea un empleador, una universidad o una autoridad, decide qué exámenes y niveles acepta, así que consúltalo. El TestDaF está hecho para quienes quieren estudiar en una universidad alemana; el Goethe-Zertifikat certifica un nivel del A1 al C2." },
+        { "question": "¿Un examen de práctica me dice si aprobaría?", "answer": "No. Los exámenes de práctica son más cortos que los reales, no tienen prueba oral y la expresión escrita la califica una IA, así que la puntuación orienta sobre qué trabajar, no es una predicción." },
+        { "question": "¿Qué es gratis?", "answer": "Todo el curso de alemán del A1 al C1, la gramática de referencia y la práctica de vocabulario son gratuitos. Los exámenes de práctica y los demás extras forman parte de Premium." },
+        { "question": "¿Están las instrucciones en español?", "answer": "Sí. Las instrucciones y los títulos de los exámenes de práctica están en español; los textos, las grabaciones y las preguntas están en alemán, como en el examen real." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Empieza con el curso y practica con los exámenes.",
+    "text": "Entra con Google, haz la prueba de nivel si ya sabes algo de alemán y abre el primer módulo o los exámenes de práctica. <a href=\"/es/courses/german\">Más sobre el curso de alemán para hispanohablantes</a>."
+  },
+  "trademark": "El Goethe-Zertifikat lo otorga el Goethe-Institut, y el TestDaF lo elaboran g.a.s.t. y su TestDaF-Institut. Glossa no está afiliada a ninguno de ellos ni cuenta con su respaldo."
+}

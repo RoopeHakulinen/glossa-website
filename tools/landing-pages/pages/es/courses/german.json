@@ -1,0 +1,97 @@
+{
+  "title": "Curso de alemán para hispanohablantes, A1 a C1 · Glossa",
+  "description": "Curso gratuito de alemán explicado en español, del A1 al C1 en 48 módulos, centrado en lo que es nuevo para un hispanohablante: los casos y el orden del verbo.",
+  "card": { "title": "Alemán", "text": "Alemán de Alemania del A1 al C1 explicado en español, centrado en lo que es nuevo y distinto, con exámenes de práctica Goethe y TestDaF." },
+  "eyebrow": "Curso · Alemán para hispanohablantes",
+  "heading": "Aprende <em>alemán</em> a partir de tu español.",
+  "lead": "Un curso de alemán estándar de Alemania, del A1 al C1, escrito en español para hispanohablantes. El alemán está más lejos del español que el italiano o el portugués, así que el curso da más espacio a lo que es nuevo: las vocales largas y cortas y la diéresis, el sujeto obligatorio, el verbo en segundo lugar, los casos y los tres géneros, los verbos separables, las terminaciones del adjetivo y el <span lang=\"de\">Konjunktiv II</span>. Lo que ya funciona igual que en español se dice en una frase.",
+  "fineprint": "El curso completo, la gramática de referencia, la práctica de vocabulario y la prueba de nivel son gratuitos. Los exámenes de práctica Goethe y TestDaF y los demás extras forman parte de Premium, por 8,99 € al mes o 69,99 € al año.",
+  "panel": {
+    "label": "El curso: 8 fases, 48 módulos",
+    "items": [
+      { "title": "Fase 1 · A1 · Sonidos y primeras palabras", "text": "Vocales largas y cortas y la diéresis, <span lang=\"de\">du</span>, <span lang=\"de\">ihr</span> y <span lang=\"de\">Sie</span>, el sujeto obligatorio, los tres géneros." },
+      { "title": "Fase 2 · A1 · El presente y el orden de las palabras", "text": "<span lang=\"de\">Haben</span> y <span lang=\"de\">es gibt</span>, el verbo en segundo lugar, <span lang=\"de\">nicht</span> y <span lang=\"de\">kein</span> sin doble negación." },
+      { "title": "Fase 3 · A1–A2 · Los casos y los verbos", "text": "El acusativo y el dativo, los verbos modales y separables, las formas de decir «me gusta»." },
+      { "title": "Fase 4 · A2 · El pasado y el espacio", "text": "El <span lang=\"de\">Perfekt</span> con <span lang=\"de\">haben</span> y con <span lang=\"de\">sein</span>, <span lang=\"de\">wo?</span> y <span lang=\"de\">wohin?</span>, los verbos reflexivos." },
+      { "title": "Fase 5 · B1 · Oraciones subordinadas y adjetivos", "text": "El verbo al final de la subordinada, las terminaciones del adjetivo, el <span lang=\"de\">Präteritum</span>, los primeros falsos amigos." },
+      { "title": "Fase 6 · B1 · Tiempos, casos y conexiones", "text": "<span lang=\"de\">Werden</span>, el genitivo, los verbos con preposición, <span lang=\"de\">wenn</span> y <span lang=\"de\">als</span>, las oraciones de relativo." },
+      { "title": "Fase 7 · B2 · Hipótesis, pasiva y estilo indirecto", "text": "El <span lang=\"de\">Konjunktiv II</span>, las oraciones de infinitivo, la pasiva frente al «se», el estilo indirecto." },
+      { "title": "Fase 8 · C1 · Nivel avanzado", "text": "Conectores, estilo nominal, formación de palabras, partículas modales, el alemán de Austria y Suiza, traducción del español." }
+    ],
+    "note": "Las ocho fases son gratuitas."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Cómo enseña",
+      "heading": "Un curso pensado para quien ya habla español",
+      "items": [
+        { "title": "No es una traducción del curso en inglés", "text": "Las explicaciones parten del español: lo que ya conoces, como el género, la concordancia o el pasado compuesto, se dice en una frase, y los módulos se dedican a lo que el español no tiene." },
+        { "title": "El error típico, con nombre", "text": "Cada módulo de gramática compara con el español, nombra el error típico (<span lang=\"de\">Ich habe 25 Jahre</span>, <span lang=\"de\">Ich sehe nicht niemanden</span>, <span lang=\"de\">mehr groß</span>) y te da la forma alemana correcta." },
+        { "title": "Falsos amigos repartidos por el curso", "text": "Dos módulos de falsos amigos, de <span lang=\"de\">Notiz</span> a <span lang=\"de\">Konkurrenz</span>, además de los falsos amigos de cada tema, cada par enseñado una sola vez." },
+        { "title": "Correcciones que explican el porqué", "text": "Cada respuesta recibe una explicación y un enlace a la regla gramatical, y los ejercicios que fallaste vuelven al final." },
+        { "title": "Cada palabra alemana se puede tocar", "text": "Toca cualquier palabra de una lección, un ejercicio o un texto para ver su género, su significado, sus formas y su audio, y añadirla a tu vocabulario." },
+        { "title": "Pronunciación con corrección", "text": "Los ejercicios de expresión oral revisan tu pronunciación de frases en alemán, palabra por palabra." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Planes",
+      "heading": "Qué es gratuito y qué es Premium",
+      "columns": ["", "Gratis", "Premium"],
+      "rows": [
+        ["El curso", "Los 48 módulos en ocho fases, del A1 al C1", "Lo mismo"],
+        ["Gramática de referencia, práctica de vocabulario, prueba de nivel", "Incluido", "Incluido"],
+        ["Errores típicos: falsos amigos, orden de las palabras, casos, registro", "Incluido", "Incluido"],
+        ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
+        ["Exámenes de práctica Goethe-Zertifikat A1 a C2 y TestDaF", "No", "Con tiempo, expresión escrita calificada por IA"],
+        ["Lecciones sobre un tema que tú eliges", "No", "Incluido"],
+        ["Expresiones idiomáticas", "No", "Incluido"],
+        ["Práctica de pronunciación con frases que escribes tú", "No", "Incluido"],
+        ["Descarga de módulos para usar sin conexión", "No", "Incluido"]
+      ],
+      "note": "Premium cuesta 8,99 € al mes o 69,99 € al año. Puedes cancelar cuando quieras."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exámenes",
+      "heading": "Exámenes de práctica para el Goethe-Zertifikat y el TestDaF",
+      "intro": "El curso incluye dos exámenes de práctica con tiempo para cada uno de siete exámenes de alemán, con el formato de sus tareas, contenido original y las instrucciones en español: 14 en total. Forman parte de Premium.",
+      "items": [
+        "<b>Goethe-Zertifikat</b> A1, A2, B1, B2, C1 y C2, del Goethe-Institut",
+        "<b>TestDaF</b>, el examen para estudiar en una universidad alemana",
+        "<a href=\"/es/exams/german\">Exámenes de práctica Goethe y TestDaF</a>: qué piden los exámenes, qué cubren los exámenes de práctica y en qué se diferencian de los reales."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Lo que no incluye",
+      "heading": "Un curso más breve que el de alemán para anglohablantes",
+      "intro": "Como parte de lo que sabes en español, el curso tiene 48 módulos, frente a los 76 del curso de alemán para anglohablantes. No tiene:",
+      "items": [
+        "cursos de especialización profesional,",
+        "historias para leer y volver a contar,",
+        "práctica de conversación con un personaje de IA,",
+        "textos sobre cómo funciona Alemania,",
+        "exámenes de práctica del DTZ y de telc, que sí tiene el curso para anglohablantes."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Preguntas",
+      "heading": "Preguntas frecuentes",
+      "items": [
+        { "question": "¿El curso de alemán es gratis de verdad?", "answer": "Sí. Los 48 módulos del A1 al C1, la gramática de referencia, la práctica de vocabulario, la prueba de nivel y las unidades sobre errores típicos son gratuitos, sin límite de lecciones. Premium añade los extras de la tabla." },
+        { "question": "¿Qué alemán enseña?", "answer": "El alemán estándar de Alemania, con la ortografía reformada. El uso de Austria y Suiza aparece en notas y en un módulo de la última fase. Las explicaciones están en un español neutro latinoamericano, con la palabra de España al lado cuando es distinta." },
+        { "question": "¿Por qué tiene 48 módulos y no 40, como los cursos de italiano y portugués para hispanohablantes?", "answer": "Porque el alemán está más lejos del español: el primer día se entiende poco alemán escrito, y los casos, el orden de las palabras y las terminaciones del adjetivo necesitan más espacio." },
+        { "question": "Ya sé algo de alemán. ¿Tengo que empezar desde cero?", "answer": "No. La prueba de nivel te indica por qué fase empezar." },
+        { "question": "¿Sirve para preparar el Goethe-Zertifikat o el TestDaF?", "answer": "El curso cubre la gramática y el vocabulario del A1 al C1, y Premium añade exámenes de práctica con tiempo para el Goethe-Zertifikat de todos los niveles y para el TestDaF. No incluyen la prueba oral ni dan una nota o un nivel TDN, así que son práctica, no una predicción de tu resultado." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Empieza por el primer módulo o busca tu nivel.",
+    "text": "Entra con Google, haz la prueba de nivel si ya sabes algo de alemán y abre el módulo que te sugiere."
+  },
+  "trademark": "El Goethe-Zertifikat lo otorga el Goethe-Institut, y el TestDaF lo elaboran g.a.s.t. y su TestDaF-Institut. Glossa no está afiliada a ninguno de ellos ni cuenta con su respaldo."
+}

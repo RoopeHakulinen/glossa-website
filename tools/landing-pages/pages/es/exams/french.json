@@ -1,0 +1,104 @@
+{
+  "title": "Exámenes de práctica DELF, DALF, TCF y TCF IRN de francés · Glossa",
+  "description": "Exámenes de práctica con tiempo para el DELF A1 a B2, el DALF C1 y C2, el TCF y el TCF IRN, con un curso de francés en español del A1 al C1. Qué piden y qué falta.",
+  "card": { "title": "DELF, DALF, TCF y TCF IRN (francés)", "text": "Dos exámenes de práctica para cada nivel del DELF y del DALF, el TCF tout public y el TCF IRN para la residencia y la nacionalidad francesa." },
+  "eyebrow": "Preparación de exámenes · Francés",
+  "heading": "Prepárate para el <em>DELF</em>, el DALF y el TCF de francés.",
+  "lead": "Exámenes de práctica con tiempo de las pruebas de comprensión auditiva, comprensión lectora y expresión escrita del DELF A1, A2, B1 y B2, el DALF C1 y C2, el TCF <span lang=\"fr\">tout public</span> y el TCF IRN, la versión del TCF para los permisos de residencia y la nacionalidad francesa. Detrás hay un curso de francés explicado en español, del A1 al C1, para trabajar lo que los exámenes te muestren que te falta.",
+  "fineprint": "El curso de francés es gratuito. Los exámenes de práctica forman parte de Premium, por 8,99 € al mes o 69,99 € al año. También disponible para angloparlantes y para quienes hablan finés, alemán, ruso o ucraniano.",
+  "panel": {
+    "label": "Del examen de práctica 1 del DELF B1, comprensión lectora",
+    "lang": "fr",
+    "title": "Quatre jours pour travailler",
+    "text": "Depuis un an, les trente salariés de Clic &amp; Colis, une petite entreprise nantaise qui prépare des colis pour des boutiques en ligne, ne travaillent plus que quatre jours par semaine. … L'idée vient de la directrice, Sophie Guérin. « Nos employés étaient fatigués, beaucoup étaient souvent malades, et nous avions du mal à recruter », explique-t-elle.",
+    "question": "Sophie Guérin a voulu changer l'organisation du travail parce que…",
+    "options": ["ses employés étaient souvent fatigués et malades.", "ses clients n'étaient pas satisfaits.", "son entreprise perdait de l'argent."]
+  },
+  "sections": [
+    {
+      "type": "table",
+      "eyebrow": "Los exámenes",
+      "heading": "Qué piden las pruebas escritas, nivel por nivel",
+      "intro": [
+        "El DELF (<span lang=\"fr\">Diplôme d'études en langue française</span>, A1 a B2) y el DALF (<span lang=\"fr\">Diplôme approfondi de langue française</span>, C1 y C2) son diplomas del Ministerio de Educación de Francia, elaborados por France Éducation international. Cada nivel es un examen independiente, y el diploma es válido de por vida. Todos los niveles tienen además una prueba oral, que los exámenes de práctica de Glossa no incluyen.",
+        "El TCF (<span lang=\"fr\">Test de connaissance du français</span>) también lo elabora France Éducation international, pero no tiene niveles que elegir: una sola prueba te sitúa en un nivel del A1 al C2. Los exámenes de práctica de Glossa siguen la versión general, el <span lang=\"fr\">TCF tout public</span>."
+      ],
+      "columns": ["Examen", "Las pruebas escritas reales", "En los exámenes de práctica de Glossa"],
+      "rows": [
+        ["DELF A1", "Comprensión auditiva (unos 20 minutos, 21 ítems), comprensión lectora (30 minutos, 20 ítems) y expresión escrita: un formulario y un mensaje de al menos 40 palabras (30 minutos).", "Los mismos tipos de tarea con más o menos la mitad de los ítems: comprensión auditiva 10 minutos, lectora 15 minutos. Expresión escrita completa, 30 minutos."],
+        ["DELF A2", "Comprensión auditiva (25 minutos, 22 ítems), comprensión lectora (30 minutos, 23 ítems) y dos textos de al menos 60 palabras cada uno (45 minutos).", "Comprensión auditiva 14 minutos y lectora 17 minutos, con más o menos la mitad de los ítems. Expresión escrita completa, 45 minutos."],
+        ["DELF B1", "Comprensión auditiva (unos 25 minutos, 20 ítems), comprensión lectora (45 minutos) y un texto de opinión de al menos 160 palabras (45 minutos).", "Comprensión auditiva 13 minutos y lectora 24 minutos, con más o menos la mitad de las preguntas. Expresión escrita completa, 45 minutos."],
+        ["DELF B2", "Comprensión auditiva (unos 30 minutos, 20 ítems), comprensión lectora (1 hora) y un texto argumentativo de al menos 250 palabras (1 hora).", "Comprensión auditiva 17 minutos y lectora 33 minutos, con más o menos la mitad de las preguntas. Expresión escrita completa, 1 hora."],
+        ["DALF C1", "Comprensión auditiva (unos 40 minutos, 17 ítems), un texto de unas 1.000 palabras con 12 ítems (50 minutos) y una síntesis de documentos más un ensayo argumentativo (2 horas 30 minutos).", "9 ítems de comprensión auditiva en 21 minutos y 6 de comprensión lectora sobre un texto completo en 25 minutos. Expresión escrita completa, 2 horas 30 minutos."],
+        ["DALF C2", "Comprensión y expresión escritas: un texto estructurado de al menos 700 palabras a partir de un dossier de unas 2.000 palabras (3 horas 30 minutos). La comprensión auditiva y la expresión oral son una prueba aparte e individual.", "La prueba de comprensión y expresión escritas completa, 3 horas 30 minutos. Sin la prueba de comprensión auditiva y expresión oral."],
+        ["TCF tout public", "Comprensión auditiva (25 minutos, 29 preguntas), estructuras de la lengua (15 minutos, 18 preguntas) y comprensión lectora (45 minutos, 29 preguntas), más la expresión escrita (3 tareas, 60 minutos) y la oral, que son optativas.", "Comprensión auditiva 13 minutos, estructuras de la lengua 8 minutos y comprensión lectora 23 minutos, con más o menos la mitad de las preguntas. Expresión escrita completa, 60 minutos, en todos los exámenes."],
+        ["TCF IRN", "Cuatro pruebas obligatorias en una sola sesión: comprensión auditiva (20 minutos, 25 preguntas), comprensión lectora (35 minutos, 25 preguntas), expresión escrita (3 tareas, 30 minutos) y expresión oral con un examinador (10 minutos). Sin prueba de estructuras de la lengua.", "Comprensión auditiva 10 minutos y lectora 18 minutos, con más o menos la mitad de las preguntas. Expresión escrita completa, 30 minutos. Sin expresión oral."]
+      ],
+      "note": "Según las descripciones de los exámenes y los exámenes de muestra publicados por France Éducation international y el manual del candidato del TCF, revisados en octubre de 2026. Consúltalos para conocer el formato vigente."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Resultados",
+      "heading": "Cómo se aprueban o se califican los exámenes",
+      "items": [
+        "<b>Del DELF A1 al DALF C1:</b> cuatro pruebas de 25 puntos cada una. Se aprueba con al menos 50 de los 100 puntos <b>y</b> al menos 5 de 25 en cada prueba, así que una prueba buena puede compensar una más floja, pero una prueba por debajo de 5 suspende el examen.",
+        "<b>DALF C2:</b> dos pruebas de 50 puntos cada una. Se aprueba con al menos 50 de los 100 puntos y al menos 10 de 50 en cada prueba.",
+        "<b>TCF:</b> no se aprueba ni se suspende. Cada prueba te sitúa en un nivel del A1 al C2, y que sea suficiente depende del nivel que pida la universidad, el empleador o la autoridad. El certificado es válido durante dos años.",
+        "<b>TCF IRN:</b> tampoco se aprueba ni se suspende. La comprensión auditiva y la lectora reciben cada una una puntuación de 100 a 499, y la expresión escrita y la oral una nota sobre 20, cada una con un nivel del A1 al B2; el certificado es válido durante dos años. Que un resultado sea suficiente depende del nivel que pida la prefectura."
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Residencia y nacionalidad",
+      "heading": "Qué nivel debe acreditar el TCF IRN",
+      "intro": "El TCF IRN (<span lang=\"fr\">Test de connaissance du français – Intégration, Résidence et Nationalité</span>) es para quienes viven en Francia y deben acreditar su francés ante las autoridades. Desde el 1 de enero de 2026 se exigen estos niveles en expresión escrita y oral (para los permisos de residencia, a los solicitantes de fuera de la UE menores de 65 años que piden un primer permiso):",
+      "columns": ["Solicitud", "Nivel"],
+      "rows": [
+        ["Un primer permiso de residencia plurianual (<span lang=\"fr\">carte de séjour pluriannuelle</span>)", "A2"],
+        ["Una primera tarjeta de residente, de residente de larga duración UE o de residente permanente", "B1"],
+        ["La naturalización por decreto, la reintegración o la declaración de nacionalidad por matrimonio", "B2"]
+      ],
+      "note": "Antes del 1 de enero de 2026, la tarjeta de residente pedía el A2 y la naturalización el B1; las solicitudes de nacionalidad presentadas antes de esa fecha siguen con las reglas anteriores. Las autoridades nombran el TCF y el TEF; algunos diplomas valen en lugar de un examen, y solo la prefectura concede exenciones. Los primeros permisos de residencia y la naturalización piden además un examen cívico sobre Francia, que no es un examen de idioma y que Glossa no practica. Consulta service-public.gouv.fr para tu caso."
+    },
+    {
+      "type": "reasons",
+      "eyebrow": "Qué incluye",
+      "heading": "Exámenes para practicar y un curso para aprender",
+      "items": [
+        { "title": "Dos exámenes de práctica por examen", "text": "Dieciséis en total: dos para cada uno del DELF A1, A2, B1 y B2, el DALF C1 y C2, el TCF y el TCF IRN, con textos y grabaciones originales sobre la vida cotidiana y pública, de una mudanza a la semana de cuatro días, e instrucciones en español." },
+        { "title": "Expresión escrita calificada según los criterios", "text": "Una IA califica tus textos según los criterios del DELF, el DALF o el TCF y te dice qué mejorar. Es una estimación, no la nota de un examinador." },
+        { "title": "Un curso pensado para hispanohablantes", "text": "40 módulos en ocho fases, del A1 al C1, centrados en lo que el francés hace distinto del español: las vocales nasales, el pronombre sujeto obligatorio, el partitivo, <span lang=\"fr\">en</span> e <span lang=\"fr\">y</span>, el subjuntivo y los falsos amigos." },
+        { "title": "Correcciones que explican el porqué", "text": "Cada respuesta del curso recibe una explicación y un enlace a la regla gramatical. Cada palabra francesa se puede tocar para ver sus formas, su significado y su audio." }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Límites, sin rodeos",
+      "heading": "En qué se diferencian de los exámenes reales",
+      "items": [
+        "<b>Sin nota, puntuación ni nivel.</b> Cada examen de práctica muestra la proporción de puntos. Aplica la regla de aprobado del DELF y el DALF a las pruebas que tiene, pero no puede decirte qué sacarías en el examen real, y un examen del TCF no se convierte en una puntuación de 100 a 699 (de 100 a 499 en el TCF IRN) ni en un nivel.",
+        "<b>La comprensión auditiva y la lectora son más cortas,</b> con más o menos la mitad de los ítems y el tiempo reducido en proporción. La expresión escrita está completa.",
+        "<b>No hay prueba oral</b> en ningún nivel, ni prueba de comprensión auditiva y expresión oral en el C2. Glossa no puede evaluar el habla libre como lo hacen los examinadores.",
+        "<b>Los exámenes del TCF y del TCF IRN no son adaptativos ni ponderados.</b> Las preguntas se vuelven más difíciles a medida que avanzas, como en el examen real, pero todas valen lo mismo.",
+        "<b>Las grabaciones se pueden repetir.</b> En los exámenes reales cada grabación se oye una o dos veces, según la tarea; ponla esas veces y luego responde.",
+        "<b>Una sola voz por grabación.</b> En los diálogos y las entrevistas, una misma voz lee a los dos hablantes, con sus nombres o sus papeles."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Preguntas",
+      "heading": "Preguntas frecuentes",
+      "items": [
+        { "question": "¿Glossa es un curso oficial de preparación para el DELF o el TCF?", "answer": "No. Glossa no tiene relación con France Éducation international ni con el Ministerio de Educación de Francia. Los exámenes de práctica siguen sus descripciones publicadas, con contenido original." },
+        { "question": "¿Para qué examen me conviene practicar?", "answer": "Para el que pida la escuela, el empleador o la autoridad. El DELF y el DALF se hacen en un nivel que eliges y valen de por vida; el TCF te sitúa en un nivel y su certificado vale dos años. Para un permiso de residencia o la nacionalidad francesa, el TCF IRN es la versión del TCF hecha para eso." },
+        { "question": "¿Qué es gratis?", "answer": "Todo el curso de francés del A1 al C1, la gramática de referencia y la práctica de vocabulario son gratuitos. Los exámenes de práctica y los demás extras forman parte de Premium." },
+        { "question": "¿Están las instrucciones en español?", "answer": "Sí. Las instrucciones y los títulos de los exámenes de práctica están en español; los textos, las grabaciones y las preguntas están en francés, como en el examen real." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Empieza con el curso y practica con los exámenes.",
+    "text": "Entra con Google, haz la prueba de nivel si ya sabes algo de francés y abre el primer módulo o los exámenes de práctica. <a href=\"/es/courses/french\">Más sobre el curso de francés para hispanohablantes</a>."
+  },
+  "trademark": "El DELF y el DALF son diplomas del Ministerio de Educación de Francia, elaborados por France Éducation international, que también elabora el TCF (Test de connaissance du français) y el TCF IRN. Glossa no está afiliada a ninguno de los dos ni cuenta con su respaldo."
+}
