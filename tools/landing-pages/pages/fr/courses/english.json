@@ -5,7 +5,7 @@
   "eyebrow": "Cours · Anglais pour francophones",
   "heading": "L’anglais expliqué <em>en français</em>, de A1 à C1.",
   "lead": "Un cours d’anglais des États-Unis écrit pour des francophones. Les explications ne sont pas traduites du cours en anglais : elles comparent avec le français et nomment l’erreur typique, du passé composé qui ne se rend pas par le <span lang=\"en\">Present Perfect</span> avec un moment terminé (<span lang=\"en\">I saw him yesterday</span>) à <span lang=\"fr\">depuis</span> qui devient <span lang=\"en\">for</span> ou <span lang=\"en\">since</span>.",
-  "fineprint": "Le cours complet, la grammaire de référence, l’révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs, les spécialisations professionnelles et les autres extras font partie de Premium, 8,99 € par mois ou 69,99 € par an.",
+  "fineprint": "Le cours complet, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs, les spécialisations professionnelles et les autres extras font partie de Premium, 8,99 € par mois ou 69,99 € par an.",
   "panel": {
     "label": "Le cours : 8 paliers, 76 modules",
     "lang": "fr",
@@ -93,7 +93,7 @@
       "eyebrow": "Questions",
       "heading": "Questions fréquentes",
       "items": [
-        { "question": "Le cours d’anglais est-il vraiment gratuit ?", "answer": "Oui. Les 76 modules de A1 à C1, la grammaire de référence, l’révision du vocabulaire et le test de positionnement sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau." },
+        { "question": "Le cours d’anglais est-il vraiment gratuit ?", "answer": "Oui. Les 76 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau." },
         { "question": "Quel anglais enseigne-t-il, américain ou britannique ?", "answer": "L’anglais des États-Unis, pour l’orthographe, le vocabulaire et la prononciation. Un module du dernier palier traite des différences avec l’anglais britannique, et les textes sur le Royaume-Uni sont écrits en anglais britannique et lus par une voix britannique." },
         { "question": "J’ai déjà des bases en anglais. Dois-je repartir de zéro ?", "answer": "Non. Le test de positionnement vous indique par quel palier commencer." },
         { "question": "Le cours prépare-t-il à l’IELTS, au TOEFL ou à un examen de Cambridge ?", "answer": "Le cours couvre la grammaire et le vocabulaire de A1 à C1, et Premium ajoute deux examens blancs chronométrés pour chacun des sept examens de la liste. Ils ne comprennent pas l’épreuve orale complète et ne donnent ni bande ni score sur l’échelle de l’examen : c’est de l’entraînement, pas une prévision de votre résultat." },
