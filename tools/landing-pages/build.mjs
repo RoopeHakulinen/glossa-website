@@ -207,6 +207,45 @@ function relatedSection(page, pages) {
   ]
 }
 
+const ORGANIZATION = { '@type': 'Organization', name: 'Glossa', url: 'https://glossa.study/', email: 'support@glossa.study' }
+
+// Search engines and AI assistants read these facts without having to interpret the page's layout.
+function structuredData(page) {
+  const own = strings[page.locale]
+  const plainText = (html) => stripTags(html).replace(/\s+/g, ' ').trim()
+  const items = []
+  if (page.kind === 'courses' && page.slug !== 'index') {
+    items.push({
+      '@type': 'Course',
+      name: plainText(page.title.replace(/\s*·\s*Glossa$/, '')),
+      description: page.description,
+      url: pageUrl(page.locale, page.kind, page.slug),
+      teaches: plainText(page.card.title),
+      inLanguage: own.hreflang,
+      provider: ORGANIZATION,
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'EUR' },
+      hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online' },
+    })
+  }
+  const questions = page.sections.filter((section) => section.type === 'faq').flatMap((section) => section.items)
+  if (questions.length > 0) {
+    items.push({
+      '@type': 'FAQPage',
+      mainEntity: questions.map((item) => ({
+        '@type': 'Question',
+        name: plainText(item.question),
+        acceptedAnswer: { '@type': 'Answer', text: plainText(item.answer) },
+      })),
+    })
+  }
+  if (items.length === 0) {
+    return ''
+  }
+  const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': items }).replaceAll('</', '<\\/')
+  return `<script type="application/ld+json">${json}</script>\n    `
+}
+
 function render(page, pages) {
   const own = strings[page.locale]
   const available = LOCALES.filter((locale) => pages.some((other) => other.locale === locale && other.kind === page.kind && other.slug === page.slug))
@@ -265,7 +304,7 @@ ${css
   .map((line) => (line ? `      ${line}` : ''))
   .join('\n')}
     </style>
-    <script src="/consent.js"></script>
+    ${structuredData(page)}<script src="/consent.js"></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>

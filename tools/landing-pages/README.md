@@ -40,4 +40,6 @@ These pages are indexed by search engines, unlike `vs-duolingo.html`. Their clai
 }
 ```
 
+Each page gets JSON-LD in its `<head>`: a `Course` for a course page and an `FAQPage` for the questions of its `faq` sections.
+
 Strings are HTML. Target-language words are wrapped in `<span lang="…">`. `intro` may be a string or a list of paragraphs. A table with two columns of cells highlights the last one as Glossa's.

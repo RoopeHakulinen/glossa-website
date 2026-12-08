@@ -1,0 +1,79 @@
+# Glossa
+
+> Glossa is a language course app for serious learners: complete courses from first words to C1, with grammar explained directly, over 5,000 exercises per full course with feedback that says why an answer is right or wrong, and every word inspectable (meaning, forms, examples, audio). There is no gamification: no streaks, points, leagues, badges or mascots. The whole course is free; Premium costs €8.99 a month or €69.99 a year.
+
+Glossa is made by Glossa, Finland. The app runs in the browser at https://app.glossa.study and can be installed like an app. Sign in with Google. Contact: support@glossa.study. Minimum age: 16.
+
+## Courses
+
+76 courses in 22 languages, each from A1 to C1 in eight tiers (in Chinese, HSK 1 to HSK 7–9; in Korean, TOPIK 1 to TOPIK 6):
+
+- For English speakers: Swedish, Russian, Spanish (Spain), French, German, Italian, Brazilian Portuguese, Finnish, Japanese, Ukrainian, Dutch, Polish, Arabic, Chinese, Georgian, Turkish, Korean, Greek, Hindi, Danish and Norwegian (Bokmål), and English taught in English
+- For Russian speakers: English, Finnish, French, German, Spanish, Swedish and Ukrainian
+- For German speakers: English, Spanish, French and Dutch
+- For Finnish speakers: English, Spanish, Swedish, German and French
+- For Brazilian Portuguese and Italian speakers: English and Spanish
+- For Spanish speakers: English, Italian, Brazilian Portuguese, French, German and Korean
+- For French speakers: English
+- For Ukrainian speakers: English, Finnish, French, German, Polish, Spanish and Swedish
+- For Swedish speakers: Danish and Norwegian; for Norwegian speakers: Danish and Swedish; for Danish speakers: Norwegian and Swedish
+- For Indonesian speakers: English and Japanese
+- For Vietnamese speakers: English, Japanese and Korean
+- For Turkish speakers: English and German
+- For Japanese speakers: English and Korean
+- For Korean speakers: English and Japanese
+- For Chinese speakers: English and Japanese
+- For Hindi speakers: English
+
+Each tier is a set of modules on one level. A module has a lesson that explains the rule, practice sets, a reading, listening, optional pronunciation and writing, and a module exam (pass mark 80%). The next tier opens when every module exam of the one before is passed; a placement test can start a learner at a later tier. There are fourteen kinds of exercise.
+
+## Plans
+
+- **Free** (no charge): the full course in every language, all eight tiers with lessons, exercises and module exams, the placement test, common traps, spaced repetition of vocabulary with the learner's level against each CEFR level (or JLPT, HSK or Korean curriculum level), word details for every word, the grammar reference, listening, pronunciation feedback on each word (not in Ukrainian, Georgian, Turkish or Greek), corrections of writing, and an AI tutor for 5 questions a day.
+- **Premium**: €8.99 a month or €69.99 a year ($8.99 or $69.99 in the US, £7.99 or £59.99 in the UK), renews automatically, can be cancelled at any time. Adds 50 AI tutor questions a day, thirteen professional specializations (law, business, finance, software, medicine, science, engineering, diplomacy, politics, journalism, environment, tourism, sports), exam preparation with timed practice papers, graded stories, texts on how the country works, idioms, AI conversation practice, lessons on a topic of the learner's choice, pronunciation practice on any sentence, and offline study.
+
+AI and speech feedback is for practice; it is not a certificate or an official assessment and can be wrong. Exam practice papers have original content in the format of the real exam and give no official result.
+
+## Main pages
+
+- [Home](https://glossa.study/): what Glossa is, the courses, the path to C1, exercises, pricing
+- [Courses](https://glossa.study/courses/): a page for each course for English speakers, with what it teaches, its tiers, what is free and common questions
+- [Exam preparation](https://glossa.study/exams/): the exams with practice papers (DELE, DELF/DALF/TCF, Goethe/telc/TestDaF/DTZ, CILS/CELI/PLIDA, TORFL, YKI, Tisus, NT2, HSK, JLPT, TOPIK, Cambridge/IELTS/TOEFL and more)
+
+## Course pages
+
+- [Arabic](https://glossa.study/courses/arabic)
+- [Chinese](https://glossa.study/courses/chinese)
+- [Danish](https://glossa.study/courses/danish)
+- [Dutch](https://glossa.study/courses/dutch)
+- [Finnish](https://glossa.study/courses/finnish)
+- [French](https://glossa.study/courses/french)
+- [Georgian](https://glossa.study/courses/georgian)
+- [German](https://glossa.study/courses/german)
+- [Greek](https://glossa.study/courses/greek)
+- [Hindi](https://glossa.study/courses/hindi)
+- [Italian](https://glossa.study/courses/italian)
+- [Japanese](https://glossa.study/courses/japanese)
+- [Korean](https://glossa.study/courses/korean)
+- [Norwegian](https://glossa.study/courses/norwegian)
+- [Polish](https://glossa.study/courses/polish)
+- [Brazilian Portuguese](https://glossa.study/courses/portuguese)
+- [Russian](https://glossa.study/courses/russian)
+- [Spanish](https://glossa.study/courses/spanish)
+- [Swedish](https://glossa.study/courses/swedish)
+- [Turkish](https://glossa.study/courses/turkish)
+- [Ukrainian](https://glossa.study/courses/ukrainian)
+
+## Other languages
+
+The site is also in [German](https://glossa.study/de/), [Spanish](https://glossa.study/es/), [French](https://glossa.study/fr/), [Italian](https://glossa.study/it/), [Brazilian Portuguese](https://glossa.study/pt/), [Finnish](https://glossa.study/fi/), [Russian](https://glossa.study/ru/) and [Ukrainian](https://glossa.study/uk/).
+
+## Policies
+
+Plain Markdown versions of the pages at app.glossa.study, which need JavaScript:
+
+- [Privacy policy](https://app.glossa.study/legal/privacy.md)
+- [Terms of service](https://app.glossa.study/legal/terms.md)
+- [Refund policy](https://app.glossa.study/legal/refunds.md)
+- [Account deletion](https://app.glossa.study/legal/account-deletion.md)
+- [Support](https://app.glossa.study/legal/support.md)
