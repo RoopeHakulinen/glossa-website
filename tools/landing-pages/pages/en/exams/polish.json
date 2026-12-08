@@ -5,7 +5,7 @@
   "eyebrow": "Exam preparation · Polish",
   "heading": "Practise for the <em>Polish certificate</em> exam at B1 and B2.",
   "lead": "Timed practice papers for the written part of the <span lang=\"pl\">egzamin certyfikatowy z języka polskiego jako obcego</span>, Poland's state exam in Polish as a foreign language: listening, reading, grammar and writing, in the exam's task formats. Behind them is a complete Polish course from first words to C1, so you can work on whatever the papers show you are missing.",
-  "fineprint": "The Polish course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Ukrainian speakers.",
+  "fineprint": "The Polish course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Ukrainian and Russian speakers.",
   "panel": {
     "label": "From B1 practice paper 1, reading",
     "lang": "pl",
@@ -77,7 +77,7 @@
         { "question": "Which level do I need for citizenship?", "answer": "B1 or higher. The voivode decides on recognition as a Polish citizen and there are other conditions besides the certificate; the voivodeship office (<span lang=\"pl\">urząd wojewódzki</span>) answers questions about them." },
         { "question": "Does the certificate expire?", "answer": "No. It states the level passed and does not expire. After a failed exam you can sit it again at the next session." },
         { "question": "What is free?", "answer": "The whole Polish course from A1 to C1, the grammar reference and word practice are free. The practice papers, conversation practice, stories and the other extras are part of Premium." },
-        { "question": "I speak Ukrainian. Is there a course for me?", "answer": "Yes. <a href=\"/uk/courses/polish\">Polish for Ukrainian speakers</a> has the same B1 and B2 papers, with the instructions and explanations in Ukrainian." }
+        { "question": "I speak Ukrainian or Russian. Is there a course for me?", "answer": "Yes. <a href=\"/uk/courses/polish\">Polish for Ukrainian speakers</a> and <a href=\"/ru/courses/polish\">Polish for Russian speakers</a> have the same B1 and B2 papers, with the instructions and explanations in that language." }
       ]
     }
   ],

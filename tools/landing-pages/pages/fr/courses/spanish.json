@@ -1,0 +1,85 @@
+{
+  "title": "Cours d’espagnol pour francophones, de A1 à C1 · Glossa",
+  "description": "Cours d’espagnol d’Espagne expliqué en français, de A1 à C1 : 40 modules sur ce qui diffère du français, avec des corrections qui disent pourquoi. Gratuit.",
+  "card": { "title": "Espagnol", "text": "L’espagnol d’Espagne de A1 à C1, à partir de ce que le français vous apprend déjà, en s’attardant sur ce qui diffère." },
+  "eyebrow": "Cours · Espagnol pour francophones",
+  "heading": "L’espagnol, à partir de ce que <em>le français vous apprend déjà</em>.",
+  "lead": "Un cours d’espagnol d’Espagne de A1 à C1, expliqué en français. Il ne réexplique pas ce que les deux langues ont en commun : il va droit à ce qui change, comme des voyelles sans nasales où chaque lettre se prononce, l’accent tonique et l’accent écrit, <span lang=\"es\">ser</span> et <span lang=\"es\">estar</span>, les courses sans article partitif, <span lang=\"es\">se lo</span> à la place de « le lui », une langue sans « en » ni « y », <span lang=\"es\">por</span> et <span lang=\"es\">para</span>, les faux amis et les gallicismes.",
+  "fineprint": "Tout le cours est gratuit : les 40 modules, la grammaire de référence, la révision du vocabulaire et le test de positionnement. Les examens blancs du DELE, les expressions idiomatiques et les autres extras font partie de Premium, 8,99 € par mois ou 69,99 € par an.",
+  "panel": {
+    "label": "Le cours : huit paliers, 40 modules",
+    "lang": "fr",
+    "items": [
+      { "title": "A1 · Sons et premiers mots", "text": "Les sons sans voyelles nasales, l’accent tonique et l’accent écrit, les formes de politesse, articles et genre, <span lang=\"es\">ser</span>, <span lang=\"es\">estar</span> et <span lang=\"es\">hay</span>." },
+      { "title": "A1 · Le présent et la vie quotidienne", "text": "Le présent et les verbes à diphtongue, <span lang=\"es\">ir a</span>, <span lang=\"es\">gustar</span>, <span lang=\"es\">muy</span> et <span lang=\"es\">mucho</span>, les courses sans partitif." },
+      { "title": "A2 · Les temps du passé", "text": "Le <span lang=\"es\">pretérito perfecto</span> avec <span lang=\"es\">haber</span> pour tous les verbes, l’<span lang=\"es\">indefinido</span>, l’imparfait, les premiers faux amis." },
+      { "title": "A2 · Pronoms et prépositions", "text": "Les pronoms compléments, <span lang=\"es\">se lo</span>, ni « en » ni « y », le <span lang=\"es\">a</span> devant les personnes, <span lang=\"es\">por</span> et <span lang=\"es\">para</span>." },
+      { "title": "B1 · Futur, conditionnel et subjonctif", "text": "Le subjonctif présent après <span lang=\"es\">ojalá</span>, le subjonctif après <span lang=\"es\">cuando</span>, l’impératif, le travail." },
+      { "title": "B1 · Le subjonctif imparfait et la phrase complexe", "text": "Le subjonctif imparfait de tous les jours, les relatives, <span lang=\"es\">cuyo</span> et <span lang=\"es\">lo</span>, <span lang=\"es\">se</span> à la place de « on »." },
+      { "title": "B2 · Discours et nuances", "text": "Le discours rapporté, les phrases avec <span lang=\"es\">si tuviera</span>, les faux amis abstraits et les gallicismes." },
+      { "title": "C1 · Niveau avancé", "text": "Connecteurs, expressions idiomatiques, l’espagnol d’Amérique latine, registre, traduction depuis le français." }
+    ],
+    "note": "Le test de positionnement indique par quel palier commencer."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Le cours",
+      "heading": "Ce que le cours enseigne, et comment",
+      "items": [
+        { "title": "Pensé pour les francophones", "text": "Un francophone lit beaucoup d’espagnol écrit dès le premier jour, et ses erreurs viennent des habitudes du français. C’est pourquoi le cours compte 40 modules et non le double : chacun part de ce qui fonctionne déjà de la même façon et s’attarde sur ce qui change." },
+        { "title": "La grammaire expliquée", "text": "Chaque module explique ses règles directement, en comparaison avec le français : pourquoi « je suis à Paris » devient <span lang=\"es\">estoy en París</span>, pourquoi <span lang=\"es\">compro pan</span> sans article, pourquoi après <span lang=\"es\">cuando</span> il faut le subjonctif et non le futur." },
+        { "title": "Des corrections qui disent pourquoi", "text": "Chaque réponse reçoit une correction avec la raison et un lien vers la règle de grammaire. Le seul progrès affiché est la part du cours que vous avez terminée." },
+        { "title": "Chaque mot se consulte", "text": "Touchez n’importe quel mot espagnol pour voir son sens, toutes ses formes et l’audio de sa prononciation." },
+        { "title": "Faux amis et gallicismes", "text": "Trois modules de faux amis répartis dans le cours, un module sur les gallicismes et, à la fin, la traduction du français vers l’espagnol. Les exercices de lecture à voix haute reçoivent un retour sur la prononciation." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Gratuit et Premium",
+      "heading": "Ce qui est gratuit et ce qui fait partie de Premium",
+      "columns": ["", "Gratuit", "Premium"],
+      "rows": [
+        ["Cours", "Les 40 modules de A1 à C1, avec la grammaire de référence, la révision du vocabulaire et le test de positionnement", "Identique"],
+        ["Demander à l’IA", "5 questions par jour", "50 questions par jour"],
+        ["Examens", "—", "Examens blancs chronométrés du DELE, de A1 à C2"],
+        ["Expressions idiomatiques", "—", "Expressions idiomatiques espagnoles, avec leurs équivalents en français"],
+        ["Leçons sur mesure", "—", "Des leçons écrites sur un sujet que vous choisissez"],
+        ["Prononciation et hors ligne", "—", "Exercices de prononciation sur des phrases que vous écrivez et téléchargement des modules pour étudier sans connexion"]
+      ],
+      "note": "Premium coûte 8,99 € par mois ou 69,99 € par an et se résilie à tout moment ; il reste actif jusqu’à la fin de la période payée. Ce cours n’a ni spécialisations professionnelles, ni histoires, ni pratique de la conversation, ni textes sur le fonctionnement du pays."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Examens",
+      "heading": "Examens blancs du DELE",
+      "intro": [
+        "Pour chacun des six niveaux du DELE (<span lang=\"es\">Diplomas de Español como Lengua Extranjera</span>), de A1 à C2, il y a deux examens blancs au format des épreuves, avec des textes et des enregistrements originaux. Les productions écrites sont évaluées par une IA selon les critères du DELE. Structure de l’examen d’après les descriptions publiées, vérifiée en octobre 2026.",
+        "En quoi ils diffèrent de l’examen réel :"
+      ],
+      "items": [
+        "<b>Pas de résultat <span lang=\"es\">apto</span> ou <span lang=\"es\">no apto</span>.</b> Un examen blanc affiche la part des points ; l’évaluation de l’IA est une estimation, pas la note d’un examinateur.",
+        "<b>Les épreuves de compréhension écrite et orale sont plus courtes</b>, avec moins de questions par tâche et un temps réduit en conséquence. Les tâches d’expression écrite sont complètes.",
+        "<b>Il n’y a pas d’épreuve orale.</b>",
+        "<b>Les enregistrements peuvent être réécoutés.</b> À l’examen, chacun s’écoute un nombre fixe de fois, deux à partir de A2 ; écoutez-le autant de fois, puis répondez."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Questions fréquentes",
+      "items": [
+        { "question": "Le cours d’espagnol est-il vraiment gratuit ?", "answer": "Oui. Les 40 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Premium ajoute les examens blancs du DELE, les expressions idiomatiques et les autres extras." },
+        { "question": "Quel espagnol vais-je apprendre ?", "answer": "L’espagnol d’Espagne, avec <span lang=\"es\">vosotros</span>, le <span lang=\"es\">pretérito perfecto</span> tel qu’on l’emploie en Espagne et des voix espagnoles. Un module du niveau C1 traite l’espagnol d’Amérique latine." },
+        { "question": "Pourquoi seulement 40 modules ?", "answer": "Parce que le cours ne réexplique pas ce que le français vous donne déjà. Il mène au C1 en se concentrant sur ce qui diffère : sons et accent, temps du passé, pronoms, prépositions, subjonctif et faux amis." },
+        { "question": "Je connais déjà un peu d’espagnol. Dois-je recommencer à zéro ?", "answer": "Non. Passez le test de positionnement : il indique par quel palier commencer." },
+        { "question": "Glossa prépare-t-il au DELE ?", "answer": "Il y a deux examens blancs pour chaque niveau de A1 à C2, avec compréhension écrite, compréhension orale et expression écrite. L’épreuve orale n’est pas incluse, et Glossa ne dit pas si vous réussiriez l’examen. Glossa n’a aucun lien avec l’Instituto Cervantes." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Commencez par le premier module.",
+    "text": "Connectez-vous, passez le test de positionnement si vous connaissez déjà un peu d’espagnol et ouvrez le premier module."
+  },
+  "trademark": "Les DELE (Diplomas de Español como Lengua Extranjera) sont délivrés par l’Instituto Cervantes au nom du ministère espagnol de l’Éducation. Glossa n’est pas affilié à l’Instituto Cervantes et n’a pas son approbation."
+}

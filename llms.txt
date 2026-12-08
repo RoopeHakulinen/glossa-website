@@ -6,15 +6,16 @@ Glossa is made by Glossa, Finland. The app runs in the browser at https://app.gl
 
 ## Courses
 
-76 courses in 22 languages, each from A1 to C1 in eight tiers (in Chinese, HSK 1 to HSK 7–9; in Korean, TOPIK 1 to TOPIK 6):
+79 courses in 22 languages, each from A1 to C1 in eight tiers (in Chinese, HSK 1 to HSK 7–9; in Korean, TOPIK 1 to TOPIK 6):
 
 - For English speakers: Swedish, Russian, Spanish (Spain), French, German, Italian, Brazilian Portuguese, Finnish, Japanese, Ukrainian, Dutch, Polish, Arabic, Chinese, Georgian, Turkish, Korean, Greek, Hindi, Danish and Norwegian (Bokmål), and English taught in English
-- For Russian speakers: English, Finnish, French, German, Spanish, Swedish and Ukrainian
+- For Russian speakers: English, Finnish, French, German, Polish, Spanish, Swedish and Ukrainian
 - For German speakers: English, Spanish, French and Dutch
 - For Finnish speakers: English, Spanish, Swedish, German and French
-- For Brazilian Portuguese and Italian speakers: English and Spanish
+- For Brazilian Portuguese speakers: English and Spanish
+- For Italian speakers: English, Spanish and French
 - For Spanish speakers: English, Italian, Brazilian Portuguese, French, German and Korean
-- For French speakers: English
+- For French speakers: English and Spanish
 - For Ukrainian speakers: English, Finnish, French, German, Polish, Spanish and Swedish
 - For Swedish speakers: Danish and Norwegian; for Norwegian speakers: Danish and Swedish; for Danish speakers: Norwegian and Swedish
 - For Indonesian speakers: English and Japanese

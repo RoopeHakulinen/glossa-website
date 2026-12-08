@@ -76,7 +76,9 @@
   <url><loc>https://glossa.study/es/courses/portuguese</loc></url>
   <url><loc>https://glossa.study/fr/courses/english</loc></url>
   <url><loc>https://glossa.study/fr/courses/</loc></url>
+  <url><loc>https://glossa.study/fr/courses/spanish</loc></url>
   <url><loc>https://glossa.study/it/courses/english</loc></url>
+  <url><loc>https://glossa.study/it/courses/french</loc></url>
   <url><loc>https://glossa.study/it/courses/</loc></url>
   <url><loc>https://glossa.study/it/courses/spanish</loc></url>
   <url><loc>https://glossa.study/pt/courses/english</loc></url>
@@ -93,6 +95,7 @@
   <url><loc>https://glossa.study/fi/courses/swedish</loc></url>
   <url><loc>https://glossa.study/ru/exams/french</loc></url>
   <url><loc>https://glossa.study/ru/exams/</loc></url>
+  <url><loc>https://glossa.study/ru/exams/polish</loc></url>
   <url><loc>https://glossa.study/ru/exams/tisus</loc></url>
   <url><loc>https://glossa.study/ru/exams/ukrainian</loc></url>
   <url><loc>https://glossa.study/ru/exams/yki</loc></url>
@@ -101,6 +104,7 @@
   <url><loc>https://glossa.study/ru/courses/french</loc></url>
   <url><loc>https://glossa.study/ru/courses/german</loc></url>
   <url><loc>https://glossa.study/ru/courses/</loc></url>
+  <url><loc>https://glossa.study/ru/courses/polish</loc></url>
   <url><loc>https://glossa.study/ru/courses/spanish</loc></url>
   <url><loc>https://glossa.study/ru/courses/swedish</loc></url>
   <url><loc>https://glossa.study/ru/courses/ukrainian</loc></url>
