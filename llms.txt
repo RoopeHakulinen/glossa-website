@@ -6,16 +6,16 @@ Glossa is made by Glossa, Finland. The app runs in the browser at https://app.gl
 
 ## Courses
 
-79 courses in 22 languages, each from A1 to C1 in eight tiers (in Chinese, HSK 1 to HSK 7–9; in Korean, TOPIK 1 to TOPIK 6):
+83 courses in 22 languages, each from A1 to C1 in eight tiers (in Chinese, HSK 1 to HSK 7–9; in Korean, TOPIK 1 to TOPIK 6):
 
 - For English speakers: Swedish, Russian, Spanish (Spain), French, German, Italian, Brazilian Portuguese, Finnish, Japanese, Ukrainian, Dutch, Polish, Arabic, Chinese, Georgian, Turkish, Korean, Greek, Hindi, Danish and Norwegian (Bokmål), and English taught in English
 - For Russian speakers: English, Finnish, French, German, Polish, Spanish, Swedish and Ukrainian
-- For German speakers: English, Spanish, French and Dutch
+- For German speakers: English, Spanish, French, Dutch and Italian
 - For Finnish speakers: English, Spanish, Swedish, German and French
 - For Brazilian Portuguese speakers: English and Spanish
 - For Italian speakers: English, Spanish and French
 - For Spanish speakers: English, Italian, Brazilian Portuguese, French, German and Korean
-- For French speakers: English and Spanish
+- For French speakers: English, Spanish and Italian
 - For Ukrainian speakers: English, Finnish, French, German, Polish, Spanish and Swedish
 - For Swedish speakers: Danish and Norwegian; for Norwegian speakers: Danish and Swedish; for Danish speakers: Norwegian and Swedish
 - For Indonesian speakers: English and Japanese
@@ -23,8 +23,9 @@ Glossa is made by Glossa, Finland. The app runs in the browser at https://app.gl
 - For Turkish speakers: English and German
 - For Japanese speakers: English and Korean
 - For Korean speakers: English and Japanese
-- For Chinese speakers: English and Japanese
+- For Chinese speakers: English, Japanese and Korean
 - For Hindi speakers: English
+- For Arabic speakers: English (with the app in Arabic)
 
 Each tier is a set of modules on one level. A module has a lesson that explains the rule, practice sets, a reading, listening, optional pronunciation and writing, and a module exam (pass mark 80%). The next tier opens when every module exam of the one before is passed; a placement test can start a learner at a later tier. There are fourteen kinds of exercise.
 

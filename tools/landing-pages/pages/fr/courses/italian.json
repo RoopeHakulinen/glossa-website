@@ -1,0 +1,96 @@
+{
+  "title": "Cours d’italien pour francophones, de A1 à C1 · Glossa",
+  "description": "Cours gratuit d’italien expliqué en français, de A1 à C1 en 40 modules, centré sur ce qui diffère du français : voyelles, consonnes doubles, faux amis.",
+  "card": { "title": "Italien", "text": "L’italien standard de A1 à C1, expliqué en français et centré sur ce qui diffère du français, avec des examens blancs CILS, CELI et PLIDA." },
+  "eyebrow": "Cours · Italien pour francophones",
+  "heading": "Apprenez l’<em>italien</em> à partir de votre français.",
+  "lead": "Un cours d’italien standard d’Italie, de A1 à C1, écrit en français pour les francophones. Ce qui fonctionne déjà comme en français est dit en une phrase ; le cours consacre son temps à ce qui diffère : des voyelles toutes prononcées et sans nasales, l’accent tonique et les consonnes doubles, <span lang=\"it\">Lei</span> et <span lang=\"it\">voi</span> là où le français dit « vous », le possessif avec l’article, <span lang=\"it\">essere</span> là où le français emploie « avoir », <span lang=\"it\">da</span> pour « chez » et « depuis », le <span lang=\"it\">congiuntivo</span>, les faux amis et les habitudes du français qui passent dans l’italien.",
+  "fineprint": "Le cours complet, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs CILS, CELI et PLIDA et les autres extras font partie de Premium, à 8,99 € par mois ou 69,99 € par an.",
+  "panel": {
+    "label": "Le cours : 8 paliers, 40 modules",
+    "items": [
+      { "title": "Palier 1 · A1 · Sons et premiers mots", "text": "Les voyelles et l’accent tonique, les consonnes doubles, <span lang=\"it\">tu</span>, <span lang=\"it\">Lei</span> et <span lang=\"it\">voi</span>, articles et genre, <span lang=\"it\">avere</span>, <span lang=\"it\">stare</span> et <span lang=\"it\">c’è</span>." },
+      { "title": "Palier 2 · A1 · Le présent et la vie quotidienne", "text": "Les six terminaisons du présent, les verbes irréguliers et modaux, la négation avec <span lang=\"it\">non</span>, <span lang=\"it\">piacere</span> et <span lang=\"it\">molto</span>." },
+      { "title": "Palier 3 · A2 · Possessifs, repas et <span lang=\"it\">passato prossimo</span>", "text": "Le possessif avec l’article, le partitif, le <span lang=\"it\">passato prossimo</span> avec <span lang=\"it\">avere</span>, <span lang=\"it\">essere</span> là où le français emploie « avoir »." },
+      { "title": "Palier 4 · A2 · L’<span lang=\"it\">imperfetto</span>, les pronoms et les prépositions", "text": "L’<span lang=\"it\">imperfetto</span> et le <span lang=\"it\">trapassato</span>, les pronoms compléments, <span lang=\"it\">da</span> pour « chez » et « depuis », <span lang=\"it\">fa</span> pour « il y a »." },
+      { "title": "Palier 5 · B1 · <span lang=\"it\">Ne</span>, <span lang=\"it\">ci</span>, futur, impératif et <span lang=\"it\">congiuntivo</span>", "text": "Le futur et le conditionnel, l’impératif, le <span lang=\"it\">congiuntivo</span> après <span lang=\"it\">credo che</span> et <span lang=\"it\">spero che</span>." },
+      { "title": "Palier 6 · B1 · Pronoms combinés, relatives et temps du <span lang=\"it\">congiuntivo</span>", "text": "<span lang=\"it\">Glielo</span>, <span lang=\"it\">che</span> et <span lang=\"it\">cui</span>, la concordance des temps, le <span lang=\"it\">passato remoto</span> pour lire." },
+      { "title": "Palier 7 · B2 · Discours et nuances", "text": "Le discours rapporté, le <span lang=\"it\">periodo ipotetico</span> avec <span lang=\"it\">se avessi</span>, le <span lang=\"it\">si</span> impersonnel, les habitudes du français en italien." },
+      { "title": "Palier 8 · C1 · Niveau avancé", "text": "Connecteurs, expressions idiomatiques, l’italien des régions, registre et écrit, traduction depuis le français." }
+    ],
+    "note": "Les huit paliers sont gratuits."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Comment il enseigne",
+      "heading": "Un cours pensé pour qui parle déjà français",
+      "items": [
+        { "title": "Pas une traduction du cours en anglais", "text": "Un francophone connaît déjà le genre et l’accord, le partitif, « en » et « y » pour <span lang=\"it\">ne</span> et <span lang=\"it\">ci</span>, l’auxiliaire <span lang=\"it\">essere</span> avec l’accord et l’opposition de l’<span lang=\"it\">imperfetto</span> et du <span lang=\"it\">passato prossimo</span>. Le cours le dit en une phrase et consacre les modules à ce qui diffère." },
+        { "title": "L’erreur typique, nommée", "text": "Chaque module de grammaire compare avec le français, nomme l’erreur que fait un francophone (<span lang=\"it\">Ho stato</span>, <span lang=\"it\">mio libro</span>, <span lang=\"it\">Se avevo tempo</span>) et donne la forme italienne correcte." },
+        { "title": "Des faux amis dans tout le cours", "text": "Trois modules de faux amis et un module sur les habitudes du français en italien, en plus des faux amis de chaque thème, chaque paire enseignée une seule fois. Douze séries de pièges courants s’y ajoutent." },
+        { "title": "Des corrections qui expliquent pourquoi", "text": "Chaque réponse reçoit une explication et un lien vers la règle de grammaire, et les exercices manqués reviennent à la fin." },
+        { "title": "Chaque mot italien se touche", "text": "Touchez n’importe quel mot d’une leçon, d’un exercice ou d’un texte pour voir son sens, ses formes et son audio, et l’ajouter à votre vocabulaire." },
+        { "title": "Une prononciation corrigée", "text": "Les exercices d’expression orale vérifient votre prononciation de phrases italiennes, mot par mot." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Offres",
+      "heading": "Ce qui est gratuit et ce qui fait partie de Premium",
+      "columns": ["", "Gratuit", "Premium"],
+      "rows": [
+        ["Le cours", "Les 40 modules en huit paliers, de A1 à C1", "Pareil"],
+        ["Grammaire de référence, révision du vocabulaire, test de positionnement", "Inclus", "Inclus"],
+        ["Pièges courants : faux amis, articles, pronoms, auxiliaires, registre", "Inclus", "Inclus"],
+        ["Interroger l’IA sur un mot, une phrase ou une réponse", "5 questions par jour", "50 questions par jour"],
+        ["Examens blancs CILS, CELI et PLIDA, de A1 à C2", "Non", "Chronométrés, production écrite évaluée par l’IA"],
+        ["Leçons sur un thème que vous choisissez", "Non", "Inclus"],
+        ["Expressions idiomatiques", "Non", "Inclus"],
+        ["Entraînement à la prononciation sur des phrases que vous écrivez", "Non", "Inclus"],
+        ["Téléchargement des modules pour étudier hors connexion", "Non", "Inclus"]
+      ],
+      "note": "Premium coûte 8,99 € par mois ou 69,99 € par an. Vous pouvez résilier à tout moment."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Examens",
+      "heading": "Examens blancs pour le CILS, le CELI et le PLIDA",
+      "intro": "Le cours comprend deux examens blancs chronométrés pour chaque niveau de trois certifications d’italien, au format de leurs épreuves et avec des contenus originaux : 36 examens blancs pour 18 examens, avec les consignes en français. Ils font partie de Premium.",
+      "items": [
+        "<b>CILS</b> de l’Università per Stranieri di Siena, de A1 à C2",
+        "<b>CELI</b> de l’Università per Stranieri di Perugia, du CELI Impatto au CELI 5",
+        "<b>PLIDA</b> de la Società Dante Alighieri, de A1 à C2"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Ce qu’il ne comprend pas",
+      "heading": "Un cours plus court que celui d’italien pour anglophones",
+      "intro": "Comme il part de ce que vous savez en français, le cours compte 40 modules, contre 76 pour le cours d’italien pour anglophones. Il n’a pas :",
+      "items": [
+        "de cours de spécialisation professionnelle,",
+        "d’histoires à lire et à raconter à nouveau,",
+        "d’entraînement à la conversation avec un personnage IA,",
+        "de textes sur le fonctionnement de l’Italie."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Questions fréquentes",
+      "items": [
+        { "question": "Le cours d’italien est-il vraiment gratuit ?", "answer": "Oui. Les 40 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire, le test de positionnement et les séries de pièges courants sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau." },
+        { "question": "Quel italien enseigne-t-il ?", "answer": "L’italien standard d’Italie, avec un module sur l’italien des régions au dernier palier." },
+        { "question": "Je comprends déjà pas mal d’italien écrit. Dois-je commencer à zéro ?", "answer": "Non. Le test de positionnement vous indique par quel palier commencer." },
+        { "question": "Jusqu’où va-t-il ?", "answer": "Jusqu’au C1 : le dernier palier traite des connecteurs et de la concession, des expressions idiomatiques, de l’italien des régions, du registre et de l’écrit, et de la traduction depuis le français." },
+        { "question": "Sert-il à préparer le CILS, le CELI ou le PLIDA ?", "answer": "Le cours couvre la grammaire et le vocabulaire de A1 à C1, et Premium ajoute des examens blancs chronométrés pour tous les niveaux du CILS, du CELI et du PLIDA. Ils ne comprennent pas l’épreuve orale et ne donnent pas de note : c’est un entraînement, pas une prévision de votre résultat. Quelle certification est acceptée pour une démarche, ce sont les autorités italiennes qui la traitent qui le décident." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Commencez par le premier module ou trouvez votre niveau.",
+    "text": "Connectez-vous avec Google, passez le test de positionnement si vous savez déjà un peu d’italien et ouvrez le module qu’il vous propose."
+  },
+  "trademark": "Le CILS est délivré par l’Università per Stranieri di Siena, le CELI par l’Università per Stranieri di Perugia et le PLIDA par la Società Dante Alighieri. Glossa n’est affiliée à aucune d’elles et n’est pas approuvée par elles."
+}

@@ -5,7 +5,7 @@
   "eyebrow": "Exam preparation · Korean",
   "heading": "Practise for <em>TOPIK</em> I and II.",
   "lead": "Timed practice papers for both tests of the Test of Proficiency in Korean: listening and reading for TOPIK I, and listening, writing and reading for TOPIK II, in the paper-based test's task types and with original content. Behind them is a complete Korean course from Hangul to advanced, so you can work on whatever the papers show you are missing.",
-  "fineprint": "The Korean course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Spanish, Vietnamese and Japanese speakers.",
+  "fineprint": "The Korean course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Spanish, Vietnamese, Chinese and Japanese speakers.",
   "panel": {
     "label": "From TOPIK I practice paper 1, reading",
     "lang": "ko",
@@ -76,7 +76,7 @@
         { "question": "Should I take TOPIK I or TOPIK II?", "answer": "TOPIK I awards levels 1 and 2, and TOPIK II levels 3 to 6. The TOPIK I papers are written for learners who have finished Tier 4 of the course, and the TOPIK II papers for those who have finished Tier 6." },
         { "question": "Which level do I need for a visa or university?", "answer": "That depends on the visa, the university or the employer. The Korean authorities that grant visas and residence decide which level they ask for and set the other conditions, and each university and employer sets its own requirement." },
         { "question": "What is free?", "answer": "The whole Korean course, the grammar reference, word practice and the placement test are free. The TOPIK practice papers, specializations, conversation practice, stories and the other extras are part of Premium." },
-        { "question": "I speak Spanish, Vietnamese or Japanese. Is there a course for me?", "answer": "Yes. Korean for <a href=\"/es/exams/topik\" hreflang=\"es\">Spanish</a>, Vietnamese and Japanese speakers has the same TOPIK I and TOPIK II papers, with the instructions and explanations in that language." }
+        { "question": "I speak Spanish, Vietnamese, Chinese or Japanese. Is there a course for me?", "answer": "Yes. Korean for <a href=\"/es/exams/topik\" hreflang=\"es\">Spanish</a>, Vietnamese, Chinese and Japanese speakers has the same TOPIK I and TOPIK II papers, with the instructions and explanations in that language." }
       ]
     }
   ],
