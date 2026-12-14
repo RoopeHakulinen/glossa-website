@@ -1,0 +1,193 @@
+{
+  "title": "Learn Swahili: a full course from first words to C1 · Glossa",
+  "description": "A complete Swahili course for English speakers, from first words to C1: 79 modules, the noun classes, agreement and verb extensions explained directly. Free.",
+  "card": {
+    "title": "Swahili",
+    "text": "A full course from first words to C1 in 79 modules, with 13 professional specializations."
+  },
+  "eyebrow": "Course · Swahili for English speakers",
+  "heading": "Learn <em>Swahili</em>, from first words to C1.",
+  "lead": "A complete course in standard Swahili as used in Tanzania and Kenya, written for English speakers. The noun classes come one or two at a time with everything that agrees with them, and the verb is built up piece by piece: subject, tense, object, root and extensions in one word. Every answer gets feedback that says why, and every Swahili word can be tapped for its class, forms and meaning.",
+  "fineprint": "The whole course, the grammar reference and word practice are free. Specializations, stories, conversation practice and the other extras are part of Premium, €8.99 a month or €69.99 a year.",
+  "panel": {
+    "label": "The course, tier by tier",
+    "lang": "en",
+    "items": [
+      {
+        "title": "1 · Sounds and first words",
+        "text": "Spelling, greetings and their answers, <span lang=\"sw\">ni</span> and <span lang=\"sw\">si</span>, the present tense, the class of people, numbers."
+      },
+      {
+        "title": "2 · First sentences",
+        "text": "The <span lang=\"sw\">ki-/vi-</span> and <span lang=\"sw\">n-</span> classes and their agreement, possessives, having, the Swahili clock."
+      },
+      {
+        "title": "3 · Tenses and everyday life",
+        "text": "The <span lang=\"sw\">m-/mi-</span> and <span lang=\"sw\">ji-/ma-</span> classes, the past, the future, the perfect and not yet."
+      },
+      {
+        "title": "4 · Building fluency",
+        "text": "The <span lang=\"sw\">u-</span> class, commands and the subjunctive, object prefixes, this and that, comparison."
+      },
+      {
+        "title": "5 · Everyday fluency",
+        "text": "The place classes, relative clauses with <span lang=\"sw\">amba-</span>, habits and stories, the passive, the applicative."
+      },
+      {
+        "title": "6 · Intermediate",
+        "text": "Relatives inside the verb, causative, reciprocal and stative verbs, unreal conditions."
+      },
+      {
+        "title": "7 · Upper intermediate",
+        "text": "Reported speech, combined extensions, how nouns are built, emphasis with <span lang=\"sw\">ndi-</span>."
+      },
+      {
+        "title": "8 · Advanced",
+        "text": "Agreement in depth, press Swahili, proverbs and riddles, Sheng, Swahili across borders, literature."
+      }
+    ],
+    "note": "79 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "How it teaches",
+      "heading": "Grammar explained, not guessed at",
+      "items": [
+        {
+          "title": "The noun classes, in stages",
+          "text": "Every noun belongs to a class, and adjectives, numbers, possessives and verbs agree with it. The classes are spread over tiers 1 to 5, and tier 8 returns to agreement in depth."
+        },
+        {
+          "title": "The verb, piece by piece",
+          "text": "<span lang=\"sw\">Ninakupenda</span>, I love you, is one word: <span lang=\"sw\">ni-na-ku-penda</span>. The course adds one piece at a time: subject and tense, the negative, the object, then the extensions that make a verb passive, causative or reciprocal."
+        },
+        {
+          "title": "Feedback that says why",
+          "text": "Every answer gets feedback with the reason and a link to the grammar rule. The grammar reference has one page per rule, linked to the lessons that teach it."
+        },
+        {
+          "title": "Every word inspectable",
+          "text": "Tap any Swahili word for its noun class or root, meaning, an example, its forms and audio."
+        },
+        {
+          "title": "Common traps",
+          "text": "Twelve short sets on the mistakes English speakers make, from greetings that need an answer and a clock that runs six hours off to agreement, not yet and did not, object prefixes and false friends."
+        },
+        {
+          "title": "No pronunciation scoring",
+          "text": "Speech assessment does not cover Swahili, so the course has no pronunciation practice with feedback. Reading and listening texts have audio."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Plans",
+      "heading": "What is free and what is Premium",
+      "columns": [
+        "",
+        "Free",
+        "Premium"
+      ],
+      "rows": [
+        [
+          "The course",
+          "All 79 modules in eight tiers, from first words to C1",
+          "The same"
+        ],
+        [
+          "Grammar and words",
+          "The grammar reference, word practice, common traps and a placement test",
+          "The same"
+        ],
+        [
+          "Ask AI",
+          "5 questions a day",
+          "50 questions a day"
+        ],
+        [
+          "Specializations",
+          "—",
+          "13 professional courses, 117 modules"
+        ],
+        [
+          "Stories",
+          "—",
+          "Twelve stories, with AI feedback on your retellings"
+        ],
+        [
+          "Conversation practice",
+          "—",
+          "36 scenarios with an AI character, and lessons on a topic you choose"
+        ],
+        [
+          "Country and idioms",
+          "—",
+          "19 texts on Tanzania and Kenya, and six sets of idioms"
+        ],
+        [
+          "Offline",
+          "—",
+          "Download modules and stories for use without a connection"
+        ]
+      ],
+      "note": "Premium is €8.99 a month or €69.99 a year."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Specializations",
+      "heading": "Swahili for your field",
+      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "items": [
+        "Politics and government",
+        "Law and legal practice",
+        "Environment and sustainability",
+        "Business and management",
+        "Finance, banking and economics",
+        "Medicine and healthcare",
+        "Software and IT",
+        "Science and academia",
+        "Engineering, industry and energy",
+        "Journalism and media",
+        "Diplomacy and international relations",
+        "Tourism and hospitality",
+        "Sports and fitness"
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions",
+      "items": [
+        {
+          "question": "Is the Swahili course free?",
+          "answer": "Yes. All 79 modules, the grammar reference, word practice, the common traps and the placement test are free. Premium adds the specializations, stories, conversation practice and the other extras."
+        },
+        {
+          "question": "Which Swahili does it teach?",
+          "answer": "Standard Swahili (<span lang=\"sw\">Kiswahili sanifu</span>), as used in Tanzania and Kenya. A module in tier 8 compares the two countries and looks at the coastal dialects and at Swahili in Uganda, Rwanda, Burundi and Congo; another shows spoken Swahili and Sheng for recognition."
+        },
+        {
+          "question": "Are the noun classes hard?",
+          "answer": "There are many of them, but they are regular: once you know the class of a noun, the agreement follows. The course teaches one or two at a time, with practice in between."
+        },
+        {
+          "question": "Does it have exam papers?",
+          "answer": "No. The Swahili course has no exam preparation."
+        },
+        {
+          "question": "Can I practise speaking?",
+          "answer": "Not with pronunciation feedback: speech assessment does not cover Swahili. Premium has conversation practice with an AI character in everyday and work situations, and the reading and listening texts in the course have audio."
+        },
+        {
+          "question": "I already know some Swahili. Do I have to start at the beginning?",
+          "answer": "No. Take the placement test and start at the tier it suggests."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Start with the greetings, or with the placement test.",
+    "text": "Sign in with Google, take the placement test if you already know some Swahili, and open the first module."
+  }
+}

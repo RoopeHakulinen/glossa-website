@@ -1,0 +1,204 @@
+{
+  "title": "Learn Indonesian: a full course from first words to C1 · Glossa",
+  "description": "A complete Indonesian course for English speakers, from first words to C1: 77 modules, the prefixes, suffixes and passives explained directly, UKBI papers. Free.",
+  "card": {
+    "title": "Indonesian",
+    "text": "A full course from first words to C1 in 77 modules, with 13 professional specializations and UKBI papers."
+  },
+  "eyebrow": "Course · Indonesian for English speakers",
+  "heading": "Learn <em>Indonesian</em>, from first words to C1.",
+  "lead": "A complete course in the standard Indonesian of Indonesia, written for English speakers. The first sentences come quickly, since verbs do not change for person or tense. The course then takes what is hard one step at a time: the prefixes and suffixes that build words from a root, the two passives, and the distance between formal and everyday speech. Every answer gets feedback that says why, and every Indonesian word can be tapped for its root, forms and meaning.",
+  "fineprint": "The whole course, the grammar reference and word practice are free. Specializations, stories, conversation practice, exam papers and the other extras are part of Premium, €8.99 a month or €69.99 a year.",
+  "panel": {
+    "label": "The course, tier by tier",
+    "lang": "en",
+    "items": [
+      {
+        "title": "1 · Sounds and first words",
+        "text": "The letters and the two sounds of e, greetings and forms of address, sentences without a verb, numbers."
+      },
+      {
+        "title": "2 · First sentences",
+        "text": "<span lang=\"id\">Kami</span> and <span lang=\"id\">kita</span>, place words, plain verbs and <span lang=\"id\">ber-</span> verbs, questions, classifiers, the clock."
+      },
+      {
+        "title": "3 · Verbs and everyday life",
+        "text": "<span lang=\"id\">Sudah</span>, <span lang=\"id\">belum</span> and <span lang=\"id\">akan</span>, the prefix <span lang=\"id\">meN-</span> and its sound changes, possession, <span lang=\"id\">yang</span>."
+      },
+      {
+        "title": "4 · Building fluency",
+        "text": "Doubling, comparison, the two passives, requests, finding the root of a verb."
+      },
+      {
+        "title": "5 · Everyday fluency",
+        "text": "Verbs with <span lang=\"id\">-kan</span> and <span lang=\"id\">-i</span>, relative clauses, linking clauses, work and education."
+      },
+      {
+        "title": "6 · Intermediate",
+        "text": "The choice between <span lang=\"id\">-kan</span> and <span lang=\"id\">-i</span>, <span lang=\"id\">ter-</span>, nouns built with affixes, the media."
+      },
+      {
+        "title": "7 · Upper intermediate",
+        "text": "The uses of <span lang=\"id\">-nya</span>, reported speech, formal linkers, the particles of friendly speech."
+      },
+      {
+        "title": "8 · Advanced",
+        "text": "Formal style, word origins, spoken Jakarta Indonesian, regional words and Malay, literature."
+      }
+    ],
+    "note": "77 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "How it teaches",
+      "heading": "Grammar explained, not guessed at",
+      "items": [
+        {
+          "title": "Words built from roots",
+          "text": "From <span lang=\"id\">baca</span>, read, come <span lang=\"id\">membaca</span>, <span lang=\"id\">dibaca</span>, <span lang=\"id\">pembaca</span> and <span lang=\"id\">bacaan</span>. The affixes are taught one or two at a time from tier 2 to tier 6, with the sound changes of <span lang=\"id\">meN-</span> and with practice in finding the root."
+        },
+        {
+          "title": "The passive, early and often",
+          "text": "Indonesian uses the passive where English does not. Its two forms come in tier 4 and again in tier 5, in conversation, with the rule for choosing between them."
+        },
+        {
+          "title": "Feedback that says why",
+          "text": "Every answer gets feedback with the reason and a link to the grammar rule. The grammar reference has one page per rule, linked to the lessons that teach it."
+        },
+        {
+          "title": "Every word inspectable",
+          "text": "Tap any Indonesian word for its root, meaning, an example, its forms and audio."
+        },
+        {
+          "title": "Common traps",
+          "text": "Twelve short sets on the mistakes English speakers make, from the words for is and the order in the noun phrase to <span lang=\"id\">tidak</span>, <span lang=\"id\">bukan</span> and <span lang=\"id\">belum</span>, the passive, <span lang=\"id\">yang</span> and false friends."
+        },
+        {
+          "title": "No pronunciation scoring",
+          "text": "Speech assessment does not cover Indonesian, so the course has no pronunciation practice with feedback. Reading and listening texts have audio."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Plans",
+      "heading": "What is free and what is Premium",
+      "columns": [
+        "",
+        "Free",
+        "Premium"
+      ],
+      "rows": [
+        [
+          "The course",
+          "All 77 modules in eight tiers, from first words to C1",
+          "The same"
+        ],
+        [
+          "Grammar and words",
+          "The grammar reference, word practice, common traps and a placement test",
+          "The same"
+        ],
+        [
+          "Ask AI",
+          "5 questions a day",
+          "50 questions a day"
+        ],
+        [
+          "Specializations",
+          "—",
+          "13 professional courses, 117 modules"
+        ],
+        [
+          "Stories",
+          "—",
+          "Twelve stories, with AI feedback on your retellings"
+        ],
+        [
+          "Conversation practice",
+          "—",
+          "36 scenarios with an AI character, and lessons on a topic you choose"
+        ],
+        [
+          "Exam preparation",
+          "—",
+          "Timed practice papers for the UKBI"
+        ],
+        [
+          "Country and idioms",
+          "—",
+          "19 texts on how the country works, and six sets of idioms"
+        ],
+        [
+          "Offline",
+          "—",
+          "Download modules and stories for use without a connection"
+        ]
+      ],
+      "note": "Premium is €8.99 a month or €69.99 a year."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exam preparation",
+      "heading": "Practice papers for the UKBI",
+      "intro": "Two timed papers for the <span lang=\"id\">Uji Kemahiran Berbahasa Indonesia</span> (UKBI), the test of proficiency set by Indonesia’s language agency, with original texts. They have listening, rules of the language, reading and writing, and no speaking. The real test adapts to your answers; the papers do not, listening and reading are about half as long, and the papers show a share of points, not a UKBI score or band.",
+      "items": [
+        "<b>The first paper</b> has everyday texts, for someone aiming at the bands <span lang=\"id\">Semenjana</span> or <span lang=\"id\">Madya</span>.",
+        "<b>The second paper</b> has denser texts, for someone aiming at <span lang=\"id\">Unggul</span> or above."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Specializations",
+      "heading": "Indonesian for your field",
+      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "items": [
+        "Politics and government",
+        "Law and legal practice",
+        "Environment and sustainability",
+        "Business and management",
+        "Finance, banking and economics",
+        "Medicine and healthcare",
+        "Software and IT",
+        "Science and academia",
+        "Engineering, industry and energy",
+        "Journalism and media",
+        "Diplomacy and international relations",
+        "Tourism and hospitality",
+        "Sports and fitness"
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Common questions",
+      "items": [
+        {
+          "question": "Is the Indonesian course free?",
+          "answer": "Yes. All 77 modules, the grammar reference, word practice, the common traps and the placement test are free. Premium adds the specializations, stories, conversation practice, exam papers and the other extras."
+        },
+        {
+          "question": "Which Indonesian does it teach?",
+          "answer": "The standard Indonesian of Indonesia, in the official spelling. Tier 8 adds spoken Jakarta Indonesian and regional words for recognition."
+        },
+        {
+          "question": "Is Indonesian the same as Malay?",
+          "answer": "They are close, but not the same. The course teaches Indonesian; a module in tier 8 compares it with the Malay of Malaysia and Brunei, with the words that mislead."
+        },
+        {
+          "question": "Can I practise speaking?",
+          "answer": "Not with pronunciation feedback: speech assessment does not cover Indonesian. Premium has conversation practice with an AI character in everyday and work situations, and the reading and listening texts in the course have audio."
+        },
+        {
+          "question": "I already know some Indonesian. Do I have to start at the beginning?",
+          "answer": "No. Take the placement test and start at the tier it suggests."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Start with the first words, or with the placement test.",
+    "text": "Sign in with Google, take the placement test if you already know some Indonesian, and open the first module."
+  }
+}
