@@ -1,0 +1,109 @@
+{
+  "title": "Curso de japonês para falantes de português, do hiragana ao JLPT N1 · Glossa",
+  "description": "Curso grátis de japonês explicado em português do Brasil, do hiragana ao avançado: 80 módulos que seguem a gramática do JLPT N5 ao N1, com cerca de 1.000 kanji.",
+  "card": { "title": "Japonês", "text": "Do hiragana e do katakana ao japonês avançado, explicado em português, com cerca de 1.000 kanji e a gramática do JLPT N5 ao N1." },
+  "eyebrow": "Curso · Japonês para falantes de português",
+  "heading": "Japonês com a <em>gramática</em> explicada em português.",
+  "lead": "Um curso completo de japonês escrito para quem fala português do Brasil, do primeiro hiragana ao japonês avançado: 80 módulos em oito fases que seguem a gramática do JLPT N5 ao N1. Cerca de 1.000 kanji são ensinados passo a passo, e as explicações não são traduzidas do inglês: partem do português, do que já ajuda, como as cinco vogais puras e o sujeito que se omite, e do que é novo, como o verbo no fim da frase, as partículas e o keigo.",
+  "fineprint": "O curso inteiro, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. As especializações, os simulados do JLPT, a prática de conversação e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.",
+  "panel": {
+    "label": "O curso: oito fases, 80 módulos",
+    "items": [
+      { "title": "Fase 1 · Escrita e sons", "text": "Hiragana, katakana, a digitação em kana, o ritmo e o acento tonal, as primeiras frases com <span lang=\"ja\">です</span>." },
+      { "title": "Fase 2 · Primeiros kanji e o básico do dia a dia", "text": "Os primeiros kanji e os números, os verbos no estilo polido, os dois tipos de adjetivo, as horas e as datas." },
+      { "title": "Fase 3 · A vida diária", "text": "A forma <span lang=\"ja\">て</span> com pedidos e permissão, desejos e motivos, os classificadores, a comparação." },
+      { "title": "Fase 4 · As formas simples", "text": "<span lang=\"ja\">は</span> e <span lang=\"ja\">が</span>, as formas simples e a fala informal, dar e receber." },
+      { "title": "Fase 5 · Ganhando fluência", "text": "As orações que modificam o substantivo, as condicionais, a voz passiva, o primeiro keigo." },
+      { "title": "Fase 6 · Nível intermediário", "text": "O causativo, os pares de verbos transitivos e intransitivos, o estilo escrito." },
+      { "title": "Fase 7 · Intermediário superior", "text": "O keigo no mundo dos negócios, a gramática do N2, os compostos de kanji, o noticiário." },
+      { "title": "Fase 8 · Nível avançado", "text": "As formas clássicas, as expressões do N1, o registro, o japonês falado e os dialetos." }
+    ],
+    "note": "As oito fases são grátis e seguem o JLPT do N5 ao N1. Além delas, 13 especializações profissionais com mais 117 módulos."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Como ensina",
+      "heading": "O que o curso ensina, e como",
+      "items": [
+        { "title": "Escrito para quem fala português", "text": "As explicações comparam com o português: <span lang=\"ja\">好き</span> funciona como “gostar de”, com a coisa de que se gosta marcada por <span lang=\"ja\">が</span>; a dupla negação de “não vejo nada” está em <span lang=\"ja\">何も見ない</span>; e o “em” do português se divide em <span lang=\"ja\">に</span> e <span lang=\"ja\">で</span>, o erro mais comum de quem fala português." },
+        { "title": "Primeiro a escrita", "text": "A primeira fase ensina o hiragana, o katakana e a digitação em kana, o ritmo e o acento tonal do japonês e as primeiras frases, antes de começarem os kanji. As notas de pronúncia tratam dos hábitos do Brasil, como as vogais longas e o <span lang=\"ja\">っ</span> pequeno, que o português não tem, e o <span lang=\"ja\">ティ</span> que não vira “tchi”." },
+        { "title": "Cerca de 1.000 kanji, passo a passo", "text": "Os kanji são ensinados a partir da segunda fase, com furigana que você pode esconder quando quiser ler sem ele." },
+        { "title": "As palavras que vieram do português", "text": "O japonês tem palavras trazidas pelos comerciantes e missionários portugueses no século XVI, como <span lang=\"ja\">パン</span>, <span lang=\"ja\">ボタン</span>, <span lang=\"ja\">カッパ</span> e <span lang=\"ja\">カルタ</span>. O curso as mostra, junto com os empréstimos do inglês que mudaram de sentido, como <span lang=\"ja\">マンション</span>, que é um apartamento, não uma mansão." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta recebe uma correção com o motivo e um link para a regra gramatical. Cada palavra japonesa pode ser tocada para ver a leitura, o significado, as formas e o áudio." },
+        { "title": "Tradução nos dois sentidos e pronúncia", "text": "Você traduz do português para o japonês e do japonês para o português, e os exercícios de fala avaliam a sua pronúncia de frases em japonês, palavra por palavra." },
+        { "title": "Armadilhas comuns", "text": "Doze séries curtas sobre os erros frequentes de quem fala português, como <span lang=\"ja\">に</span> ou <span lang=\"ja\">で</span>, <span lang=\"ja\">は</span> e <span lang=\"ja\">が</span>, sons longos e curtos, dar e receber e um verbo em português que vira vários em japonês." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Planos",
+      "heading": "O que é grátis e o que faz parte do Premium",
+      "columns": ["", "Grátis", "Premium"],
+      "rows": [
+        ["O curso", "Os 80 módulos em oito fases, do hiragana ao nível avançado", "O mesmo"],
+        ["Referência gramatical, prática de palavras, armadilhas comuns, teste de nivelamento", "Incluídos", "Incluídos"],
+        ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
+        ["Cursos de especialização", "—", "13 cursos com 117 módulos no total"],
+        ["Simulados do JLPT", "—", "Dois simulados cronometrados para cada um dos cinco níveis, do N5 ao N1"],
+        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 38 conversas com um personagem de IA"],
+        ["19 textos sobre como o Japão funciona, seis séries de expressões idiomáticas", "—", "Incluídos"],
+        ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
+        ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
+      ],
+      "note": "O Premium custa 8,99 € por mês ou 69,99 € por ano e pode ser cancelado a qualquer momento; ele continua até o fim do período pago."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exames",
+      "heading": "Simulados do JLPT",
+      "intro": "O curso tem simulados cronometrados do Exame de Proficiência em Língua Japonesa (<span lang=\"ja\">日本語能力試験</span>), dois para cada um dos seus cinco níveis, com as instruções e as explicações em português. Como a prova real, eles avaliam conhecimento da língua, leitura e compreensão auditiva; o JLPT não tem prova de escrita nem prova oral. <a href=\"/pt/exams/jlpt\">O que os simulados cobrem e em que diferem da prova real</a>.",
+      "items": [
+        "<b>N5</b>, o primeiro nível, para quem concluiu a Fase 3",
+        "<b>N4</b>",
+        "<b>N3</b>, o nível intermediário",
+        "<b>N2</b>, para quem concluiu a Fase 7",
+        "<b>N1</b>, o nível mais alto, para quem concluiu a Fase 8"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Especializações",
+      "heading": "13 cursos de japonês profissional",
+      "intro": "Cada curso de especialização tem nove módulos em três etapas: Fundamentos depois da Fase 3, Vocabulário de trabalho depois da Fase 5 e Nível profissional depois da Fase 7. Cada um ensina o vocabulário e o registro de uma área.",
+      "items": [
+        "Política e governo",
+        "Direito e prática jurídica",
+        "Meio ambiente e sustentabilidade",
+        "Negócios e gestão",
+        "Finanças, bancos e economia",
+        "Medicina e saúde",
+        "Software e TI",
+        "Ciência e vida acadêmica",
+        "Engenharia, indústria e energia",
+        "Jornalismo e mídia",
+        "Diplomacia e relações internacionais",
+        "Turismo e hotelaria",
+        "Esporte e fitness"
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "Preciso saber hiragana antes de começar?", "answer": "Não. A primeira fase começa pelo hiragana, depois vêm o katakana e a digitação em kana no celular ou no computador, antes de qualquer kanji. O romaji só aparece como apoio nessa primeira fase." },
+        { "question": "Quantos kanji o curso ensina?", "answer": "Cerca de 1.000, passo a passo a partir da segunda fase, com furigana que você pode esconder. As antigas especificações do JLPT previam cerca de 2.000 kanji no nível que o N1 substituiu, então aprender o restante, sobretudo para a leitura, faz parte da preparação para o N1." },
+        { "question": "O curso prepara para o JLPT?", "answer": "As fases seguem a gramática do N5 ao N1, e o Premium tem dois simulados cronometrados para cada nível. Eles mostram a proporção de pontos que você fez, não uma nota do JLPT, e nenhum curso pode prometer aprovação." },
+        { "question": "O curso de japonês é grátis mesmo?", "answer": "Sim. Os 80 módulos, a referência gramatical, a prática de palavras, o teste de nivelamento e 5 perguntas por dia à IA são grátis. Os simulados do JLPT, as especializações, as histórias, a prática de conversação e os outros extras fazem parte do Premium." },
+        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 38 situações e praticar a pronúncia com frases que você digita." },
+        { "question": "Já sei um pouco de japonês. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo hiragana, ou de onde você estiver.",
+    "text": "Entre na sua conta, faça o teste de nivelamento se já sabe um pouco de japonês e abra o primeiro módulo."
+  },
+  "trademark": "O Exame de Proficiência em Língua Japonesa (JLPT, <span lang=\"ja\">日本語能力試験</span>) é aplicado pela Fundação Japão e pela Japan Educational Exchanges and Services. O Glossa não tem vínculo com elas nem é endossado por elas."
+}

@@ -69,12 +69,14 @@
   <url><loc>https://glossa.study/es/exams/german</loc></url>
   <url><loc>https://glossa.study/es/exams/</loc></url>
   <url><loc>https://glossa.study/es/exams/italian</loc></url>
+  <url><loc>https://glossa.study/es/exams/jlpt</loc></url>
   <url><loc>https://glossa.study/es/exams/topik</loc></url>
   <url><loc>https://glossa.study/es/courses/english</loc></url>
   <url><loc>https://glossa.study/es/courses/french</loc></url>
   <url><loc>https://glossa.study/es/courses/german</loc></url>
   <url><loc>https://glossa.study/es/courses/</loc></url>
   <url><loc>https://glossa.study/es/courses/italian</loc></url>
+  <url><loc>https://glossa.study/es/courses/japanese</loc></url>
   <url><loc>https://glossa.study/es/courses/korean</loc></url>
   <url><loc>https://glossa.study/es/courses/portuguese</loc></url>
   <url><loc>https://glossa.study/fr/courses/english</loc></url>
@@ -85,8 +87,11 @@
   <url><loc>https://glossa.study/it/courses/french</loc></url>
   <url><loc>https://glossa.study/it/courses/</loc></url>
   <url><loc>https://glossa.study/it/courses/spanish</loc></url>
+  <url><loc>https://glossa.study/pt/exams/</loc></url>
+  <url><loc>https://glossa.study/pt/exams/jlpt</loc></url>
   <url><loc>https://glossa.study/pt/courses/english</loc></url>
   <url><loc>https://glossa.study/pt/courses/</loc></url>
+  <url><loc>https://glossa.study/pt/courses/japanese</loc></url>
   <url><loc>https://glossa.study/pt/courses/spanish</loc></url>
   <url><loc>https://glossa.study/fi/exams/</loc></url>
   <url><loc>https://glossa.study/fi/exams/tisus</loc></url>

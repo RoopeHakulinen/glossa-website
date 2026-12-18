@@ -1,0 +1,76 @@
+{
+  "title": "Exámenes de práctica JLPT, del N5 al N1 · Glossa",
+  "description": "Exámenes de práctica con tiempo para el JLPT, del N5 al N1, con un curso de japonés en español detrás: qué pide cada nivel, sus notas mínimas y qué falta.",
+  "card": { "title": "JLPT (japonés)", "text": "Dos exámenes de práctica con tiempo en cada nivel, del N5 al N1, con los tipos de tarea del examen real." },
+  "eyebrow": "Preparación de exámenes · Japonés",
+  "heading": "Prepárate para el <em>JLPT</em>, del N5 al N1.",
+  "lead": "Exámenes de práctica con tiempo para los cinco niveles del Examen de Aptitud en Lengua Japonesa, con conocimiento de la lengua, comprensión lectora y comprensión auditiva en los tipos de tarea del examen real y contenido original. Detrás hay un curso completo de japonés para hispanohablantes, del hiragana al nivel avanzado, para trabajar lo que los exámenes te muestren que te falta.",
+  "fineprint": "El curso de japonés es gratuito. Los exámenes de práctica forman parte de Premium, por 8,99 € al mes o 69,99 € al año. También disponible para angloparlantes y para quienes hablan portugués, chino, vietnamita, indonesio o coreano.",
+  "panel": {
+    "label": "Del examen de práctica 1 del N3, comprensión lectora",
+    "lang": "ja",
+    "title": "問題4（1）",
+    "text": "来週の水曜日、午後1時から5時まで、ビルの電気の点検があります。その間、エレベーターとコピー機は使えません。パソコンは使えますが、念のため、作業中のファイルは12時までに保存しておいてください。",
+    "question": "この連絡を読んだ社員は、水曜日に何をしなければならないか。",
+    "options": ["午後1時までにパソコンを止める。", "12時までにファイルを保存する。", "午後の会議を中止する。", "エレベーターの点検を手伝う。"],
+    "note": "Los textos y las preguntas están en japonés, como en el examen real; las instrucciones, en español."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "eyebrow": "El examen",
+      "heading": "Qué pide cada nivel",
+      "intro": "El JLPT (<span lang=\"ja\">日本語能力試験</span>) lo organizan la Fundación Japón fuera de Japón y Japan Educational Exchanges and Services (JEES) en Japón. Tiene cinco niveles, del N5, el más fácil, al N1, y cada uno es un examen independiente: puedes presentar cualquier nivel sin haber aprobado el anterior. Evalúa solo la comprensión lectora y la auditiva, en papel, con todas las preguntas de opción múltiple. Cada nivel se aprueba con un total y un mínimo en cada sección de puntuación; no presentarse a una sección también significa reprobar.",
+      "columns": ["Nivel", "El examen real", "En los exámenes de práctica de Glossa"],
+      "rows": [
+        ["N5", "Vocabulario 20 minutos, gramática y comprensión lectora 40, comprensión auditiva 30. Para aprobar: 80 de 180 en total, al menos 38 de 120 en conocimiento de la lengua y comprensión lectora y 19 de 60 en comprensión auditiva.", "Todas las tareas, en dos secciones: conocimiento de la lengua y comprensión lectora (60 minutos) y comprensión auditiva (30 minutos). El JLPT no publica el número de preguntas del N5."],
+        ["N4", "Vocabulario 25 minutos, gramática y comprensión lectora 55, comprensión auditiva 35. Para aprobar: 90 de 180 en total, al menos 38 de 120 en conocimiento de la lengua y comprensión lectora y 19 de 60 en comprensión auditiva.", "Completos: todas las tareas con su número de preguntas, en dos secciones de 80 y 35 minutos."],
+        ["N3", "Vocabulario 30 minutos, gramática y comprensión lectora 70, comprensión auditiva 40. Para aprobar: 95 de 180 en total y al menos 19 de 60 en cada una de las tres secciones.", "Todas las tareas, con algo más de la mitad de las preguntas en conocimiento de la lengua y comprensión auditiva y unos dos tercios en comprensión lectora: 39, 20 y 21 minutos."],
+        ["N2", "Conocimiento de la lengua y comprensión lectora 105 minutos, comprensión auditiva 50. Para aprobar: 90 de 180 en total y al menos 19 de 60 en cada una de las tres secciones.", "Todas las tareas, 65 preguntas frente a unas 107: 45, 22 y 27 minutos."],
+        ["N1", "Conocimiento de la lengua y comprensión lectora 110 minutos, comprensión auditiva 55. Para aprobar: 100 de 180 en total y al menos 19 de 60 en cada una de las tres secciones.", "Todas las tareas, 69 preguntas frente a unas 108: 45, 31 y 30 minutos."]
+      ],
+      "note": "Según las guías del examen, el folleto y las páginas de resultados que publica el JLPT, revisados en octubre de 2026. El tiempo de la comprensión auditiva varía un poco según la duración de las grabaciones, y el JLPT advierte que el número de preguntas puede variar un poco de una convocatoria a otra."
+    },
+    {
+      "type": "reasons",
+      "eyebrow": "Qué incluye",
+      "heading": "Exámenes para practicar y un curso para aprender",
+      "items": [
+        { "title": "Dos exámenes de práctica por nivel", "text": "Diez exámenes con tiempo del N5 al N1, con textos y grabaciones originales en los tipos de tarea del JLPT: lectura de kanji, escritura, paráfrasis, uso, forma gramatical, composición de oraciones, textos de lectura, búsqueda de información y las tareas de comprensión auditiva. Las instrucciones están en español." },
+        { "title": "Notas mínimas en cada sección", "text": "Cada sección de puntuación es una sección propia del examen de práctica, y las notas mínimas del nivel se le aplican como proporción de puntos, para que veas qué sección te frena." },
+        { "title": "Un curso completo detrás", "text": "80 módulos en ocho fases que siguen la gramática del N5 al N1, explicados en español, con unos 1000 kanji enseñados paso a paso, para que cada punto débil tenga un módulo al que volver. Los exámenes del N5 están escritos para quien terminó la fase 3, y los del N1 para quien terminó la fase 8." },
+        { "title": "Correcciones que explican el porqué", "text": "Cada respuesta del curso recibe una explicación y un enlace a la regla gramatical. Cada palabra japonesa se puede tocar para ver su lectura, sus formas, su significado y su audio." }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Límites, sin rodeos",
+      "heading": "En qué se diferencian del examen real",
+      "items": [
+        "<b>No se da una puntuación del JLPT.</b> Las puntuaciones del JLPT son escaladas e igualadas entre convocatorias, no cuentas de respuestas correctas, así que un examen de práctica muestra solo la proporción de puntos de cada sección. Glossa no la convierte a la escala del JLPT y no puede decirte si aprobarías.",
+        "<b>Los exámenes del N3, el N2 y el N1 son más cortos</b> que el examen real, con todas las tareas y el tiempo reducido en proporción.",
+        "<b>La composición de oraciones</b> pide las cuatro piezas en orden, no solo la del espacio con estrella.",
+        "<b>La gramática del texto se escribe:</b> pones las palabras que faltan, con una pista bajo cada espacio, en lugar de elegir entre cuatro opciones.",
+        "<b>Las grabaciones se pueden repetir.</b> El examen real pone cada una una sola vez, así que escúchala una vez y luego responde. Cada grabación la lee una sola voz, con el nombre de quien habla.",
+        "<b>Sin ilustraciones.</b> Donde el examen real muestra una ilustración, la situación se describe con palabras. En el N4 y el N3 las opciones de la comprensión auditiva están escritas, también donde el examen real solo las dice en voz alta.",
+        "<b>Los kanji del N1.</b> El curso enseña unos 1000 kanji; las especificaciones anteriores del examen esperaban unos 2000 en el nivel que el N1 reemplazó, y los exámenes del N1 los usan, como el examen real."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Preguntas",
+      "heading": "Preguntas frecuentes",
+      "items": [
+        { "question": "¿Glossa es un curso oficial de preparación para el JLPT?", "answer": "No. Glossa no tiene relación con la Fundación Japón ni con Japan Educational Exchanges and Services. Los exámenes de práctica siguen las guías del examen que publica el JLPT, con contenido original. En la página web del JLPT hay preguntas de muestra y cuadernos oficiales de práctica; consúltalos para conocer el formato vigente." },
+        { "question": "¿Los exámenes incluyen expresión escrita u oral?", "answer": "No, porque el JLPT no tiene ninguna de las dos. Evalúa el conocimiento de la lengua, la comprensión lectora y la auditiva. El curso tiene ejercicios de expresión oral con corrección de la pronunciación, y Premium incluye práctica de conversación con un personaje de IA." },
+        { "question": "¿Para qué nivel practico?", "answer": "Cada nivel es un examen aparte, así que eliges uno. Las fases del curso siguen el N5 al N1, y los exámenes de cada nivel dicen para qué fase están escritos: la fase 3 para el N5, la fase 6 para el N4 y el N3, la fase 7 para el N2 y la fase 8 para el N1. Como en el examen real, las palabras por encima del nivel llevan su lectura." },
+        { "question": "¿Qué es gratis?", "answer": "Todo el curso de japonés, la gramática de referencia, la práctica de vocabulario y la prueba de nivel son gratuitos. Los exámenes de práctica JLPT, las especializaciones, la práctica de conversación, las historias y los demás extras forman parte de Premium." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Empieza con el curso y practica con los exámenes.",
+    "text": "Entra con Google, haz la prueba de nivel si ya sabes algo de japonés y abre el primer módulo o los exámenes JLPT. <a href=\"/es/courses/japanese\">Más sobre el curso de japonés para hispanohablantes</a>."
+  },
+  "trademark": "El Examen de Aptitud en Lengua Japonesa (Japanese-Language Proficiency Test, JLPT, <span lang=\"ja\">日本語能力試験</span>) lo organizan la Fundación Japón y Japan Educational Exchanges and Services. Glossa no está afiliada a ellas ni cuenta con su respaldo."
+}

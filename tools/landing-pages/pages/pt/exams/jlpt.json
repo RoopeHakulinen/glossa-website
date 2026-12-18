@@ -1,0 +1,75 @@
+{
+  "title": "Simulados do JLPT, do N5 ao N1 · Glossa",
+  "description": "Simulados cronometrados do JLPT do N5 ao N1, com um curso de japonês em português por trás: o que cada nível pede, as notas mínimas e o que fica de fora.",
+  "card": { "title": "JLPT (japonês)", "text": "Dois simulados cronometrados para cada nível do N5 ao N1, nos formatos de tarefa da prova real." },
+  "eyebrow": "Preparação para exames · Japonês",
+  "heading": "Prepare-se para o <em>JLPT</em>, do N5 ao N1.",
+  "lead": "Simulados cronometrados do Exame de Proficiência em Língua Japonesa nos cinco níveis, com conhecimento da língua, leitura e compreensão auditiva nos formatos de tarefa da prova real e conteúdo original, com as instruções e as explicações em português. Por trás deles há um curso completo de japonês para falantes de português, do hiragana ao nível avançado, para você trabalhar o que os simulados mostrarem que falta.",
+  "fineprint": "O curso de japonês é grátis. Os simulados fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano. Também disponível para falantes de inglês, espanhol, chinês, vietnamita, indonésio e coreano.",
+  "panel": {
+    "label": "Do simulado 1 do N3, leitura",
+    "lang": "ja",
+    "title": "問題4（1）",
+    "text": "来週の水曜日、午後1時から5時まで、ビルの電気の点検があります。その間、エレベーターとコピー機は使えません。パソコンは使えますが、念のため、作業中のファイルは12時までに保存しておいてください。",
+    "question": "この連絡を読んだ社員は、水曜日に何をしなければならないか。",
+    "options": ["午後1時までにパソコンを止める。", "12時までにファイルを保存する。", "午後の会議を中止する。", "エレベーターの点検を手伝う。"]
+  },
+  "sections": [
+    {
+      "type": "table",
+      "eyebrow": "O exame",
+      "heading": "O que cada nível pede",
+      "intro": "O JLPT (<span lang=\"ja\">日本語能力試験</span>) é aplicado pela Fundação Japão fora do Japão e pela Japan Educational Exchanges and Services (JEES) no Japão. Ele tem cinco níveis, do N5, o mais fácil, ao N1, e cada nível é uma prova independente: você pode fazer qualquer nível sem ter passado no anterior. A prova avalia só leitura e compreensão auditiva, em papel, e todas as questões são de múltipla escolha. Para ser aprovado em qualquer nível, é preciso atingir uma nota total e uma nota mínima em cada seção de pontuação; quem falta a uma parte da prova também é reprovado.",
+      "columns": ["Nível", "A prova real", "Nos simulados do Glossa"],
+      "rows": [
+        ["N5", "Vocabulário 20 minutos, gramática e leitura 40, compreensão auditiva 30. Aprovação: 80 de 180 no total, com pelo menos 38 de 120 em conhecimento da língua e leitura e 19 de 60 em compreensão auditiva.", "Todas as tarefas, em duas seções: conhecimento da língua e leitura (60 minutos) e compreensão auditiva (30 minutos). O JLPT não publica o número de questões do N5."],
+        ["N4", "Vocabulário 25 minutos, gramática e leitura 55, compreensão auditiva 35. Aprovação: 90 de 180 no total, com pelo menos 38 de 120 em conhecimento da língua e leitura e 19 de 60 em compreensão auditiva.", "Duração completa: todas as tarefas com o seu número de questões, em duas seções de 80 e 35 minutos."],
+        ["N3", "Vocabulário 30 minutos, gramática e leitura 70, compreensão auditiva 40. Aprovação: 95 de 180 no total e pelo menos 19 de 60 em cada uma das três seções.", "Todas as tarefas, com pouco mais da metade das questões em conhecimento da língua e em compreensão auditiva e cerca de dois terços em leitura: 39, 20 e 21 minutos."],
+        ["N2", "Conhecimento da língua e leitura 105 minutos, compreensão auditiva 50. Aprovação: 90 de 180 no total e pelo menos 19 de 60 em cada uma das três seções.", "Todas as tarefas, 65 questões contra cerca de 107: 45, 22 e 27 minutos."],
+        ["N1", "Conhecimento da língua e leitura 110 minutos, compreensão auditiva 55. Aprovação: 100 de 180 no total e pelo menos 19 de 60 em cada uma das três seções.", "Todas as tarefas, 69 questões contra cerca de 108: 45, 31 e 30 minutos."]
+      ],
+      "note": "Segundo as especificações da prova, o guia e as páginas de resultados publicados pelo JLPT, verificados em outubro de 2026. O tempo da compreensão auditiva varia um pouco com a duração das gravações, e o JLPT avisa que o número de questões pode variar um pouco de uma prova para outra."
+    },
+    {
+      "type": "reasons",
+      "eyebrow": "O que você tem",
+      "heading": "Simulados para praticar e um curso para aprender",
+      "items": [
+        { "title": "Dois simulados para cada nível", "text": "Dez simulados cronometrados do N5 ao N1, com textos e gravações originais nos formatos de tarefa do JLPT: leitura de kanji, ortografia, paráfrases, uso, forma gramatical, montagem de frases, textos de leitura, busca de informações e as tarefas de compreensão auditiva. As instruções e as explicações estão em português; os textos e as questões, em japonês, como na prova real." },
+        { "title": "Notas mínimas em cada seção", "text": "Cada seção de pontuação é uma seção própria do simulado, e as notas mínimas do nível são aplicadas a ela como proporções de pontos, para você ver qual seção está segurando o seu resultado." },
+        { "title": "Um curso completo por trás", "text": "80 módulos em oito fases que seguem a gramática do N5 ao N1, explicados em português, com cerca de 1.000 kanji ensinados passo a passo, para que cada ponto fraco num simulado tenha um módulo ao qual voltar. Os simulados do N5 foram escritos para quem concluiu a Fase 3, e os do N1 para quem concluiu a Fase 8." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta do curso recebe uma correção com o motivo e um link para a regra gramatical. Cada palavra japonesa pode ser tocada para ver a leitura, as formas, o significado e o áudio." }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Limites, sem rodeios",
+      "heading": "Em que os simulados diferem da prova real",
+      "items": [
+        "<b>Não há nota do JLPT.</b> As notas do JLPT são escalonadas e equiparadas entre as aplicações, não contagens de respostas certas, então um simulado mostra só a proporção de pontos em cada seção. O Glossa não a converte numa nota do JLPT e não pode dizer se você seria aprovado.",
+        "<b>Os simulados do N3, do N2 e do N1 são mais curtos</b> que a prova real, com todas as tarefas mantidas e o tempo reduzido na mesma proporção.",
+        "<b>Na montagem de frases</b> você põe as quatro partes em ordem, em vez de marcar só a que cai no espaço com estrela.",
+        "<b>A gramática do texto é digitada:</b> você escreve as palavras que faltam, com uma dica embaixo de cada lacuna, em vez de escolher entre quatro alternativas.",
+        "<b>As gravações podem ser repetidas.</b> A prova real toca cada uma uma vez só; então ouça uma vez e depois responda. Cada gravação é lida por uma única voz, com o nome de quem fala.",
+        "<b>Sem ilustrações.</b> Onde a prova real mostra uma ilustração, a situação é descrita em palavras. No N4 e no N3, as alternativas da compreensão auditiva aparecem por escrito mesmo onde a prova real só as fala.",
+        "<b>Kanji no N1.</b> O curso ensina cerca de 1.000 kanji; as antigas especificações previam cerca de 2.000 no nível que o N1 substituiu, e os simulados do N1 os usam, como a prova real."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "O Glossa é um curso oficial de preparação para o JLPT?", "answer": "Não. O Glossa não tem vínculo com a Fundação Japão nem com a Japan Educational Exchanges and Services. Os simulados seguem as especificações publicadas pelo JLPT, com conteúdo original. O site do JLPT tem as suas próprias questões de exemplo e apostilas oficiais de prática; consulte-os para conhecer o formato atual." },
+        { "question": "Os simulados têm prova de escrita ou oral?", "answer": "Não, porque o JLPT não tem nenhuma das duas. Ele avalia conhecimento da língua, leitura e compreensão auditiva. O curso tem exercícios de fala com avaliação da pronúncia, e o Premium tem prática de conversação com um personagem de IA." },
+        { "question": "Para que nível devo me preparar?", "answer": "Cada nível é uma prova independente, então você escolhe um. As fases do curso seguem o N5 ao N1, e os simulados de cada nível dizem para que fase foram escritos: a Fase 3 para o N5, a Fase 7 para o N2 e a Fase 8 para o N1. Como na prova real, as palavras acima do nível trazem a leitura." },
+        { "question": "O que é grátis?", "answer": "Todo o curso de japonês, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. Os simulados do JLPT, as especializações, a prática de conversação, as histórias e os outros extras fazem parte do Premium." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo curso, pratique com os simulados.",
+    "text": "Entre na sua conta, faça o teste de nivelamento se já sabe um pouco de japonês e abra o primeiro módulo ou os simulados do JLPT. <a href=\"/pt/courses/japanese\">Mais sobre o curso de japonês para falantes de português</a>."
+  },
+  "trademark": "O Exame de Proficiência em Língua Japonesa (JLPT, <span lang=\"ja\">日本語能力試験</span>) é aplicado pela Fundação Japão e pela Japan Educational Exchanges and Services. O Glossa não tem vínculo com elas nem é endossado por elas."
+}
