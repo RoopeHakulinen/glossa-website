@@ -5,7 +5,7 @@
   "eyebrow": "Exam preparation · Brazilian Portuguese",
   "heading": "Practise for the <em>Celpe-Bras</em> written part.",
   "lead": "Timed practice papers with the four integrated tasks of the Celpe-Bras written part: a TV report, a recording and two written texts, each followed by a text you write in Portuguese. Behind them is a complete Brazilian Portuguese course from first words to C1, so you can work on whatever the papers show you are missing.",
-  "fineprint": "The Brazilian Portuguese course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Spanish speakers.",
+  "fineprint": "The Brazilian Portuguese course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Spanish, Italian and French speakers.",
   "panel": {
     "label": "From practice paper 1, Tarefa 1 (the report's soundtrack, shown as text)",
     "lang": "pt-BR",
@@ -81,7 +81,7 @@
         { "question": "Which level will I get?", "answer": "Glossa cannot say. The level depends on the lower of your written and oral grades, and the papers cover only the written part and give no grade." },
         { "question": "Do the papers cover European Portuguese exams?", "answer": "No. The Celpe-Bras certifies Brazilian Portuguese, and so does the course. The CAPLE certificates of the University of Lisbon test European Portuguese and are not covered." },
         { "question": "What is free?", "answer": "The whole Brazilian Portuguese course from A1 to C1, the grammar reference, word practice and the placement test are free. The Celpe-Bras papers, conversation practice, stories and the other extras are part of Premium. See the <a href=\"/courses/portuguese\">course page</a>." },
-        { "question": "I speak Spanish. Is there a course for me?", "answer": "Yes. Brazilian Portuguese for Spanish speakers has the same four papers, with the instructions in Spanish. See the <a href=\"/es/exams/celpe-bras\">page in Spanish</a>." }
+        { "question": "I speak Spanish, Italian or French. Is there a course for me?", "answer": "Yes. Brazilian Portuguese for Spanish, Italian and French speakers has the same four papers, with the instructions in that language. For Spanish, see the <a href=\"/es/exams/celpe-bras\">page in Spanish</a>." }
       ]
     }
   ],

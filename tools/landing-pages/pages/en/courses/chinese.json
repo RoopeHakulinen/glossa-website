@@ -97,7 +97,7 @@
         { "question": "Does the course prepare me for the HSK?", "answer": "The tiers follow HSK 1 to HSK 7–9, and Premium has two timed practice papers at each level of the new HSK. The papers show the share of points you got, not an HSK score, and no course can promise a pass." },
         { "question": "Is the Chinese course really free?", "answer": "Yes. All 80 modules, the grammar reference, word practice, the placement test and 5 Ask AI questions a day are free. The HSK papers, specializations, stories, conversation practice and the other extras are part of Premium." },
         { "question": "Can I practise speaking and tones?", "answer": "The course's speaking exercises give feedback on your pronunciation word by word. With Premium you can also hold typed or spoken conversations with an AI character in 36 everyday and work situations, and practise pronunciation on sentences you type." },
-        { "question": "I speak Japanese. Is there a course for me?", "answer": "Yes. Chinese is also taught with explanations in Japanese, <span lang=\"ja\">日本語話者のための中国語</span>, with 80 modules, the same HSK levels, and the grammar and characters compared with Japanese." }
+        { "question": "I speak Japanese, Korean or Vietnamese. Is there a course for me?", "answer": "Yes. Chinese is also taught with explanations in Japanese, <span lang=\"ja\">日本語話者のための中国語</span>, in Korean, <span lang=\"ko\">한국어 화자를 위한 중국어</span>, and in Vietnamese, <span lang=\"vi\">Tiếng Trung cho người nói tiếng Việt</span>, each with 80 modules, the same HSK levels, and the grammar and characters compared with that language." }
       ]
     }
   ],

@@ -5,7 +5,7 @@
   "eyebrow": "Exam preparation · Turkish",
   "heading": "Practise for the <em>TYS</em> in Turkish.",
   "lead": "Timed practice papers for the reading, listening and writing parts of the <span lang=\"tr\">Türkçe Yeterlik Sınavı</span>, the Turkish proficiency exam that universities in Türkiye accept. Behind them is a complete Turkish course from first words to C1, so you can work on whatever the papers show you are missing.",
-  "fineprint": "The Turkish course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year.",
+  "fineprint": "The Turkish course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Arabic and Russian speakers.",
   "panel": {
     "label": "From practice paper 1, reading",
     "lang": "tr",
@@ -74,7 +74,8 @@
         { "question": "Is Glossa connected with the Yunus Emre Institute?", "answer": "No. Glossa is not affiliated with or endorsed by the Yunus Emre Institute. The papers follow its published exam description, with original content." },
         { "question": "Will the papers tell me which level I would get?", "answer": "No. The institute gives no fixed pass mark and calculates scores with modern test theory, so Glossa shows the share of points you scored and nothing more." },
         { "question": "What is free?", "answer": "The whole Turkish course from A1 to C1, the grammar reference and word practice are free. The TYS practice papers, conversation practice, stories and the other extras are part of Premium." },
-        { "question": "Is the TYS the right exam for me?", "answer": "The institute describes it as an exam for university study and work in Türkiye. Check with the university or employer you are applying to which certificate and level they ask for." }
+        { "question": "Is the TYS the right exam for me?", "answer": "The institute describes it as an exam for university study and work in Türkiye. Check with the university or employer you are applying to which certificate and level they ask for." },
+        { "question": "I speak Arabic or Russian. Is there a course for me?", "answer": "Yes. Turkish for Arabic speakers and Turkish for Russian speakers have the same TYS papers, with the instructions and descriptions in that language." }
       ]
     }
   ],

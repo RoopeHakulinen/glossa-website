@@ -87,7 +87,8 @@
         { "question": "How far does the course go?", "answer": "From first words to C1, in eight tiers. The last tiers cover formal and official Turkish, style, spoken Turkish and literature." },
         { "question": "Which Turkish does it teach?", "answer": "The standard Turkish of Türkiye, spelled by the rules of the Turkish Language Association (<span lang=\"tr\">Türk Dil Kurumu</span>)." },
         { "question": "Can I practise speaking?", "answer": "The Turkish in the course comes with audio, and Premium has conversation practice with an AI character. There is no rating of your pronunciation, because the speech assessment Glossa uses does not cover Turkish." },
-        { "question": "Does it prepare me for the TYS?", "answer": "The course teaches Turkish up to C1, and Premium adds two timed practice papers for the TYS. The papers have no speaking test and are shorter than the real exam in reading and listening. The <a href=\"/exams/turkish\">exam page</a> has the details." }
+        { "question": "Does it prepare me for the TYS?", "answer": "The course teaches Turkish up to C1, and Premium adds two timed practice papers for the TYS. The papers have no speaking test and are shorter than the real exam in reading and listening. The <a href=\"/exams/turkish\">exam page</a> has the details." },
+        { "question": "I speak Arabic or Russian. Is there a course for me?", "answer": "Yes. Turkish is also taught with explanations in Arabic and in Russian, with the same 76 modules, specializations and TYS papers, and the grammar compared with that language." }
       ]
     }
   ],
