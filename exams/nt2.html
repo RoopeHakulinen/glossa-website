@@ -1076,7 +1076,17 @@
           return
         }
         if (valid) {
-          fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          // A utm_source stays in the address for Google Analytics, so count its arrival once per tab.
+          let counted = false
+          if (!parameters.get('ref')) {
+            try {
+              counted = sessionStorage.getItem('glossa.refCountedUtm') === source
+              sessionStorage.setItem('glossa.refCountedUtm', source)
+            } catch {}
+          }
+          if (!counted) {
+            fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          }
           // A reload would count again, and a copied address would carry someone else's source.
           const address = new URL(location.href)
           address.searchParams.delete('ref')
