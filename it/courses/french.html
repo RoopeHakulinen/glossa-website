@@ -13,6 +13,7 @@
     <link rel="alternate" hreflang="de" href="https://glossa.study/de/courses/french" />
     <link rel="alternate" hreflang="es" href="https://glossa.study/es/courses/french" />
     <link rel="alternate" hreflang="it" href="https://glossa.study/it/courses/french" />
+    <link rel="alternate" hreflang="pt-BR" href="https://glossa.study/pt/courses/french" />
     <link rel="alternate" hreflang="fi" href="https://glossa.study/fi/courses/french" />
     <link rel="alternate" hreflang="ru" href="https://glossa.study/ru/courses/french" />
     <link rel="alternate" hreflang="uk" href="https://glossa.study/uk/courses/french" />
@@ -818,6 +819,7 @@
             <li><a href="/de/courses/french" hreflang="de" lang="de"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-de" /></svg></span>Deutsch</a></li>
             <li><a href="/es/courses/french" hreflang="es" lang="es"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Español</a></li>
             <li><a href="/it/courses/french" hreflang="it" lang="it" aria-current="page"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-it" /></svg></span>Italiano</a></li>
+            <li><a href="/pt/courses/french" hreflang="pt-BR" lang="pt-BR"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-br" /></svg></span>Português</a></li>
             <li><a href="/fi/courses/french" hreflang="fi" lang="fi"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-fi" /></svg></span>Suomi</a></li>
             <li><a href="/ru/courses/french" hreflang="ru" lang="ru"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-ru" /></svg></span>Русский</a></li>
             <li><a href="/uk/courses/french" hreflang="uk" lang="uk"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-ua" /></svg></span>Українська</a></li>
@@ -982,6 +984,8 @@
           </div>
           <ul class="link-grid">
             <li><a href="/it/courses/english"><b>Inglese</b><span>L’inglese americano dall’A1 al C1 spiegato in italiano, con la grammatica a confronto con l’italiano e simulazioni d’esame IELTS, TOEFL e Cambridge.</span></a></li>
+            <li><a href="/it/courses/german"><b>Tedesco</b><span>Il tedesco di Germania dall’A1 al C1 spiegato in italiano, centrato su ciò che è nuovo o diverso, con simulazioni d’esame Goethe e TestDaF.</span></a></li>
+            <li><a href="/it/courses/portuguese"><b>Portoghese brasiliano</b><span>Il portoghese del Brasile dall’A1 al C1 spiegato in italiano, centrato su ciò che è diverso, con simulazioni d’esame Celpe-Bras.</span></a></li>
             <li><a href="/it/courses/spanish"><b>Spagnolo</b><span>Lo spagnolo di Spagna dall’A1 al C1, a partire da ciò che l’italiano già insegna, con attenzione a ciò che è diverso.</span></a></li>
           </ul>
         </section>
@@ -1012,13 +1016,17 @@
       </footer>
     </div>
     <script>
-      // A link shared with ?ref=… names where it was posted. The visit is counted by the app's server
+      // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
+      // assistants such as ChatGPT add to their links. The visit is counted by the app's server
       // (one per name and day, no cookies), and the name is passed on in links to the app, so a new
       // account there records it too. Kept for the tab so it survives moving between these pages.
       ;(() => {
         const key = 'glossa.ref'
-        const fromLink = (new URLSearchParams(location.search).get('ref') ?? '').trim().toLowerCase()
-        const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
+        const parameters = new URLSearchParams(location.search)
+        const [fromReference, fromUtm] = ['ref', 'utm_source'].map((name) => (parameters.get(name) ?? '').trim().toLowerCase())
+        const pattern = /^[a-z0-9][a-z0-9._-]{0,63}$/
+        const fromLink = pattern.test(fromReference) ? fromReference : fromUtm
+        const valid = pattern.test(fromLink)
         let source = valid ? fromLink : null
         try {
           if (source) {
@@ -1031,7 +1039,17 @@
           return
         }
         if (valid) {
-          fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          // A utm_source stays in the address for Google Analytics, so count its arrival once per tab.
+          let counted = false
+          if (fromLink !== fromReference) {
+            try {
+              counted = sessionStorage.getItem('glossa.refCountedUtm') === source
+              sessionStorage.setItem('glossa.refCountedUtm', source)
+            } catch {}
+          }
+          if (!counted) {
+            fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          }
           // A reload would count again, and a copied address would carry someone else's source.
           const address = new URL(location.href)
           address.searchParams.delete('ref')

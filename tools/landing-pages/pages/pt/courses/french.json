@@ -1,0 +1,92 @@
+{
+  "title": "Curso de francês para falantes de português, A1 a C1 · Glossa",
+  "description": "Curso grátis de francês explicado em português do Brasil, do A1 ao C1 em 40 módulos focados no que é diferente do português. Simulados DELF, DALF e TCF.",
+  "card": { "title": "Francês", "text": "O francês da França do A1 ao C1, a partir do que o português já ensina, com simulados do DELF, do DALF e do TCF." },
+  "eyebrow": "Curso · Francês para falantes de português",
+  "heading": "Francês a partir do que <em>o português já ensina</em>.",
+  "lead": "Um curso de francês da França, do A1 ao C1, explicado em português do Brasil. Quem fala português lê muito francês desde o primeiro dia, então o curso não reensina o gênero, a concordância ou o <span lang=\"fr\">imparfait</span>: vai direto ao que é diferente, como o <span lang=\"fr\">u</span> e o <span lang=\"fr\">eu</span>, as letras mudas e a <span lang=\"fr\">liaison</span>, o pronome sujeito que não pode ser omitido, <span lang=\"fr\">ne … pas</span>, o partitivo, <span lang=\"fr\">en</span> e <span lang=\"fr\">y</span> e os falsos amigos.",
+  "fineprint": "O curso inteiro é grátis: os 40 módulos, a referência gramatical, a prática de palavras e o teste de nivelamento. Os simulados do DELF, do DALF e do TCF, as expressões idiomáticas e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.",
+  "panel": {
+    "label": "O curso: oito fases, 40 módulos",
+    "lang": "pt-BR",
+    "items": [
+      { "title": "Fase 1 · A1 · Sons e primeiras palavras", "text": "As vogais orais e nasais, as letras mudas e a <span lang=\"fr\">liaison</span>, <span lang=\"fr\">tu</span> e <span lang=\"fr\">vous</span>, o pronome sujeito obrigatório, artigos e gêneros que mudam, <span lang=\"fr\">avoir</span> e <span lang=\"fr\">il y a</span>." },
+      { "title": "Fase 2 · A1 · O presente e o dia a dia", "text": "Os verbos em <span lang=\"fr\">-er</span> e o <span lang=\"fr\">on</span> de “a gente”, os irregulares e <span lang=\"fr\">aller</span> + infinitivo, a negação, as perguntas, o partitivo." },
+      { "title": "Fase 3 · A2 · Adjetivos, o passé composé e a cidade", "text": "Possessivos sem artigo, o <span lang=\"fr\">passé composé</span> com <span lang=\"fr\">avoir</span> e com <span lang=\"fr\">être</span>, as preposições de lugar, os primeiros falsos amigos." },
+      { "title": "Fase 4 · A2 · O imparfait, os pronomes e a casa", "text": "O <span lang=\"fr\">imparfait</span> e o <span lang=\"fr\">plus-que-parfait</span>, os pronomes objeto que a fala brasileira omite ou troca por “ele”, <span lang=\"fr\">y</span> e <span lang=\"fr\">en</span>, <span lang=\"fr\">depuis</span>." },
+      { "title": "Fase 5 · B1 · O futuro, o condicional e o subjuntivo", "text": "O futuro depois de <span lang=\"fr\">quand</span>, <span lang=\"fr\">si</span> com o <span lang=\"fr\">imparfait</span>, o subjuntivo e <span lang=\"fr\">il faut que</span>, <span lang=\"fr\">c'est</span> e <span lang=\"fr\">il est</span>, os verbos para “ficar”." },
+      { "title": "Fase 6 · B1 · Mais subjuntivo, comparações e relativos", "text": "Subjuntivo ou indicativo, os comparativos e <span lang=\"fr\">tout</span>, os pronomes relativos, os verbos com outra preposição, mais falsos amigos." },
+      { "title": "Fase 7 · B2 · Discurso e nuances", "text": "A voz passiva e <span lang=\"fr\">se faire</span>, o discurso indireto, o condicional composto e o <span lang=\"fr\">gérondif</span>, os hábitos do português que aparecem no francês." },
+      { "title": "Fase 8 · C1 · Nível avançado", "text": "Conectores e ênfase, expressões idiomáticas, o <span lang=\"fr\">passé simple</span> e o francês fora da França, registro e escrita, tradução do português." }
+    ],
+    "note": "As oito fases são grátis. O teste de nivelamento mostra em que fase você pode começar."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Como ensina",
+      "heading": "O que o curso ensina, e como",
+      "items": [
+        { "title": "Feito para quem fala português", "text": "O que o português já dá, como o gênero, a concordância, o <span lang=\"fr\">imparfait</span>, o condicional e o subjuntivo depois de “é preciso que”, é dito numa frase. Por isso o curso tem 40 módulos, e não os 76 do curso de francês para falantes de inglês: cada um se concentra no que muda." },
+        { "title": "O erro típico, com nome", "text": "Cada módulo de gramática compara com o português, aponta o erro que quem fala português costuma cometer e dá a forma francesa: <span lang=\"fr\">Il y a un parc ici</span> para “tem um parque aqui”, <span lang=\"fr\">il est venu</span> com <span lang=\"fr\">être</span>, <span lang=\"fr\">Je l'ai vu</span> onde a fala brasileira diz “vi ele”." },
+        { "title": "Sem futuro do subjuntivo nem infinitivo pessoal", "text": "Onde o português diz “quando ele vier” ou “se você quiser”, o francês usa o futuro depois de <span lang=\"fr\">quand</span> (<span lang=\"fr\">Quand il viendra, on mangera</span>) e o presente depois de <span lang=\"fr\">si</span>. Onde o português usa o infinitivo pessoal, o francês pede uma oração com o subjuntivo." },
+        { "title": "Falsos amigos e armadilhas", "text": "Três módulos de falsos amigos, de <span lang=\"fr\">rester</span>, que é “ficar”, a <span lang=\"fr\">attendre</span>, que é “esperar”, um módulo sobre os hábitos do português que aparecem no francês e doze séries curtas sobre os erros frequentes, como os artigos, as preposições e os pronomes." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta recebe uma correção com o motivo e um link para a regra gramatical. O progresso aparece como a parte do curso que você concluiu e o nível do seu vocabulário." },
+        { "title": "Cada palavra pode ser aberta", "text": "Toque em qualquer palavra em francês de uma lição, um exercício ou um texto para ver o significado, as formas e o áudio da pronúncia. Os exercícios de fala recebem correção da pronúncia, palavra por palavra." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Planos",
+      "heading": "O que é grátis e o que faz parte do Premium",
+      "columns": ["", "Grátis", "Premium"],
+      "rows": [
+        ["O curso", "Os 40 módulos em oito fases, do A1 ao C1", "O mesmo"],
+        ["Referência gramatical, prática de palavras, armadilhas comuns, teste de nivelamento", "Incluídos", "Incluídos"],
+        ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
+        ["Exames", "—", "Simulados cronometrados do DELF, do A1 ao B2, do DALF C1 e C2, do TCF e do TCF IRN"],
+        ["Expressões idiomáticas", "—", "Seis séries de expressões idiomáticas francesas"],
+        ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
+        ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
+      ],
+      "note": "O Premium custa 8,99 € por mês ou 69,99 € por ano e pode ser cancelado a qualquer momento; ele continua até o fim do período pago. Este curso não tem especializações profissionais, histórias, prática de conversação nem textos sobre como o país funciona."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exames",
+      "heading": "Simulados do DELF, do DALF e do TCF",
+      "intro": [
+        "Há dois simulados cronometrados para cada um de oito exames de francês, nos formatos de tarefa de cada exame, com textos e gravações próprios e as instruções em português: 16 no total. A produção escrita é avaliada por IA segundo os critérios de cada exame. Formato dos exames conforme as descrições publicadas, verificado em outubro e novembro de 2026.",
+        "Em que diferem dos exames reais:"
+      ],
+      "items": [
+        "<b>Não há prova oral.</b> Os simulados cobrem a compreensão auditiva, a compreensão de leitura e a produção escrita; os do DALF C2 são só a prova escrita, com a extensão e o tempo reais.",
+        "<b>As partes de leitura e de compreensão auditiva são mais curtas</b>, com mais ou menos metade das questões e o tempo reduzido na mesma proporção. A produção escrita está completa.",
+        "<b>As gravações podem ser repetidas.</b> No exame, cada gravação toca um número fixo de vezes; ouça o mesmo número de vezes e depois responda.",
+        "<b>O resultado é a proporção de pontos.</b> O Glossa não o converte na pontuação nem no nível do TCF, e a avaliação da IA é uma estimativa, não a nota de um examinador.",
+        "<b>DELF</b> A1, A2, B1 e B2 e <b>DALF</b> C1 e C2, os diplomas do Ministério da Educação da França.",
+        "<b>TCF tout public</b>, o teste que situa você num nível de A1 a C2, e <b>TCF IRN</b>, o teste para os títulos de residência e a nacionalidade francesa."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "O curso de francês é grátis mesmo?", "answer": "Sim. Os 40 módulos do A1 ao C1, a referência gramatical, a prática de palavras, as armadilhas comuns e o teste de nivelamento são grátis, sem limite de lições. O Premium acrescenta os simulados do DELF, do DALF e do TCF, as expressões idiomáticas e os outros extras da tabela." },
+        { "question": "Preciso saber inglês ou um pouco de francês para começar?", "answer": "Não. O curso começa pelos sons e pelas primeiras palavras e é todo explicado em português do Brasil, comparando o francês com o português." },
+        { "question": "Até que nível o curso vai?", "answer": "Até o C1. A última fase trata dos conectores, da concessão e da ênfase, das expressões idiomáticas, do <span lang=\"fr\">passé simple</span>, do registro e da escrita, e da tradução do português para o francês." },
+        { "question": "Como o curso ensina a pronúncia francesa?", "answer": "A primeira fase começa pelos sons que o português não tem ou tem de outro jeito: o <span lang=\"fr\">u</span> e o <span lang=\"fr\">eu</span>, as vogais nasais do francês, as letras finais que não se pronunciam e não ganham vogal depois, o <span lang=\"fr\">t</span> e o <span lang=\"fr\">d</span> que nunca viram “tchi” e “dji”, o <span lang=\"fr\">r</span> e a <span lang=\"fr\">liaison</span>. Os exercícios de fala avaliam a sua pronúncia palavra por palavra." },
+        { "question": "Por que o francês não deixa omitir o sujeito, como o português?", "answer": "Porque na fala muitas formas do verbo soam iguais: <span lang=\"fr\">parle</span>, <span lang=\"fr\">parles</span> e <span lang=\"fr\">parlent</span> se pronunciam do mesmo jeito, e só o pronome mostra quem fala. O curso trata disso já na primeira fase: “sou brasileiro” é <span lang=\"fr\">Je suis brésilien</span>, nunca só <span lang=\"fr\">suis brésilien</span>." },
+        { "question": "Que francês eu aprendo?", "answer": "O francês padrão da França, com áudio em voz francesa. Um módulo da última fase trata do francês fora da França, como o da Bélgica, da Suíça e do Québec." },
+        { "question": "O Glossa prepara para o DELF, o DALF ou o TCF?", "answer": "O curso cobre a gramática e o vocabulário do A1 ao C1, e o Premium acrescenta dois simulados cronometrados para cada nível do DELF e do DALF, para o TCF tout public e para o TCF IRN. Eles não incluem a prova oral nem dizem se você seria aprovado: são prática, não uma previsão do seu resultado. O Glossa não tem vínculo com o France Éducation international." },
+        { "question": "Já sei um pouco de francês. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo primeiro módulo ou descubra o seu nível.",
+    "text": "Entre na sua conta, faça o teste de nivelamento se já sabe um pouco de francês e abra o módulo que ele sugerir."
+  },
+  "trademark": "O DELF e o DALF são diplomas do Ministério da Educação da França, elaborados pelo France Éducation international, que também elabora o TCF. O Glossa não tem vínculo com eles nem é endossado por eles."
+}

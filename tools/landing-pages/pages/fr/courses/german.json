@@ -1,0 +1,101 @@
+{
+  "title": "Cours d’allemand pour francophones, de A1 à C1 · Glossa",
+  "description": "Cours gratuit d’allemand expliqué en français, de A1 à C1 en 48 modules, centré sur ce qui est nouveau pour un francophone : les cas et l’ordre des mots.",
+  "card": { "title": "Allemand", "text": "L’allemand d’Allemagne de A1 à C1, expliqué en français et centré sur ce qui est nouveau pour un francophone, avec des examens blancs Goethe et TestDaF." },
+  "eyebrow": "Cours · Allemand pour francophones",
+  "heading": "Apprenez l’<em>allemand</em> à partir de votre français.",
+  "lead": "Un cours d’allemand standard d’Allemagne, de A1 à C1, écrit en français pour les francophones. L’allemand est plus loin du français que l’italien ou l’espagnol : le cours consacre donc l’essentiel de son temps à ce qui est nouveau, comme les voyelles longues et brèves sans nasales ni liaison, les trois genres qui ne coïncident pas avec ceux du français, le verbe en deuxième position et en fin de subordonnée, les cas, les verbes à particule séparable, les terminaisons de l’adjectif, une langue sans article partitif, <span lang=\"de\">nicht</span> et <span lang=\"de\">kein</span> face à « ne … pas », <span lang=\"de\">wenn</span>, <span lang=\"de\">als</span> et <span lang=\"de\">ob</span> pour « quand » et « si », et les faux amis. Ce qui fonctionne déjà comme en français est dit en une phrase.",
+  "fineprint": "Le cours complet, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs Goethe et TestDaF et les autres extras font partie de Premium, à 8,99 € par mois ou 69,99 € par an.",
+  "panel": {
+    "label": "Le cours : 8 paliers, 48 modules",
+    "items": [
+      { "title": "Palier 1 · A1 · Sons et premiers mots", "text": "Les voyelles longues et brèves et l’umlaut, <span lang=\"de\">ei</span>, <span lang=\"de\">eu</span> et <span lang=\"de\">ie</span> lus à l’allemande, <span lang=\"de\">du</span>, <span lang=\"de\">ihr</span> et <span lang=\"de\">Sie</span>, <span lang=\"de\">das ist</span> pour « c’est », les trois genres." },
+      { "title": "Palier 2 · A1 · Le présent et l’ordre des mots", "text": "<span lang=\"de\">Haben</span> et <span lang=\"de\">es gibt</span>, un nom sans partitif, le verbe en deuxième position, les questions sans « est-ce que », <span lang=\"de\">nicht</span>, <span lang=\"de\">kein</span> et <span lang=\"de\">sondern</span>." },
+      { "title": "Palier 3 · A1–A2 · Les cas et les verbes", "text": "L’accusatif et le datif, les verbes modaux, les verbes à particule séparable, les façons de dire « aimer », les prépositions et « chez »." },
+      { "title": "Palier 4 · A2 · Le passé et l’espace", "text": "Le <span lang=\"de\">Perfekt</span> avec <span lang=\"de\">haben</span> et avec <span lang=\"de\">sein</span>, un seul passé pour l’imparfait et le passé composé, <span lang=\"de\">wo?</span> et <span lang=\"de\">wohin?</span>, les verbes pronominaux, l’impératif." },
+      { "title": "Palier 5 · B1 · Subordonnées et adjectifs", "text": "Le verbe à la fin de la subordonnée, <span lang=\"de\">dass</span> avec l’indicatif, les terminaisons de l’adjectif, la comparaison, le <span lang=\"de\">Präteritum</span>, les premiers faux amis." },
+      { "title": "Palier 6 · B1 · Temps, cas et liens", "text": "<span lang=\"de\">Werden</span>, le génitif et les masculins faibles, les verbes à préposition pour « y » et « en », <span lang=\"de\">wenn</span>, <span lang=\"de\">als</span> et <span lang=\"de\">wann</span>, les relatives." },
+      { "title": "Palier 7 · B2 · Hypothèse, passif et discours indirect", "text": "Le <span lang=\"de\">Konjunktiv II</span>, <span lang=\"de\">lassen</span> pour « faire faire », le passif et les façons de dire « on », le discours indirect au <span lang=\"de\">Konjunktiv I</span>." },
+      { "title": "Palier 8 · C1 · Niveau avancé", "text": "Connecteurs, style nominal, formation des mots, particules modales et expressions idiomatiques, l’allemand d’Autriche et de Suisse, traduction depuis le français." }
+    ],
+    "note": "Les huit paliers sont gratuits."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Comment il enseigne",
+      "heading": "Un cours pensé pour qui parle déjà français",
+      "items": [
+        { "title": "Pas une traduction du cours en anglais", "text": "Un francophone a déjà un sujet qu’on ne peut pas omettre, « il pleut » pour <span lang=\"de\">es regnet</span>, « on » pour <span lang=\"de\">man</span>, deux auxiliaires au passé et les sons de <span lang=\"de\">ü</span> et <span lang=\"de\">ö</span>. Le cours le dit en une phrase et consacre les modules à ce que le français n’a pas." },
+        { "title": "L’erreur typique, nommée", "text": "Chaque module de grammaire compare avec le français, nomme l’erreur que fait un francophone (<span lang=\"de\">Es ist mein Bruder</span>, <span lang=\"de\">Ich gehe gut</span>, <span lang=\"de\">ihr</span> pour vouvoyer une personne) et donne la forme allemande correcte." },
+        { "title": "Des faux amis dans tout le cours", "text": "Deux modules de faux amis, des mots de tous les jours à ceux de la langue soutenue, en plus des faux amis de chaque thème, chaque paire enseignée une seule fois. Douze séries de pièges courants s’y ajoutent, des genres qui diffèrent aux phrases où le français met un subjonctif et l’allemand l’indicatif." },
+        { "title": "Des corrections qui expliquent pourquoi", "text": "Chaque réponse reçoit une explication et un lien vers la règle de grammaire, et les exercices manqués reviennent à la fin." },
+        { "title": "Chaque mot allemand se touche", "text": "Touchez n’importe quel mot d’une leçon, d’un exercice ou d’un texte pour voir son genre, son sens, ses formes et son audio, et l’ajouter à votre vocabulaire." },
+        { "title": "Une prononciation corrigée", "text": "Les exercices d’expression orale vérifient votre prononciation de phrases allemandes, mot par mot." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Offres",
+      "heading": "Ce qui est gratuit et ce qui fait partie de Premium",
+      "columns": ["", "Gratuit", "Premium"],
+      "rows": [
+        ["Le cours", "Les 48 modules en huit paliers, de A1 à C1", "Pareil"],
+        ["Grammaire de référence, révision du vocabulaire, test de positionnement", "Inclus", "Inclus"],
+        ["Pièges courants : faux amis, genres, ordre des mots, cas, registre", "Inclus", "Inclus"],
+        ["Interroger l’IA sur un mot, une phrase ou une réponse", "5 questions par jour", "50 questions par jour"],
+        ["Examens blancs Goethe-Zertifikat A1 à C2 et TestDaF", "Non", "Chronométrés, production écrite évaluée par l’IA"],
+        ["Leçons sur un thème que vous choisissez", "Non", "Inclus"],
+        ["Expressions idiomatiques", "Non", "Inclus"],
+        ["Entraînement à la prononciation sur des phrases que vous écrivez", "Non", "Inclus"],
+        ["Téléchargement des modules pour étudier hors connexion", "Non", "Inclus"]
+      ],
+      "note": "Premium coûte 8,99 € par mois ou 69,99 € par an. Vous pouvez résilier à tout moment."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Examens",
+      "heading": "Examens blancs pour le Goethe-Zertifikat et le TestDaF",
+      "intro": [
+        "Le cours comprend deux examens blancs chronométrés pour chacun de sept examens d’allemand, au format de leurs épreuves et avec des contenus originaux : 14 examens blancs, avec les consignes en français. Ils font partie de Premium.",
+        "En quoi ils diffèrent de l’examen réel : les épreuves de compréhension écrite et orale sont plus courtes, l’expression orale n’est pas incluse, et les résultats sont des parts de points, sans note officielle ni niveau TDN."
+      ],
+      "items": [
+        "<b>Goethe-Zertifikat</b> A1, A2, B1, B2, C1 et C2, du Goethe-Institut",
+        "<b>TestDaF</b>, l’examen pour étudier dans une université allemande"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Ce qu’il ne comprend pas",
+      "heading": "Un cours plus court que celui d’allemand pour anglophones",
+      "intro": "Comme il part de ce que vous savez en français, le cours compte 48 modules, contre 76 pour le cours d’allemand pour anglophones. Il n’a pas :",
+      "items": [
+        "de cours de spécialisation professionnelle,",
+        "d’histoires à lire et à raconter à nouveau,",
+        "d’entraînement à la conversation avec un personnage IA,",
+        "de textes sur le fonctionnement de l’Allemagne,",
+        "d’examens blancs du DTZ et de telc, que le cours pour anglophones propose."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Questions fréquentes",
+      "items": [
+        { "question": "Le cours d’allemand est-il vraiment gratuit ?", "answer": "Oui. Les 48 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire, le test de positionnement et les séries de pièges courants sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau." },
+        { "question": "Faut-il connaître l’anglais pour suivre le cours ?", "answer": "Non. Tout est expliqué en français, et la grammaire est comparée au français, pas à l’anglais." },
+        { "question": "Comment le cours aborde-t-il les cas et l’ordre des mots ?", "answer": "Pas à pas. L’ordre des mots vient d’abord (le verbe en deuxième position au palier 2), puis l’accusatif et le datif au palier 3, le verbe en fin de subordonnée et les terminaisons de l’adjectif au palier 5, le génitif au palier 6. Chaque fois, le cours part de la phrase française et montre ce qui change, par exemple pourquoi « je l’aide » devient <span lang=\"de\">Ich helfe ihm</span>, au datif." },
+        { "question": "Pourquoi 48 modules et pas 40, comme les cours d’italien et d’espagnol pour francophones ?", "answer": "Parce que l’allemand est plus loin du français : on comprend peu d’allemand écrit le premier jour, et les cas, l’ordre des mots et les terminaisons de l’adjectif demandent plus de place." },
+        { "question": "Quel allemand enseigne-t-il, et jusqu’à quel niveau ?", "answer": "L’allemand standard d’Allemagne, avec l’orthographe réformée, jusqu’au C1. L’usage de l’Autriche et de la Suisse apparaît dans des notes et dans un module du dernier palier." },
+        { "question": "Je connais déjà un peu d’allemand. Dois-je commencer à zéro ?", "answer": "Non. Le test de positionnement vous indique par quel palier commencer." },
+        { "question": "Sert-il à préparer le Goethe-Zertifikat ou le TestDaF ?", "answer": "Le cours couvre la grammaire et le vocabulaire de A1 à C1, et Premium ajoute des examens blancs chronométrés pour le Goethe-Zertifikat de tous les niveaux et pour le TestDaF. Ils ne comprennent pas l’épreuve orale et ne donnent ni note ni niveau TDN : c’est un entraînement, pas une prévision de votre résultat." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Commencez par le premier module ou trouvez votre niveau.",
+    "text": "Connectez-vous avec Google, passez le test de positionnement si vous savez déjà un peu d’allemand et ouvrez le module qu’il vous propose."
+  },
+  "trademark": "Le Goethe-Zertifikat est délivré par le Goethe-Institut, et le TestDaF est élaboré par g.a.s.t. et son TestDaF-Institut. Glossa n’est affiliée à aucun d’eux et n’est pas approuvée par eux."
+}

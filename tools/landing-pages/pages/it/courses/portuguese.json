@@ -1,0 +1,89 @@
+{
+  "title": "Corso di portoghese del Brasile per italiani · Glossa",
+  "description": "Portoghese del Brasile dall’A1 al C1 spiegato in italiano: 40 moduli su ciò che cambia rispetto all’italiano, dalle vocali nasali al congiuntivo futuro. Gratuito.",
+  "card": { "title": "Portoghese brasiliano", "text": "Il portoghese del Brasile dall’A1 al C1 spiegato in italiano, centrato su ciò che è diverso, con simulazioni d’esame Celpe-Bras." },
+  "eyebrow": "Corso · Portoghese del Brasile per italiani",
+  "heading": "Impara il <em>portoghese del Brasile</em> a partire dal tuo italiano.",
+  "lead": "Chi parla italiano capisce molto portoghese scritto fin dal primo giorno. Il corso ne approfitta: dice in una frase ciò che funziona già come in italiano e dedica il suo tempo a ciò che cambia, in 40 moduli e otto fasi dall’A1 al C1: le vocali nasali e le vocali finali ridotte, la <span lang=\"pt-BR\">t</span>, la <span lang=\"pt-BR\">d</span> e la <span lang=\"pt-BR\">r</span> del Brasile, <span lang=\"pt-BR\">você</span> e <span lang=\"pt-BR\">a gente</span>, <span lang=\"pt-BR\">ser</span> ed <span lang=\"pt-BR\">estar</span>, <span lang=\"pt-BR\">ter</span> come unico ausiliare, il <span lang=\"pt-BR\">pretérito perfeito</span> dove l’italiano dice “ho mangiato”, una lingua senza “ne” e “ci”, il congiuntivo futuro e l’infinito personale, i falsi amici.",
+  "fineprint": "Tutto il corso è gratuito: i 40 moduli, la grammatica di riferimento, il ripasso delle parole e il test di posizionamento. Le simulazioni d’esame Celpe-Bras, le espressioni idiomatiche e gli altri extra fanno parte di Premium, 8,99 € al mese o 69,99 € all’anno.",
+  "panel": {
+    "label": "Il corso: 8 fasi, 40 moduli",
+    "items": [
+      { "title": "Fase 1 · A1 · Suoni e prime parole", "text": "Vocali aperte, chiuse e nasali, consonanti e accenti scritti, <span lang=\"pt-BR\">você</span>, <span lang=\"pt-BR\">o senhor</span> e <span lang=\"pt-BR\">a gente</span>, preposizioni articolate, <span lang=\"pt-BR\">ser</span>, <span lang=\"pt-BR\">estar</span> e <span lang=\"pt-BR\">ter</span>." },
+      { "title": "Fase 2 · A1 · Il presente e la vita quotidiana", "text": "Il presente senza <i>-isc-</i>, <span lang=\"pt-BR\">ir</span> più infinito senza <i>a</i>, <span lang=\"pt-BR\">gostar de</span> al posto di “piacere”, l’ora e la giornata." },
+      { "title": "Fase 3 · A2 · I possessivi, il <span lang=\"pt-BR\">pretérito perfeito</span> e la casa", "text": "<span lang=\"pt-BR\">Seu</span> e <span lang=\"pt-BR\">dele</span>, il <span lang=\"pt-BR\">pretérito perfeito</span> al posto del passato prossimo, le preposizioni, i primi falsi amici." },
+      { "title": "Fase 4 · A2 · L’<span lang=\"pt-BR\">imperfeito</span>, i pronomi e la città", "text": "Il trapassato con il solo <span lang=\"pt-BR\">ter</span>, i pronomi nel parlato e nello scritto, <span lang=\"pt-BR\">tenho feito</span>, che non è “ho fatto”." },
+      { "title": "Fase 5 · B1 · Il futuro, il condizionale e il congiuntivo", "text": "Il congiuntivo presente e <span lang=\"pt-BR\">acho que</span> con l’indicativo, l’imperativo del parlato, <span lang=\"pt-BR\">ficar</span>, il lavoro." },
+      { "title": "Fase 6 · B1 · Il congiuntivo futuro e l’infinito personale", "text": "<span lang=\"pt-BR\">Quando eu chegar</span>, <span lang=\"pt-BR\">para nós fazermos</span>, il congiuntivo imperfetto, altri falsi amici." },
+      { "title": "Fase 7 · B2 · Discorso e sfumature", "text": "Il <span lang=\"pt-BR\">se</span> e il passivo, il discorso indiretto, il periodo ipotetico, le abitudini dell’italiano che passano nel portoghese." },
+      { "title": "Fase 8 · C1 · Livello avanzato", "text": "Connettivi, espressioni idiomatiche, il portoghese del Portogallo, registro e scrittura, traduzione dall’italiano." }
+    ],
+    "note": "Cinque moduli per fase. Il test di posizionamento indica da quale fase puoi cominciare."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Il corso",
+      "heading": "Che cosa insegna il corso, e come",
+      "items": [
+        { "title": "Scritto per chi parla italiano", "text": "Non è un corso per anglofoni tradotto. Il genere e l’accordo, il soggetto omesso, le preposizioni articolate, l’articolo davanti al possessivo (<span lang=\"pt-BR\">a minha casa</span>), l’imperfetto e il condizionale li hai già: il corso lo dice e passa a ciò che è diverso." },
+        { "title": "Ciò che l’italiano non ti dà", "text": "Le vocali nasali (<span lang=\"pt-BR\">pão</span>, <span lang=\"pt-BR\">bem</span>), le vocali finali ridotte, <span lang=\"pt-BR\">ser</span> ed <span lang=\"pt-BR\">estar</span> dove l’italiano dice “essere”, <span lang=\"pt-BR\">ter</span> per “c’è”, il congiuntivo futuro (<span lang=\"pt-BR\">se você puder</span>) e l’infinito personale, che l’italiano non ha." },
+        { "title": "L’errore tipico, con il suo nome", "text": "Ogni modulo di grammatica nomina l’errore tipico di chi parla italiano (<span lang=\"pt-BR\">Sou ido</span>, <span lang=\"pt-BR\">Ontem tenho comido</span>, <span lang=\"pt-BR\">Moro a Roma</span>, <span lang=\"pt-BR\">Ne tenho dois</span>) e ti dà la forma corretta. La fase 7 ha un modulo sulle abitudini dell’italiano nel portoghese." },
+        { "title": "Falsi amici lungo tutto il corso", "text": "Tre moduli di falsi amici, da <span lang=\"pt-BR\">esquisito</span> a <span lang=\"pt-BR\">pretender</span> e <span lang=\"pt-BR\">sucesso</span>, oltre ai falsi amici di ogni argomento, come <span lang=\"pt-BR\">bravo</span>, <span lang=\"pt-BR\">firma</span> e <span lang=\"pt-BR\">feriado</span>." },
+        { "title": "Correzioni che dicono perché", "text": "Ogni risposta riceve una correzione con il motivo e un link alla regola di grammatica, scritta in italiano. Ogni parola portoghese si può toccare per vederne il significato, le forme e l’audio." },
+        { "title": "Una sola varietà", "text": "Il portoghese del Brasile, con <span lang=\"pt-BR\">você</span>, l’ortografia brasiliana e voci brasiliane. Il portoghese del Portogallo ha un suo modulo nella fase 8, pensato anche per chi va in Erasmus a Lisbona, Porto o Coimbra." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Gratuito e Premium",
+      "heading": "Che cosa è gratuito e che cosa fa parte di Premium",
+      "columns": ["", "Gratuito", "Premium"],
+      "rows": [
+        ["Il corso", "I 40 moduli in otto fasi, dall’A1 al C1", "Lo stesso"],
+        ["Grammatica di riferimento, ripasso delle parole, test di posizionamento", "Incluso", "Incluso"],
+        ["Errori tipici: falsi amici, preposizioni, pronomi, congiuntivo futuro", "12 serie", "12 serie"],
+        ["Chiedere all’IA di una parola, una frase o una risposta", "5 domande al giorno", "50 domande al giorno"],
+        ["Simulazioni d’esame Celpe-Bras", "No", "4 simulazioni a tempo della parte scritta"],
+        ["Espressioni idiomatiche, con i loro equivalenti in italiano", "No", "Incluso"],
+        ["Lezioni su un argomento che scegli tu", "No", "Incluso"],
+        ["Pratica di pronuncia su frasi che scrivi tu", "No", "Incluso"],
+        ["Download dei moduli per studiare senza connessione", "No", "Incluso"]
+      ],
+      "note": "Premium costa 8,99 € al mese o 69,99 € all’anno e si può disdire in qualsiasi momento; resta attivo fino alla fine del periodo pagato. Questo corso non ha specializzazioni professionali, racconti, pratica di conversazione né testi su come funziona il paese; il corso per anglofoni sì."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Esami",
+      "heading": "Simulazioni d’esame Celpe-Bras",
+      "intro": [
+        "Il Celpe-Bras (<span lang=\"pt-BR\">Certificado de Proficiência em Língua Portuguesa para Estrangeiros</span>) è il certificato ufficiale di portoghese del Brasile: un solo esame, il cui voto decide il livello, da <span lang=\"pt-BR\">Intermediário</span> ad <span lang=\"pt-BR\">Avançado Superior</span>. Il corso include quattro simulazioni a tempo della sua parte scritta, con contenuti originali e consegne in italiano. I testi sono valutati dall’IA: il risultato è una stima in percentuale di punti, non il voto dell’Inep, e Glossa non lo converte in un voto o un livello del Celpe-Bras. Struttura dell’esame secondo le descrizioni pubblicate dall’Inep, verificata a ottobre 2026.",
+        "In che cosa sono diverse dall’esame vero:"
+      ],
+      "items": [
+        "<b>Solo la parte scritta.</b> La parte orale non è inclusa, e poiché il livello lo decide la più bassa delle due parti, una simulazione non può dirti a quale livello verresti certificato.",
+        "<b>Audio invece di video.</b> Il primo compito è l’audio di un servizio televisivo, senza le immagini.",
+        "<b>Qualche domanda di comprensione</b> prima di ogni testo da scrivere, che l’esame vero non ha.",
+        "<b>Un tempo per ogni compito</b> e un intervallo di 120–300 parole per testo, scelte di Glossa e non regole ufficiali. Le registrazioni si possono riascoltare; all’esame si ascoltano due volte."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Domande",
+      "heading": "Domande frequenti",
+      "items": [
+        { "question": "Il corso di portoghese è davvero gratuito?", "answer": "Sì. I 40 moduli dall’A1 al C1, la grammatica di riferimento, il ripasso delle parole, il test di posizionamento e le serie sugli errori tipici sono gratuiti. Premium aggiunge le simulazioni d’esame Celpe-Bras, le espressioni idiomatiche e gli altri extra." },
+        { "question": "È portoghese del Brasile o del Portogallo?", "answer": "Del Brasile: lessico, ortografia e audio seguono la norma brasiliana. Un modulo della fase 8 spiega come si riconosce e si capisce il portoghese del Portogallo." },
+        { "question": "Perché solo 40 moduli?", "answer": "Perché il corso non rispiega ciò che l’italiano già dà. Il corso di portoghese per anglofoni ha 76 moduli; questo arriva al C1 concentrandosi su ciò che è diverso: suoni, tempi del passato, pronomi, preposizioni, congiuntivo futuro, infinito personale e falsi amici." },
+        { "question": "Come insegna il congiuntivo futuro e l’infinito personale, che l’italiano non ha?", "answer": "Ciascuno ha un modulo proprio nella fase 6. Il congiuntivo futuro si usa dopo <span lang=\"pt-BR\">quando</span> e <span lang=\"pt-BR\">se</span> per il futuro, dove l’italiano mette il futuro o il presente (<span lang=\"pt-BR\">quando eu chegar</span>, “quando arriverò”); l’infinito personale ha le desinenze della persona (<span lang=\"pt-BR\">para nós fazermos</span>, “perché facciamo”). Due serie di errori tipici li riprendono." },
+        { "question": "So già un po’ di portoghese, o lo spagnolo. Devo ricominciare da zero?", "answer": "No. Fai il test di posizionamento: indica da quale fase puoi cominciare. Il corso è spiegato a partire dall’italiano, quindi non serve sapere lo spagnolo." },
+        { "question": "Glossa prepara al Celpe-Bras?", "answer": "Premium aggiunge quattro simulazioni a tempo della parte scritta, con i testi valutati dall’IA. La parte orale non è inclusa, e Glossa non dice a quale livello verresti certificato. Glossa non ha alcun legame con l’Inep." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comincia dal primo modulo o dal test di posizionamento.",
+    "text": "Accedi con Google, fai il test di posizionamento se sai già un po’ di portoghese e apri il modulo che ti suggerisce."
+  },
+  "trademark": "Il Celpe-Bras è organizzato dall’Inep insieme al Ministero dell’Istruzione e al Ministero degli Affari Esteri del Brasile. Glossa non è affiliata a essi né da essi approvata."
+}

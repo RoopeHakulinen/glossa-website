@@ -993,6 +993,9 @@
             <h2 id="section-6">Outros cursos</h2>
           </div>
           <ul class="link-grid">
+            <li><a href="/pt/courses/french"><b>Francês</b><span>O francês da França do A1 ao C1, a partir do que o português já ensina, com simulados do DELF, do DALF e do TCF.</span></a></li>
+            <li><a href="/pt/courses/german"><b>Alemão</b><span>O alemão da Alemanha do A1 ao C1, explicado em português, com foco no que é novo e com simulados do Goethe-Zertifikat e do TestDaF.</span></a></li>
+            <li><a href="/pt/courses/italian"><b>Italiano</b><span>O italiano padrão do A1 ao C1, a partir do que o português já ensina, com simulados do CILS, do CELI e do PLIDA.</span></a></li>
             <li><a href="/pt/courses/japanese"><b>Japonês</b><span>Do hiragana e do katakana ao japonês avançado, explicado em português, com cerca de 1.000 kanji e a gramática do JLPT N5 ao N1.</span></a></li>
             <li><a href="/pt/courses/spanish"><b>Espanhol</b><span>O espanhol da Espanha do A1 ao C1, a partir do que o português já ensina, com foco no que é diferente.</span></a></li>
           </ul>
@@ -1025,13 +1028,17 @@
       </footer>
     </div>
     <script>
-      // A link shared with ?ref=… names where it was posted. The visit is counted by the app's server
+      // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
+      // assistants such as ChatGPT add to their links. The visit is counted by the app's server
       // (one per name and day, no cookies), and the name is passed on in links to the app, so a new
       // account there records it too. Kept for the tab so it survives moving between these pages.
       ;(() => {
         const key = 'glossa.ref'
-        const fromLink = (new URLSearchParams(location.search).get('ref') ?? '').trim().toLowerCase()
-        const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
+        const parameters = new URLSearchParams(location.search)
+        const [fromReference, fromUtm] = ['ref', 'utm_source'].map((name) => (parameters.get(name) ?? '').trim().toLowerCase())
+        const pattern = /^[a-z0-9][a-z0-9._-]{0,63}$/
+        const fromLink = pattern.test(fromReference) ? fromReference : fromUtm
+        const valid = pattern.test(fromLink)
         let source = valid ? fromLink : null
         try {
           if (source) {
@@ -1044,7 +1051,17 @@
           return
         }
         if (valid) {
-          fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          // A utm_source stays in the address for Google Analytics, so count its arrival once per tab.
+          let counted = false
+          if (fromLink !== fromReference) {
+            try {
+              counted = sessionStorage.getItem('glossa.refCountedUtm') === source
+              sessionStorage.setItem('glossa.refCountedUtm', source)
+            } catch {}
+          }
+          if (!counted) {
+            fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          }
           // A reload would count again, and a copied address would carry someone else's source.
           const address = new URL(location.href)
           address.searchParams.delete('ref')

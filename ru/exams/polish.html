@@ -1003,13 +1003,17 @@
       </footer>
     </div>
     <script>
-      // A link shared with ?ref=… names where it was posted. The visit is counted by the app's server
+      // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
+      // assistants such as ChatGPT add to their links. The visit is counted by the app's server
       // (one per name and day, no cookies), and the name is passed on in links to the app, so a new
       // account there records it too. Kept for the tab so it survives moving between these pages.
       ;(() => {
         const key = 'glossa.ref'
-        const fromLink = (new URLSearchParams(location.search).get('ref') ?? '').trim().toLowerCase()
-        const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
+        const parameters = new URLSearchParams(location.search)
+        const [fromReference, fromUtm] = ['ref', 'utm_source'].map((name) => (parameters.get(name) ?? '').trim().toLowerCase())
+        const pattern = /^[a-z0-9][a-z0-9._-]{0,63}$/
+        const fromLink = pattern.test(fromReference) ? fromReference : fromUtm
+        const valid = pattern.test(fromLink)
         let source = valid ? fromLink : null
         try {
           if (source) {
@@ -1022,7 +1026,17 @@
           return
         }
         if (valid) {
-          fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          // A utm_source stays in the address for Google Analytics, so count its arrival once per tab.
+          let counted = false
+          if (fromLink !== fromReference) {
+            try {
+              counted = sessionStorage.getItem('glossa.refCountedUtm') === source
+              sessionStorage.setItem('glossa.refCountedUtm', source)
+            } catch {}
+          }
+          if (!counted) {
+            fetch(`https://app.glossa.study/api/referrals/visits?source=${encodeURIComponent(source)}`, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(() => {})
+          }
           // A reload would count again, and a copied address would carry someone else's source.
           const address = new URL(location.href)
           address.searchParams.delete('ref')

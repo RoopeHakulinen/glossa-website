@@ -68,6 +68,19 @@ AI and speech feedback is for practice; it is not a certificate or an official a
 - [Turkish](https://glossa.study/courses/turkish)
 - [Ukrainian](https://glossa.study/courses/ukrainian)
 
+## Course pages in other languages
+
+Pages for courses taught in the site's other languages, written in that language:
+
+- For German speakers: [Dutch](https://glossa.study/de/courses/dutch), [English](https://glossa.study/de/courses/english), [French](https://glossa.study/de/courses/french), [Italian](https://glossa.study/de/courses/italian), [Spanish](https://glossa.study/de/courses/spanish)
+- For Spanish speakers: [English](https://glossa.study/es/courses/english), [French](https://glossa.study/es/courses/french), [German](https://glossa.study/es/courses/german), [Italian](https://glossa.study/es/courses/italian), [Japanese](https://glossa.study/es/courses/japanese), [Korean](https://glossa.study/es/courses/korean), [Brazilian Portuguese](https://glossa.study/es/courses/portuguese)
+- For French speakers: [English](https://glossa.study/fr/courses/english), [German](https://glossa.study/fr/courses/german), [Italian](https://glossa.study/fr/courses/italian), [Brazilian Portuguese](https://glossa.study/fr/courses/portuguese), [Spanish](https://glossa.study/fr/courses/spanish)
+- For Italian speakers: [English](https://glossa.study/it/courses/english), [French](https://glossa.study/it/courses/french), [German](https://glossa.study/it/courses/german), [Brazilian Portuguese](https://glossa.study/it/courses/portuguese), [Spanish](https://glossa.study/it/courses/spanish)
+- For Brazilian Portuguese speakers: [English](https://glossa.study/pt/courses/english), [French](https://glossa.study/pt/courses/french), [German](https://glossa.study/pt/courses/german), [Italian](https://glossa.study/pt/courses/italian), [Japanese](https://glossa.study/pt/courses/japanese), [Spanish](https://glossa.study/pt/courses/spanish)
+- For Finnish speakers: [English](https://glossa.study/fi/courses/english), [French](https://glossa.study/fi/courses/french), [German](https://glossa.study/fi/courses/german), [Spanish](https://glossa.study/fi/courses/spanish), [Swedish](https://glossa.study/fi/courses/swedish)
+- For Russian speakers: [English](https://glossa.study/ru/courses/english), [Finnish](https://glossa.study/ru/courses/finnish), [French](https://glossa.study/ru/courses/french), [German](https://glossa.study/ru/courses/german), [Polish](https://glossa.study/ru/courses/polish), [Spanish](https://glossa.study/ru/courses/spanish), [Swedish](https://glossa.study/ru/courses/swedish), [Turkish](https://glossa.study/ru/courses/turkish), [Ukrainian](https://glossa.study/ru/courses/ukrainian)
+- For Ukrainian speakers: [English](https://glossa.study/uk/courses/english), [Finnish](https://glossa.study/uk/courses/finnish), [French](https://glossa.study/uk/courses/french), [German](https://glossa.study/uk/courses/german), [Polish](https://glossa.study/uk/courses/polish), [Spanish](https://glossa.study/uk/courses/spanish), [Swedish](https://glossa.study/uk/courses/swedish)
+
 ## Other languages
 
 The site is also in [German](https://glossa.study/de/), [Spanish](https://glossa.study/es/), [French](https://glossa.study/fr/), [Italian](https://glossa.study/it/), [Brazilian Portuguese](https://glossa.study/pt/), [Finnish](https://glossa.study/fi/), [Russian](https://glossa.study/ru/) and [Ukrainian](https://glossa.study/uk/).
