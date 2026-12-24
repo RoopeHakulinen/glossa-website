@@ -1,0 +1,92 @@
+{
+  "title": "Curso de italiano para falantes de português, A1 a C1 · Glossa",
+  "description": "Curso grátis de italiano explicado em português do Brasil, do A1 ao C1 em 40 módulos focados no que é diferente do português. Simulados CILS, CELI e PLIDA.",
+  "card": { "title": "Italiano", "text": "O italiano padrão do A1 ao C1, a partir do que o português já ensina, com simulados do CILS, do CELI e do PLIDA." },
+  "eyebrow": "Curso · Italiano para falantes de português",
+  "heading": "Italiano a partir do que <em>o português já ensina</em>.",
+  "lead": "Um curso de italiano padrão, do A1 ao C1, explicado em português do Brasil. Quem fala português entende muito italiano desde o primeiro dia, então o curso não reensina o que as duas línguas têm em comum: vai direto ao que é diferente, como as consoantes duplas e as vogais finais que nunca se reduzem, <span lang=\"it\">essere</span> como auxiliar, <span lang=\"it\">piacere</span>, <span lang=\"it\">ne</span> e <span lang=\"it\">ci</span>, os pronomes combinados e os falsos amigos.",
+  "fineprint": "O curso inteiro é grátis: os 40 módulos, a referência gramatical, a prática de palavras e o teste de nivelamento. Os simulados do CILS, do CELI e do PLIDA, as expressões idiomáticas e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.",
+  "panel": {
+    "label": "O curso: oito fases, 40 módulos",
+    "lang": "pt-BR",
+    "items": [
+      { "title": "Fase 1 · A1 · Sons e primeiras palavras", "text": "As vogais finais plenas, o <span lang=\"it\">t</span> e o <span lang=\"it\">d</span> sempre duros, as consoantes duplas, <span lang=\"it\">tu</span>, <span lang=\"it\">Lei</span> e <span lang=\"it\">voi</span>, artigos e gênero, <span lang=\"it\">essere</span>, <span lang=\"it\">stare</span> e <span lang=\"it\">c'è</span>." },
+      { "title": "Fase 2 · A1 · O presente e o dia a dia", "text": "O presente com as formas de <span lang=\"it\">voi</span>, os irregulares e os modais, <span lang=\"it\">piacere</span> no lugar de “gostar de”, as preposições articuladas." },
+      { "title": "Fase 3 · A2 · Possessivos, compras e o passato prossimo", "text": "<span lang=\"it\">Mia madre</span> sem artigo, o partitivo, o <span lang=\"it\">passato prossimo</span> com <span lang=\"it\">avere</span> e com <span lang=\"it\">essere</span>, os primeiros falsos amigos." },
+      { "title": "Fase 4 · A2 · O imperfetto, os pronomes e as preposições", "text": "O <span lang=\"it\">imperfetto</span> e o <span lang=\"it\">trapassato</span>, os pronomes oblíquos que a fala brasileira omite ou troca por “ele”, <span lang=\"it\">da</span>, <span lang=\"it\">di</span> e o “para” do português." },
+      { "title": "Fase 5 · B1 · Ne, ci, o futuro e o congiuntivo", "text": "<span lang=\"it\">Ne</span> e <span lang=\"it\">ci</span>, o futuro e o condicional, o imperativo, o <span lang=\"it\">congiuntivo</span> depois de <span lang=\"it\">credo che</span>." },
+      { "title": "Fase 6 · B1 · Pronomes combinados e tempos do congiuntivo", "text": "<span lang=\"it\">Glielo</span>, o indicativo onde o português usa o futuro do subjuntivo, o <span lang=\"it\">congiuntivo imperfetto</span>, o <span lang=\"it\">passato remoto</span> para ler." },
+      { "title": "Fase 7 · B2 · Discurso e nuances", "text": "O futuro no passado e o discurso indireto, o <span lang=\"it\">periodo ipotetico</span>, o <span lang=\"it\">si</span> impessoal e a voz passiva, os hábitos do português que aparecem no italiano." },
+      { "title": "Fase 8 · C1 · Nível avançado", "text": "Conectores e concessão, expressões idiomáticas, o italiano das regiões, registro e escrita, tradução do português." }
+    ],
+    "note": "As oito fases são grátis. O teste de nivelamento mostra em que fase você pode começar."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Como ensina",
+      "heading": "O que o curso ensina, e como",
+      "items": [
+        { "title": "Feito para quem fala português", "text": "O que o português já dá, como o gênero, o sujeito que se omite, o artigo com o possessivo, o <span lang=\"it\">imperfetto</span> e o condicional, é dito numa frase. Por isso o curso tem 40 módulos, e não os 76 do curso de italiano para falantes de inglês: cada um se concentra no que muda." },
+        { "title": "O erro típico, com nome", "text": "Cada módulo de gramática compara com o português, aponta o erro que quem fala português costuma cometer e dá a forma italiana: <span lang=\"it\">Sono andato</span> e não “ho andato”, <span lang=\"it\">C'erano molte persone</span> com o verbo no plural, <span lang=\"it\">Mi sono rotto il braccio</span> sem possessivo, <span lang=\"it\">Gli ho chiesto di venire</span>." },
+        { "title": "Sem futuro do subjuntivo nem infinitivo pessoal", "text": "Onde o português diz “quando eu chegar” ou “se você vier”, o italiano usa o indicativo: <span lang=\"it\">Quando arrivo a Roma, ti chiamo</span>. Onde o português usa o infinitivo pessoal, o italiano pede uma oração com o <span lang=\"it\">congiuntivo</span>." },
+        { "title": "Falsos amigos e armadilhas", "text": "Três módulos de falsos amigos, de <span lang=\"it\">camera</span>, que é o quarto, a <span lang=\"it\">negozio</span>, que é a loja, um módulo sobre os hábitos do português que aparecem no italiano e doze séries curtas sobre os erros frequentes, como os artigos, as preposições, os pronomes e o registro." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta recebe uma correção com o motivo e um link para a regra gramatical. O progresso aparece como a parte do curso que você concluiu e o nível do seu vocabulário." },
+        { "title": "Cada palavra pode ser aberta", "text": "Toque em qualquer palavra em italiano de uma lição, um exercício ou um texto para ver o significado, as formas e o áudio da pronúncia. Os exercícios de fala recebem correção da pronúncia, palavra por palavra." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Planos",
+      "heading": "O que é grátis e o que faz parte do Premium",
+      "columns": ["", "Grátis", "Premium"],
+      "rows": [
+        ["O curso", "Os 40 módulos em oito fases, do A1 ao C1", "O mesmo"],
+        ["Referência gramatical, prática de palavras, armadilhas comuns, teste de nivelamento", "Incluídos", "Incluídos"],
+        ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
+        ["Exames", "—", "Simulados cronometrados de todos os níveis do CILS, do CELI e do PLIDA"],
+        ["Expressões idiomáticas", "—", "Seis séries de expressões idiomáticas italianas"],
+        ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
+        ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
+      ],
+      "note": "O Premium custa 8,99 € por mês ou 69,99 € por ano e pode ser cancelado a qualquer momento; ele continua até o fim do período pago. Este curso não tem especializações profissionais, histórias, prática de conversação nem textos sobre como o país funciona."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exames",
+      "heading": "Simulados do CILS, do CELI e do PLIDA",
+      "intro": [
+        "Há dois simulados cronometrados para cada nível de três certificados de italiano, nos formatos de tarefa de cada exame, com textos e gravações próprios e as instruções em português: 36 simulados para 18 exames. A produção escrita é avaliada por IA segundo os critérios de cada exame. Formato dos exames conforme as descrições publicadas, verificado em outubro de 2026.",
+        "Em que diferem dos exames reais:"
+      ],
+      "items": [
+        "<b>Não há prova oral.</b> Os simulados cobrem a compreensão auditiva, a compreensão de leitura, as provas de uso da língua e a produção escrita; o do CELI Impatto, que no exame real tem a compreensão auditiva dentro da prova oral, cobre só a leitura e a escrita.",
+        "<b>As partes de leitura e de compreensão auditiva são mais curtas</b>, com mais ou menos metade das questões e o tempo reduzido na mesma proporção. A produção escrita está completa.",
+        "<b>As gravações podem ser repetidas.</b> No exame, cada gravação toca um número fixo de vezes; ouça o mesmo número de vezes e depois responda.",
+        "<b>O resultado é a proporção de pontos.</b> O Glossa não o converte nas notas dos certificados, e a avaliação da IA é uma estimativa, não a nota de um examinador.",
+        "<b>CILS</b> A1, A2, UNO-B1, DUE-B2, TRE-C1 e QUATTRO-C2, da Università per Stranieri di Siena.",
+        "<b>CELI</b> Impatto (A1) e CELI 1 a 5 (A2 a C2), da Università per Stranieri di Perugia.",
+        "<b>PLIDA</b> A1 a C2, da Società Dante Alighieri."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "O curso de italiano é grátis mesmo?", "answer": "Sim. Os 40 módulos do A1 ao C1, a referência gramatical, a prática de palavras, as armadilhas comuns e o teste de nivelamento são grátis, sem limite de lições. O Premium acrescenta os simulados do CILS, do CELI e do PLIDA, as expressões idiomáticas e os outros extras da tabela." },
+        { "question": "Já entendo bastante italiano. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar. Entender bem não é o mesmo que falar sem os hábitos do português, então os módulos de falsos amigos e de erros típicos valem a pena mesmo para quem lê com facilidade." },
+        { "question": "Até que nível o curso vai?", "answer": "Até o C1. A última fase trata dos conectores e da concessão, das expressões idiomáticas, do italiano das regiões, do registro e da escrita, e da tradução do português para o italiano." },
+        { "question": "Como o curso ensina o auxiliar <span lang=\"it\">essere</span> e os pronomes <span lang=\"it\">ne</span> e <span lang=\"it\">ci</span>?", "answer": "Com módulos próprios. O português usa sempre “ter”, e o italiano usa <span lang=\"it\">essere</span> com os verbos de movimento e de mudança e com os reflexivos, com o particípio concordando com o sujeito: <span lang=\"it\">Sono andata a Roma</span>. <span lang=\"it\">Ne</span> e <span lang=\"it\">ci</span> não existem em português e vêm na quinta fase, e os pronomes combinados, como <span lang=\"it\">glielo</span>, na sexta." },
+        { "question": "Que italiano eu aprendo?", "answer": "O italiano padrão, com áudio em voz italiana. Um módulo da última fase trata do italiano das regiões." },
+        { "question": "O curso serve para o B1 da cidadania italiana?", "answer": "O curso vai além do B1, e o Premium tem dois simulados para cada nível do CILS, do CELI e do PLIDA, incluindo os B1. Eles não incluem a prova oral nem dão uma nota, então são prática, não uma previsão do seu resultado. O CILS B1 dos simulados é o exame padrão, não a versão <span lang=\"it\">B1 cittadinanza</span>. Qual certificado vale para um pedido de cidadania decidem as autoridades italianas; confira antes de se inscrever." },
+        { "question": "O Glossa tem vínculo com Siena, Perugia ou a Dante Alighieri?", "answer": "Não. Os simulados seguem as descrições que as instituições publicam, com conteúdo próprio do Glossa." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo primeiro módulo ou descubra o seu nível.",
+    "text": "Entre na sua conta, faça o teste de nivelamento se já sabe um pouco de italiano e abra o módulo que ele sugerir."
+  },
+  "trademark": "O CILS é concedido pela Università per Stranieri di Siena, o CELI pela Università per Stranieri di Perugia e o PLIDA pela Società Dante Alighieri. O Glossa não tem vínculo com nenhuma delas nem é endossado por elas."
+}

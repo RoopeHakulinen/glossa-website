@@ -1,0 +1,99 @@
+{
+  "title": "Cours de portugais du Brésil pour francophones, de A1 à C1 · Glossa",
+  "description": "Cours gratuit de portugais du Brésil expliqué en français, de A1 à C1 en 40 modules, centré sur ce qui diffère du français : nasales, ter, subjonctif futur.",
+  "card": { "title": "Portugais du Brésil", "text": "Le portugais du Brésil de A1 à C1, expliqué en français et centré sur ce qui diffère du français, avec des examens blancs du Celpe-Bras." },
+  "eyebrow": "Cours · Portugais du Brésil pour francophones",
+  "heading": "Apprenez le <em>portugais du Brésil</em> à partir de votre français.",
+  "lead": "Un cours de portugais du Brésil, de A1 à C1, écrit en français pour les francophones. Vous lisez beaucoup de portugais écrit dès le premier jour ; le cours dit donc en une phrase ce qui fonctionne comme en français et consacre son temps à ce qui diffère : les diphtongues nasales, la réduction des voyelles et l’accent de mot, le <span lang=\"pt-BR\">t</span>, le <span lang=\"pt-BR\">d</span> et le <span lang=\"pt-BR\">r</span> du Brésil, le sujet qu’on peut omettre, une langue sans partitif, sans « en » ni « y », <span lang=\"pt-BR\">ser</span> et <span lang=\"pt-BR\">estar</span> pour « être », <span lang=\"pt-BR\">ter</span> comme seul auxiliaire, sans accord, le <span lang=\"pt-BR\">pretérito perfeito</span> pour « j’ai mangé », les contractions, le futur du subjonctif et l’infinitif personnel, les faux amis et les habitudes du français qui passent dans le portugais.",
+  "fineprint": "Le cours complet, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs du Celpe-Bras et les autres extras font partie de Premium, à 8,99 € par mois ou 69,99 € par an.",
+  "panel": {
+    "label": "Le cours : 8 paliers, 40 modules",
+    "items": [
+      { "title": "Palier 1 · A1 · Sons et premiers mots", "text": "Les voyelles ouvertes, fermées et nasales, les diphtongues nasales, les consonnes du Brésil et les accents écrits, <span lang=\"pt-BR\">você</span> et <span lang=\"pt-BR\">a gente</span>, les contractions, <span lang=\"pt-BR\">ser</span>, <span lang=\"pt-BR\">estar</span> et <span lang=\"pt-BR\">ter</span>." },
+      { "title": "Palier 2 · A1 · Le présent et la vie quotidienne", "text": "Le présent et le sujet qu’on peut omettre, <span lang=\"pt-BR\">ir</span> suivi de l’infinitif, <span lang=\"pt-BR\">gostar de</span> et <span lang=\"pt-BR\">muito</span>, les repas sans partitif." },
+      { "title": "Palier 3 · A2 · Possessifs et <span lang=\"pt-BR\">pretérito perfeito</span>", "text": "<span lang=\"pt-BR\">Seu</span> et <span lang=\"pt-BR\">dele</span>, le <span lang=\"pt-BR\">pretérito perfeito</span> pour le passé composé, les prépositions et « chez », les premiers faux amis." },
+      { "title": "Palier 4 · A2 · L’<span lang=\"pt-BR\">imperfeito</span> et les pronoms", "text": "L’<span lang=\"pt-BR\">imperfeito</span> et le plus-que-parfait avec <span lang=\"pt-BR\">ter</span>, les pronoms compléments à l’oral et à l’écrit, <span lang=\"pt-BR\">tenho feito</span>, la ville et la santé." },
+      { "title": "Palier 5 · B1 · Futur, conditionnel et subjonctif", "text": "Le futur et le conditionnel, le subjonctif présent, l’impératif de l’oral, <span lang=\"pt-BR\">ficar</span>, le travail." },
+      { "title": "Palier 6 · B1 · Subjonctif futur et infinitif personnel", "text": "<span lang=\"pt-BR\">Quando ele vier</span> pour « quand il viendra », l’infinitif personnel, le subjonctif imparfait, d’autres faux amis." },
+      { "title": "Palier 7 · B2 · Discours et nuances", "text": "Les tournures avec <span lang=\"pt-BR\">se</span> et le passif, le discours indirect, les phrases conditionnelles, les faux amis abstraits, les habitudes du français en portugais." },
+      { "title": "Palier 8 · C1 · Niveau avancé", "text": "Connecteurs et concession, expressions idiomatiques, le portugais du Portugal et les variétés du Brésil, registre et écrit, traduction depuis le français." }
+    ],
+    "note": "Les huit paliers sont gratuits."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Comment il enseigne",
+      "heading": "Un cours pensé pour qui parle déjà français",
+      "items": [
+        { "title": "Pas une traduction du cours en anglais", "text": "Un francophone connaît déjà le genre et l’accord, les voyelles nasales, l’imparfait, « aller » suivi de l’infinitif, « on » pour <span lang=\"pt-BR\">a gente</span> et le subjonctif après « pour que » et « bien que ». Le cours le dit en une phrase et consacre les modules à ce qui diffère." },
+        { "title": "L’erreur typique, nommée", "text": "Chaque module de grammaire compare avec le français, nomme l’erreur que fait un francophone (<span lang=\"pt-BR\">Gosto o café</span>, <span lang=\"pt-BR\">Ele chove</span>, <span lang=\"pt-BR\">Ela era chegada</span>, <span lang=\"pt-BR\">Quando você chegará</span>) et donne la forme portugaise correcte. Un module du palier 7 les reprend toutes." },
+        { "title": "Des faux amis dans tout le cours", "text": "Trois modules de faux amis, de <span lang=\"pt-BR\">garçom</span> et <span lang=\"pt-BR\">esquisito</span> à <span lang=\"pt-BR\">pretender</span>, en plus des faux amis de chaque thème, chaque paire enseignée une seule fois. Douze séries de pièges courants s’y ajoutent." },
+        { "title": "Des corrections qui expliquent pourquoi", "text": "Chaque réponse reçoit une explication et un lien vers la règle de grammaire, et les exercices manqués reviennent à la fin." },
+        { "title": "Chaque mot portugais se touche", "text": "Touchez n’importe quel mot d’une leçon, d’un exercice ou d’un texte pour voir son sens, ses formes et son audio, et l’ajouter à votre vocabulaire." },
+        { "title": "Une prononciation corrigée", "text": "Les exercices d’expression orale vérifient votre prononciation de phrases portugaises, mot par mot, avec des voix brésiliennes." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Offres",
+      "heading": "Ce qui est gratuit et ce qui fait partie de Premium",
+      "columns": ["", "Gratuit", "Premium"],
+      "rows": [
+        ["Le cours", "Les 40 modules en huit paliers, de A1 à C1", "Pareil"],
+        ["Grammaire de référence, révision du vocabulaire, test de positionnement", "Inclus", "Inclus"],
+        ["Pièges courants : faux amis, prépositions et contractions, pronoms, subjonctif", "Inclus", "Inclus"],
+        ["Interroger l’IA sur un mot, une phrase ou une réponse", "5 questions par jour", "50 questions par jour"],
+        ["Examens blancs du Celpe-Bras", "Non", "4 examens chronométrés, textes évalués par l’IA"],
+        ["Leçons sur un thème que vous choisissez", "Non", "Inclus"],
+        ["Expressions idiomatiques", "Non", "Inclus"],
+        ["Entraînement à la prononciation sur des phrases que vous écrivez", "Non", "Inclus"],
+        ["Téléchargement des modules pour étudier hors connexion", "Non", "Inclus"]
+      ],
+      "note": "Premium coûte 8,99 € par mois ou 69,99 € par an. Vous pouvez résilier à tout moment."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Examens",
+      "heading": "Examens blancs du Celpe-Bras",
+      "intro": "Le Celpe-Bras est le certificat officiel de maîtrise du portugais du Brésil : un examen unique dont la note décide du niveau certifié. Le cours comprend quatre examens blancs chronométrés de sa partie écrite, avec des contenus originaux et les consignes en français. Ils font partie de Premium. En quoi ils diffèrent de l’examen réel :",
+      "items": [
+        "<b>La partie écrite seulement.</b> La partie orale n’est pas incluse, et comme le niveau dépend des deux parties, un examen blanc ne peut pas vous dire à quel niveau vous seriez certifié.",
+        "<b>Pas d’image vidéo.</b> La tâche 1 est l’audio d’un reportage télévisé.",
+        "<b>Quelques questions de compréhension</b> sur chaque enregistrement avant d’écrire, que l’examen réel ne pose pas.",
+        "<b>Les résultats sont des parts de points.</b> L’IA évalue les textes : c’est une estimation, jamais convertie en note ou en niveau du Celpe-Bras."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Ce qu’il ne comprend pas",
+      "heading": "Un cours plus court que celui de portugais pour anglophones",
+      "intro": "Comme il part de ce que vous savez en français, le cours compte 40 modules, contre 76 pour le cours de portugais du Brésil pour anglophones. Il n’a pas :",
+      "items": [
+        "de cours de spécialisation professionnelle,",
+        "d’histoires à lire et à raconter à nouveau,",
+        "d’entraînement à la conversation avec un personnage IA,",
+        "de textes sur le fonctionnement du Brésil."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Questions",
+      "heading": "Questions fréquentes",
+      "items": [
+        { "question": "Le cours de portugais est-il vraiment gratuit ?", "answer": "Oui. Les 40 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire, le test de positionnement et les séries de pièges courants sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau." },
+        { "question": "Portugais du Brésil ou du Portugal ?", "answer": "Du Brésil : le vocabulaire, l’orthographe et l’audio suivent la norme brésilienne, avec <span lang=\"pt-BR\">você</span>. Un module du dernier palier explique le portugais du Portugal, celui de beaucoup de familles portugaises de France, et les variétés du Brésil." },
+        { "question": "Faut-il connaître l’espagnol ou l’anglais ?", "answer": "Non. Tout est expliqué en français, et la grammaire est comparée au français." },
+        { "question": "Comment le cours traite-t-il le futur du subjonctif et l’infinitif personnel, que le français n’a pas ?", "answer": "Chacun a son module au palier 6 et sa série de pièges. Le cours part de la phrase française : « quand il viendra » devient <span lang=\"pt-BR\">quando ele vier</span>, et « pour que vous compreniez » se dit souvent <span lang=\"pt-BR\">para vocês entenderem</span>." },
+        { "question": "Pourquoi seulement 40 modules ?", "answer": "Parce que le cours ne réexplique pas ce que le français vous donne déjà. Il mène au C1 en se concentrant sur ce qui diffère : les sons, les auxiliaires et les temps du passé, les pronoms, les prépositions et contractions, le subjonctif et les faux amis." },
+        { "question": "Je comprends déjà pas mal de portugais écrit. Dois-je commencer à zéro ?", "answer": "Non. Le test de positionnement vous indique par quel palier commencer." },
+        { "question": "Sert-il à préparer le Celpe-Bras ?", "answer": "Le cours couvre la grammaire et le vocabulaire de A1 à C1, et Premium ajoute quatre examens blancs chronométrés de la partie écrite du Celpe-Bras. Ils ne comprennent pas la partie orale et ne donnent ni note ni niveau : c’est un entraînement, pas une prévision de votre résultat." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Commencez par le premier module ou trouvez votre niveau.",
+    "text": "Connectez-vous avec Google, passez le test de positionnement si vous savez déjà un peu de portugais et ouvrez le module qu’il vous propose."
+  },
+  "trademark": "Le Celpe-Bras est organisé par l’Inep avec le ministère de l’Éducation et le ministère des Relations extérieures du Brésil. Glossa n’est affiliée à aucun d’eux et n’est pas approuvée par eux."
+}

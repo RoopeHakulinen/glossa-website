@@ -1,0 +1,101 @@
+{
+  "title": "Corso di tedesco per italiani, dall’A1 al C1 · Glossa",
+  "description": "Corso gratuito di tedesco spiegato in italiano, dall’A1 al C1 in 48 moduli, centrato su ciò che è nuovo per un italiano: i casi, il neutro e l’ordine del verbo.",
+  "card": { "title": "Tedesco", "text": "Il tedesco di Germania dall’A1 al C1 spiegato in italiano, centrato su ciò che è nuovo o diverso, con simulazioni d’esame Goethe e TestDaF." },
+  "eyebrow": "Corso · Tedesco per italiani",
+  "heading": "Impara il <em>tedesco</em> a partire dal tuo italiano.",
+  "lead": "Un corso di tedesco standard di Germania, dall’A1 al C1, scritto in italiano per chi parla italiano. Il tedesco è più lontano dall’italiano del francese o dello spagnolo, quindi il corso dà più spazio a ciò che è nuovo: le vocali lunghe e brevi e l’umlaut, le parole che finiscono in consonante, il soggetto che non si può omettere, i tre generi con il neutro, i casi, il verbo in seconda posizione e alla fine della secondaria, i verbi separabili, le desinenze dell’aggettivo e il <span lang=\"de\">Konjunktiv II</span>. Ciò che funziona già come in italiano, come i due ausiliari o <span lang=\"de\">gefallen</span> per “piacere”, si dice in una frase.",
+  "fineprint": "Il corso completo, la grammatica di riferimento, il ripasso delle parole e il test di posizionamento sono gratuiti. Le simulazioni d’esame Goethe e TestDaF e gli altri extra fanno parte di Premium, 8,99 € al mese o 69,99 € all’anno.",
+  "panel": {
+    "label": "Il corso: 8 fasi, 48 moduli",
+    "items": [
+      { "title": "Fase 1 · A1 · Suoni e prime parole", "text": "Vocali lunghe e brevi e l’umlaut, <span lang=\"de\">du</span>, <span lang=\"de\">ihr</span> e <span lang=\"de\">Sie</span>, il soggetto obbligatorio e <span lang=\"de\">sein</span>, i tre generi, numeri e plurali." },
+      { "title": "Fase 2 · A1 · Il presente e l’ordine delle parole", "text": "<span lang=\"de\">Haben</span> ed <span lang=\"de\">es gibt</span>, il verbo in seconda posizione, <span lang=\"de\">nicht</span> e <span lang=\"de\">kein</span> senza doppia negazione, il possessivo senza articolo." },
+      { "title": "Fase 3 · A1–A2 · I casi e i verbi", "text": "L’accusativo e il dativo, i verbi modali per “dovere”, “potere” e “sapere”, i verbi separabili, le preposizioni anche per “da”." },
+      { "title": "Fase 4 · A2 · Il passato e lo spazio", "text": "Il <span lang=\"de\">Perfekt</span> con <span lang=\"de\">haben</span> e con <span lang=\"de\">sein</span> dove l’ausiliare è diverso dall’italiano, un solo passato per imperfetto e passato prossimo, <span lang=\"de\">wo?</span> e <span lang=\"de\">wohin?</span>." },
+      { "title": "Fase 5 · B1 · Frasi secondarie e aggettivi", "text": "Il verbo alla fine della secondaria, <span lang=\"de\">dass</span> con l’indicativo, le desinenze dell’aggettivo, il <span lang=\"de\">Präteritum</span>, i primi falsi amici." },
+      { "title": "Fase 6 · B1 · Tempi, casi e collegamenti", "text": "<span lang=\"de\">Werden</span>, il genitivo, i verbi con preposizione al posto di “ci” e “ne”, <span lang=\"de\">wenn</span>, <span lang=\"de\">als</span> e <span lang=\"de\">wann</span>, le frasi relative." },
+      { "title": "Fase 7 · B2 · Ipotesi, passivo e discorso indiretto", "text": "Il <span lang=\"de\">Konjunktiv II</span>, le frasi infinitive e <span lang=\"de\">lassen</span> per “far fare”, il passivo e il “si”, il discorso indiretto." },
+      { "title": "Fase 8 · C1 · Livello avanzato", "text": "Connettivi, stile nominale, formazione delle parole, particelle modali, il tedesco di Austria e Svizzera, traduzione dall’italiano." }
+    ],
+    "note": "Tutte e otto le fasi sono gratuite."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Come insegna",
+      "heading": "Un corso pensato per chi parla già italiano",
+      "items": [
+        { "title": "Non è una traduzione del corso in inglese", "text": "Chi parla italiano ha già le desinenze verbali che indicano la persona, “Lei” per dare del lei, <span lang=\"de\">haben</span> e <span lang=\"de\">sein</span> come ausiliari per quasi gli stessi verbi e <span lang=\"de\">gefallen</span> come “piacere”. Il corso lo dice in una frase e dedica i moduli a ciò che l’italiano non ha." },
+        { "title": "L’errore tipico, con il suo nome", "text": "Ogni modulo di grammatica confronta con l’italiano, nomina l’errore tipico (<span lang=\"de\">Ich habe gereist</span>, <span lang=\"de\">Der Film ist mir gefallen</span>, <span lang=\"de\">weil ich muss arbeiten</span>, <span lang=\"de\">Ich gehe bei Maria</span>) e ti dà la forma tedesca corretta." },
+        { "title": "Falsi amici lungo tutto il corso", "text": "Due moduli di falsi amici, da <span lang=\"de\">Firma</span> e <span lang=\"de\">Kantine</span> a <span lang=\"de\">Konkurs</span> e <span lang=\"de\">eventuell</span>, oltre ai falsi amici di ogni argomento, come <span lang=\"de\">Termin</span> e <span lang=\"de\">Regal</span>, ogni coppia insegnata una sola volta." },
+        { "title": "Correzioni che spiegano il perché", "text": "Ogni risposta riceve una spiegazione e un link alla regola di grammatica, e gli esercizi sbagliati tornano alla fine." },
+        { "title": "Ogni parola tedesca si può toccare", "text": "Tocca qualsiasi parola di una lezione, di un esercizio o di un testo per vederne il genere, il significato, le forme e l’audio, e aggiungerla al tuo vocabolario." },
+        { "title": "Pronuncia con riscontro", "text": "Gli esercizi di produzione orale controllano la tua pronuncia di frasi tedesche, parola per parola." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Piani",
+      "heading": "Che cosa è gratuito e che cosa fa parte di Premium",
+      "columns": ["", "Gratuito", "Premium"],
+      "rows": [
+        ["Il corso", "I 48 moduli in otto fasi, dall’A1 al C1", "Lo stesso"],
+        ["Grammatica di riferimento, ripasso delle parole, test di posizionamento", "Incluso", "Incluso"],
+        ["Errori tipici: falsi amici, generi diversi, ordine delle parole, ausiliari", "Incluso", "Incluso"],
+        ["Chiedere all’IA di una parola, una frase o una risposta", "5 domande al giorno", "50 domande al giorno"],
+        ["Simulazioni d’esame Goethe-Zertifikat dall’A1 al C2 e TestDaF", "No", "A tempo, con la produzione scritta valutata dall’IA"],
+        ["Lezioni su un argomento che scegli tu", "No", "Incluso"],
+        ["Espressioni idiomatiche", "No", "Incluso"],
+        ["Pratica di pronuncia su frasi che scrivi tu", "No", "Incluso"],
+        ["Download dei moduli per studiare senza connessione", "No", "Incluso"]
+      ],
+      "note": "Premium costa 8,99 € al mese o 69,99 € all’anno. Puoi disdirlo in qualsiasi momento."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Esami",
+      "heading": "Simulazioni d’esame per il Goethe-Zertifikat e il TestDaF",
+      "intro": [
+        "Il corso include due simulazioni a tempo per ciascuno di sette esami di tedesco, nel formato dei loro compiti, con contenuti originali e le istruzioni in italiano: 14 in tutto. Fanno parte di Premium. Formato degli esami secondo le descrizioni pubblicate, verificato a ottobre 2026.",
+        "In che cosa differiscono dagli esami veri: le prove di comprensione scritta e orale sono più brevi, con il tempo ridotto in proporzione; la produzione scritta è valutata dall’IA, quindi il voto è una stima, non quello di un esaminatore; non c’è la prova orale; le registrazioni si possono riascoltare. Il risultato è la percentuale di punti ottenuti, che Glossa non converte in un livello TDN."
+      ],
+      "items": [
+        "<b>Goethe-Zertifikat</b> A1, A2, B1, B2, C1 e C2, del Goethe-Institut",
+        "<b>TestDaF</b>, l’esame per studiare in un’università tedesca"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Che cosa non include",
+      "heading": "Un corso più breve di quello di tedesco per anglofoni",
+      "intro": "Poiché parte da ciò che sai in italiano, il corso ha 48 moduli, contro i 76 del corso di tedesco per anglofoni. Non ha:",
+      "items": [
+        "corsi di specializzazione professionale,",
+        "racconti da leggere e raccontare di nuovo,",
+        "pratica di conversazione con un personaggio IA,",
+        "testi su come funziona la Germania,",
+        "simulazioni d’esame DTZ e telc, che il corso per anglofoni invece ha."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Domande",
+      "heading": "Domande frequenti",
+      "items": [
+        { "question": "Il corso di tedesco è davvero gratuito?", "answer": "Sì. I 48 moduli dall’A1 al C1, la grammatica di riferimento, il ripasso delle parole, il test di posizionamento e le unità sugli errori tipici sono gratuiti, senza limiti di lezioni. Premium aggiunge gli extra della tabella." },
+        { "question": "Quale tedesco insegna?", "answer": "Il tedesco standard di Germania, con l’ortografia riformata e l’audio in voce tedesca. Gli usi dell’Austria e della Svizzera compaiono nelle note dove sono diversi e in un modulo dell’ultima fase." },
+        { "question": "Come spiega i casi a chi parla italiano?", "answer": "Uno alla volta, a partire da ciò che l’italiano fa con l’ordine delle parole e le preposizioni: l’accusativo e il dativo nella fase 3, le preposizioni a doppio caso con <span lang=\"de\">wo?</span> e <span lang=\"de\">wohin?</span> nella fase 4, le desinenze dell’aggettivo nella fase 5 e il genitivo nella fase 6. Ogni parola si può toccare per vederne il genere e le forme, e gli articoli si imparano insieme al nome, perché molti generi non coincidono con l’italiano (<span lang=\"de\">die Sonne</span>, <span lang=\"de\">der Mond</span>)." },
+        { "question": "Perché 48 moduli e non 40, come i corsi di francese e spagnolo per italiani?", "answer": "Perché il tedesco è più lontano dall’italiano: il primo giorno si capisce poco tedesco scritto, e i casi, l’ordine delle parole e le desinenze dell’aggettivo hanno bisogno di più spazio." },
+        { "question": "Fin dove arriva?", "answer": "Fino al C1: l’ultima fase tratta i connettivi e la concessione, lo stile nominale e i participi prima del nome, la formazione delle parole, le particelle modali e le espressioni idiomatiche, il registro e il tedesco di Austria e Svizzera, e la traduzione dall’italiano." },
+        { "question": "So già un po’ di tedesco. Devo cominciare da zero?", "answer": "No. Il test di posizionamento ti indica da quale fase cominciare. Se parti da zero non serve sapere altro: il corso comincia dai suoni e dalle prime parole." },
+        { "question": "Serve per preparare il Goethe-Zertifikat o il TestDaF?", "answer": "Il corso copre la grammatica e il lessico dall’A1 al C1, e Premium aggiunge simulazioni a tempo per il Goethe-Zertifikat di tutti i livelli, dall’A1 al C2, e per il TestDaF. Non includono la prova orale e non danno un voto né un livello TDN, quindi sono un allenamento, non una previsione del tuo risultato." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comincia dal primo modulo o trova il tuo livello.",
+    "text": "Accedi con Google, fai il test di posizionamento se sai già un po’ di tedesco e apri il modulo che ti suggerisce."
+  },
+  "trademark": "Il Goethe-Zertifikat è rilasciato dal Goethe-Institut; il TestDaF è elaborato da g.a.s.t. e dal suo TestDaF-Institut. Glossa non è affiliata a nessuno di essi né da essi approvata."
+}

@@ -854,6 +854,8 @@
           <ul class="link-grid">
             <li><a href="/it/courses/english"><b>Inglese</b><span>L’inglese americano dall’A1 al C1 spiegato in italiano, con la grammatica a confronto con l’italiano e simulazioni d’esame IELTS, TOEFL e Cambridge.</span></a></li>
             <li><a href="/it/courses/french"><b>Francese</b><span>Il francese di Francia dall’A1 al C1 spiegato in italiano, centrato su ciò che cambia rispetto all’italiano, con simulazioni d’esame DELF, DALF e TCF.</span></a></li>
+            <li><a href="/it/courses/german"><b>Tedesco</b><span>Il tedesco di Germania dall’A1 al C1 spiegato in italiano, centrato su ciò che è nuovo o diverso, con simulazioni d’esame Goethe e TestDaF.</span></a></li>
+            <li><a href="/it/courses/portuguese"><b>Portoghese brasiliano</b><span>Il portoghese del Brasile dall’A1 al C1 spiegato in italiano, centrato su ciò che è diverso, con simulazioni d’esame Celpe-Bras.</span></a></li>
             <li><a href="/it/courses/spanish"><b>Spagnolo</b><span>Lo spagnolo di Spagna dall’A1 al C1, a partire da ciò che l’italiano già insegna, con attenzione a ciò che è diverso.</span></a></li>
           </ul>
         </div>
@@ -876,12 +878,14 @@
       </footer>
     </div>
     <script>
-      // A link shared with ?ref=… names where it was posted. The visit is counted by the app's server
+      // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
+      // assistants such as ChatGPT add to their links. The visit is counted by the app's server
       // (one per name and day, no cookies), and the name is passed on in links to the app, so a new
       // account there records it too. Kept for the tab so it survives moving between these pages.
       ;(() => {
         const key = 'glossa.ref'
-        const fromLink = (new URLSearchParams(location.search).get('ref') ?? '').trim().toLowerCase()
+        const parameters = new URLSearchParams(location.search)
+        const fromLink = (parameters.get('ref') ?? parameters.get('utm_source') ?? '').trim().toLowerCase()
         const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
         let source = valid ? fromLink : null
         try {

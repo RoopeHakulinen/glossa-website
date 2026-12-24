@@ -1001,6 +1001,7 @@
             <li><a href="/ru/courses/german"><b>Немецкий</b><span>Литературный немецкий язык Германии от первых слов до C1, с объяснениями на русском и сравнением с русской грамматикой.</span></a></li>
             <li><a href="/ru/courses/polish"><b>Польский</b><span>40 модулей от A1 до C1 о том, чем польский отличается от русского.</span></a></li>
             <li><a href="/ru/courses/swedish"><b>Шведский</b><span>Шведский язык Швеции от первых слов до C1, с объяснениями на русском и пробными вариантами Tisus и sfi.</span></a></li>
+            <li><a href="/ru/courses/turkish"><b>Турецкий</b><span>76 модулей от A1 до C1 с объяснениями на русском: гармония гласных, падежи и аффиксы в сравнении с русской грамматикой.</span></a></li>
             <li><a href="/ru/courses/ukrainian"><b>Украинский</b><span>Курс на русском языке от алфавита до C1: 48 модулей о том, чем украинский отличается от русского.</span></a></li>
           </ul>
         </section>
@@ -1032,12 +1033,14 @@
       </footer>
     </div>
     <script>
-      // A link shared with ?ref=… names where it was posted. The visit is counted by the app's server
+      // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
+      // assistants such as ChatGPT add to their links. The visit is counted by the app's server
       // (one per name and day, no cookies), and the name is passed on in links to the app, so a new
       // account there records it too. Kept for the tab so it survives moving between these pages.
       ;(() => {
         const key = 'glossa.ref'
-        const fromLink = (new URLSearchParams(location.search).get('ref') ?? '').trim().toLowerCase()
+        const parameters = new URLSearchParams(location.search)
+        const fromLink = (parameters.get('ref') ?? parameters.get('utm_source') ?? '').trim().toLowerCase()
         const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
         let source = valid ? fromLink : null
         try {
