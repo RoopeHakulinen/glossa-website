@@ -1040,8 +1040,10 @@
       ;(() => {
         const key = 'glossa.ref'
         const parameters = new URLSearchParams(location.search)
-        const fromLink = (parameters.get('ref') ?? parameters.get('utm_source') ?? '').trim().toLowerCase()
-        const valid = /^[a-z0-9][a-z0-9._-]{0,63}$/.test(fromLink)
+        const [fromReference, fromUtm] = ['ref', 'utm_source'].map((name) => (parameters.get(name) ?? '').trim().toLowerCase())
+        const pattern = /^[a-z0-9][a-z0-9._-]{0,63}$/
+        const fromLink = pattern.test(fromReference) ? fromReference : fromUtm
+        const valid = pattern.test(fromLink)
         let source = valid ? fromLink : null
         try {
           if (source) {
@@ -1056,7 +1058,7 @@
         if (valid) {
           // A utm_source stays in the address for Google Analytics, so count its arrival once per tab.
           let counted = false
-          if (!parameters.get('ref')) {
+          if (fromLink !== fromReference) {
             try {
               counted = sessionStorage.getItem('glossa.refCountedUtm') === source
               sessionStorage.setItem('glossa.refCountedUtm', source)
