@@ -39,7 +39,7 @@ AI and speech feedback is for practice; it is not a certificate or an official a
 
 ## Main pages
 
-- [Home](https://glossa.study/): what Glossa is, the courses, the path to C1, exercises, pricing
+- [Home](https://glossa.study/): what Glossa is, how it works, the path to C1, the courses, pricing
 - [Courses](https://glossa.study/courses/): a page for each course for English speakers, with what it teaches, its tiers, what is free and common questions
 - [Exam preparation](https://glossa.study/exams/): the exams with practice papers (DELE, DELF/DALF/TCF, Goethe/telc/TestDaF/DTZ, CILS/CELI/PLIDA, TORFL, YKI, Tisus, NT2, HSK, JLPT, TOPIK, Cambridge/IELTS/TOEFL and more)
 
