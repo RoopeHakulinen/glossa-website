@@ -1090,22 +1090,28 @@
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
       }
-      .tab-groups {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 16px 32px;
+      .path-picker {
         margin-bottom: 24px;
       }
-      .tab-group:first-child {
-        flex-basis: 100%;
+      .path-bases {
+        margin-bottom: 12px;
       }
-      .tab-group-label {
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        color: var(--subtle);
-        margin: 0 0 8px;
+      .path-group {
+        border-top: 1px solid var(--border);
+        padding-top: 12px;
+      }
+      /* On a phone the two rows of pills would still be a screen tall, so each scrolls sideways instead. */
+      @media (max-width: 640px) {
+        .path-picker .tabs {
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          scrollbar-width: thin;
+          margin-inline: calc(-1 * var(--gutter));
+          padding: 0 var(--gutter) 8px;
+        }
+        .path-picker .tab {
+          flex: none;
+        }
       }
       .tabs {
         display: flex;
@@ -3256,9 +3262,32 @@
             </ol>
           </div>
 
-          <div class="tab-groups">
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-en">For English speakers</p>
+          <div class="path-picker">
+            <p class="tab-group-label" id="path-bases-label">Explained in</p>
+            <div class="tabs path-bases" role="tablist" aria-labelledby="path-bases-label">
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-en" aria-controls="path-group-en" aria-selected="true" data-path-base="en"><span>English</span><span class="tab-count">24</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-ru" aria-controls="path-group-ru" aria-selected="false" tabindex="-1" data-path-base="ru"><span lang="ru">Русский</span><span class="tab-count">9</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-es" aria-controls="path-group-es" aria-selected="false" tabindex="-1" data-path-base="es"><span lang="es">Español</span><span class="tab-count">7</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-fi" aria-controls="path-group-fi" aria-selected="false" tabindex="-1" data-path-base="fi"><span lang="fi">Suomi</span><span class="tab-count">5</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-fr" aria-controls="path-group-fr" aria-selected="false" tabindex="-1" data-path-base="fr"><span lang="fr">Français</span><span class="tab-count">5</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-de" aria-controls="path-group-de" aria-selected="false" tabindex="-1" data-path-base="de"><span lang="de">Deutsch</span><span class="tab-count">5</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-pt" aria-controls="path-group-pt" aria-selected="false" tabindex="-1" data-path-base="pt"><span lang="pt-BR">Português</span><span class="tab-count">6</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-it" aria-controls="path-group-it" aria-selected="false" tabindex="-1" data-path-base="it"><span lang="it">Italiano</span><span class="tab-count">5</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-uk" aria-controls="path-group-uk" aria-selected="false" tabindex="-1" data-path-base="uk"><span lang="uk">Українська</span><span class="tab-count">7</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-sv" aria-controls="path-group-sv" aria-selected="false" tabindex="-1" data-path-base="sv"><span lang="sv">Svenska</span><span class="tab-count">2</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-nb" aria-controls="path-group-nb" aria-selected="false" tabindex="-1" data-path-base="nb"><span lang="nb">Norsk</span><span class="tab-count">2</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-da" aria-controls="path-group-da" aria-selected="false" tabindex="-1" data-path-base="da"><span lang="da">Dansk</span><span class="tab-count">2</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-id" aria-controls="path-group-id" aria-selected="false" tabindex="-1" data-path-base="id"><span lang="id">Bahasa Indonesia</span><span class="tab-count">3</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-vi" aria-controls="path-group-vi" aria-selected="false" tabindex="-1" data-path-base="vi"><span lang="vi">Tiếng Việt</span><span class="tab-count">5</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-tr" aria-controls="path-group-tr" aria-selected="false" tabindex="-1" data-path-base="tr"><span lang="tr">Türkçe</span><span class="tab-count">2</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-ja" aria-controls="path-group-ja" aria-selected="false" tabindex="-1" data-path-base="ja"><span lang="ja">日本語</span><span class="tab-count">3</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-ko" aria-controls="path-group-ko" aria-selected="false" tabindex="-1" data-path-base="ko"><span lang="ko">한국어</span><span class="tab-count">3</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-zh" aria-controls="path-group-zh" aria-selected="false" tabindex="-1" data-path-base="zh"><span lang="zh-Hans">中文</span><span class="tab-count">3</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-hi" aria-controls="path-group-hi" aria-selected="false" tabindex="-1" data-path-base="hi"><span lang="hi">हिन्दी</span><span class="tab-count">1</span></button>
+              <button class="tab tab-text" role="tab" type="button" id="tab-path-base-ar" aria-controls="path-group-ar" aria-selected="false" tabindex="-1" data-path-base="ar"><span lang="ar" dir="rtl">العربية</span><span class="tab-count">4</span></button>
+            </div>
+            <div class="path-group" role="tabpanel" id="path-group-en" aria-labelledby="tab-path-base-en">
+              <p class="visually-hidden" id="tabs-en">For English speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-en">
                 <button class="tab" role="tab" type="button" id="tab-sv-en" aria-controls="path-sv-en" aria-selected="true"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-sv" /></svg></span>Swedish</button>
                 <button class="tab" role="tab" type="button" id="tab-ru-en" aria-controls="path-ru-en" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-ru" /></svg></span>Russian</button>
@@ -3283,16 +3312,11 @@
                 <button class="tab" role="tab" type="button" id="tab-nb-en" aria-controls="path-nb-en" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-no" /></svg></span>Norwegian</button>
                 <button class="tab" role="tab" type="button" id="tab-id-en" aria-controls="path-id-en" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-id" /></svg></span>Indonesian</button>
                 <button class="tab" role="tab" type="button" id="tab-sw-en" aria-controls="path-sw-en" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-tz" /></svg></span>Swahili</button>
-              </div>
-            </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-mono">Taught in English</p>
-              <div class="tabs" role="tablist" aria-labelledby="tabs-mono">
                 <button class="tab" role="tab" type="button" id="tab-en-en" aria-controls="path-en-en" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-ru">For Russian speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-ru" aria-labelledby="tab-path-base-ru" hidden>
+              <p class="visually-hidden" id="tabs-ru">For Russian speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-ru">
                 <button class="tab" role="tab" type="button" id="tab-en-ru" aria-controls="path-en-ru" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-fi-ru" aria-controls="path-fi-ru" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-fi" /></svg></span>Finnish</button>
@@ -3305,8 +3329,8 @@
                 <button class="tab" role="tab" type="button" id="tab-tr-ru" aria-controls="path-tr-ru" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-tr" /></svg></span>Turkish</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-es">For Spanish speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-es" aria-labelledby="tab-path-base-es" hidden>
+              <p class="visually-hidden" id="tabs-es">For Spanish speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-es">
                 <button class="tab" role="tab" type="button" id="tab-en-es" aria-controls="path-en-es" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-it-es" aria-controls="path-it-es" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-it" /></svg></span>Italian</button>
@@ -3317,8 +3341,8 @@
                 <button class="tab" role="tab" type="button" id="tab-ja-es" aria-controls="path-ja-es" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japanese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-fi">For Finnish speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-fi" aria-labelledby="tab-path-base-fi" hidden>
+              <p class="visually-hidden" id="tabs-fi">For Finnish speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-fi">
                 <button class="tab" role="tab" type="button" id="tab-en-fi" aria-controls="path-en-fi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-es-fi" aria-controls="path-es-fi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Spanish</button>
@@ -3327,8 +3351,8 @@
                 <button class="tab" role="tab" type="button" id="tab-fr-fi" aria-controls="path-fr-fi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-fr" /></svg></span>French</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-fr">For French speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-fr" aria-labelledby="tab-path-base-fr" hidden>
+              <p class="visually-hidden" id="tabs-fr">For French speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-fr">
                 <button class="tab" role="tab" type="button" id="tab-en-fr" aria-controls="path-en-fr" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-es-fr" aria-controls="path-es-fr" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Spanish</button>
@@ -3337,8 +3361,8 @@
                 <button class="tab" role="tab" type="button" id="tab-pt-fr" aria-controls="path-pt-fr" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-br" /></svg></span>Portuguese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-de">For German speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-de" aria-labelledby="tab-path-base-de" hidden>
+              <p class="visually-hidden" id="tabs-de">For German speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-de">
                 <button class="tab" role="tab" type="button" id="tab-en-de" aria-controls="path-en-de" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-es-de" aria-controls="path-es-de" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Spanish</button>
@@ -3347,8 +3371,8 @@
                 <button class="tab" role="tab" type="button" id="tab-it-de" aria-controls="path-it-de" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-it" /></svg></span>Italian</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-pt">For Brazilian Portuguese speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-pt" aria-labelledby="tab-path-base-pt" hidden>
+              <p class="visually-hidden" id="tabs-pt">For Brazilian Portuguese speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-pt">
                 <button class="tab" role="tab" type="button" id="tab-en-pt" aria-controls="path-en-pt" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-es-pt" aria-controls="path-es-pt" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Spanish</button>
@@ -3358,8 +3382,8 @@
                 <button class="tab" role="tab" type="button" id="tab-fr-pt" aria-controls="path-fr-pt" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-fr" /></svg></span>French</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-it">For Italian speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-it" aria-labelledby="tab-path-base-it" hidden>
+              <p class="visually-hidden" id="tabs-it">For Italian speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-it">
                 <button class="tab" role="tab" type="button" id="tab-en-it" aria-controls="path-en-it" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-es-it" aria-controls="path-es-it" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-es" /></svg></span>Spanish</button>
@@ -3368,8 +3392,8 @@
                 <button class="tab" role="tab" type="button" id="tab-pt-it" aria-controls="path-pt-it" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-br" /></svg></span>Portuguese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-uk">For Ukrainian speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-uk" aria-labelledby="tab-path-base-uk" hidden>
+              <p class="visually-hidden" id="tabs-uk">For Ukrainian speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-uk">
                 <button class="tab" role="tab" type="button" id="tab-en-uk" aria-controls="path-en-uk" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-fi-uk" aria-controls="path-fi-uk" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-fi" /></svg></span>Finnish</button>
@@ -3380,37 +3404,37 @@
                 <button class="tab" role="tab" type="button" id="tab-sv-uk" aria-controls="path-sv-uk" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-sv" /></svg></span>Swedish</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-sv">For Swedish speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-sv" aria-labelledby="tab-path-base-sv" hidden>
+              <p class="visually-hidden" id="tabs-sv">For Swedish speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-sv">
                 <button class="tab" role="tab" type="button" id="tab-da-sv" aria-controls="path-da-sv" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-dk" /></svg></span>Danish</button>
                 <button class="tab" role="tab" type="button" id="tab-nb-sv" aria-controls="path-nb-sv" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-no" /></svg></span>Norwegian</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-nb">For Norwegian speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-nb" aria-labelledby="tab-path-base-nb" hidden>
+              <p class="visually-hidden" id="tabs-nb">For Norwegian speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-nb">
                 <button class="tab" role="tab" type="button" id="tab-da-nb" aria-controls="path-da-nb" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-dk" /></svg></span>Danish</button>
                 <button class="tab" role="tab" type="button" id="tab-sv-nb" aria-controls="path-sv-nb" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-sv" /></svg></span>Swedish</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-da">For Danish speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-da" aria-labelledby="tab-path-base-da" hidden>
+              <p class="visually-hidden" id="tabs-da">For Danish speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-da">
                 <button class="tab" role="tab" type="button" id="tab-nb-da" aria-controls="path-nb-da" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-no" /></svg></span>Norwegian</button>
                 <button class="tab" role="tab" type="button" id="tab-sv-da" aria-controls="path-sv-da" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-sv" /></svg></span>Swedish</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-id">For Indonesian speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-id" aria-labelledby="tab-path-base-id" hidden>
+              <p class="visually-hidden" id="tabs-id">For Indonesian speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-id">
                 <button class="tab" role="tab" type="button" id="tab-en-id" aria-controls="path-en-id" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-ja-id" aria-controls="path-ja-id" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japanese</button>
-<button class="tab" role="tab" type="button" id="tab-ko-id" aria-controls="path-ko-id" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-kr" /></svg></span>Korean</button>
+                <button class="tab" role="tab" type="button" id="tab-ko-id" aria-controls="path-ko-id" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-kr" /></svg></span>Korean</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-vi">For Vietnamese speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-vi" aria-labelledby="tab-path-base-vi" hidden>
+              <p class="visually-hidden" id="tabs-vi">For Vietnamese speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-vi">
                 <button class="tab" role="tab" type="button" id="tab-en-vi" aria-controls="path-en-vi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-ja-vi" aria-controls="path-ja-vi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japanese</button>
@@ -3419,45 +3443,45 @@
                 <button class="tab" role="tab" type="button" id="tab-zh-vi" aria-controls="path-zh-vi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-cn" /></svg></span>Chinese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-tr">For Turkish speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-tr" aria-labelledby="tab-path-base-tr" hidden>
+              <p class="visually-hidden" id="tabs-tr">For Turkish speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-tr">
                 <button class="tab" role="tab" type="button" id="tab-en-tr" aria-controls="path-en-tr" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-de-tr" aria-controls="path-de-tr" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-de" /></svg></span>German</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-ja">For Japanese speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-ja" aria-labelledby="tab-path-base-ja" hidden>
+              <p class="visually-hidden" id="tabs-ja">For Japanese speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-ja">
                 <button class="tab" role="tab" type="button" id="tab-en-ja" aria-controls="path-en-ja" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-ko-ja" aria-controls="path-ko-ja" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-kr" /></svg></span>Korean</button>
                 <button class="tab" role="tab" type="button" id="tab-zh-ja" aria-controls="path-zh-ja" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-cn" /></svg></span>Chinese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-ko">For Korean speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-ko" aria-labelledby="tab-path-base-ko" hidden>
+              <p class="visually-hidden" id="tabs-ko">For Korean speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-ko">
                 <button class="tab" role="tab" type="button" id="tab-en-ko" aria-controls="path-en-ko" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-ja-ko" aria-controls="path-ja-ko" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japanese</button>
                 <button class="tab" role="tab" type="button" id="tab-zh-ko" aria-controls="path-zh-ko" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-cn" /></svg></span>Chinese</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-zh">For Chinese speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-zh" aria-labelledby="tab-path-base-zh" hidden>
+              <p class="visually-hidden" id="tabs-zh">For Chinese speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-zh">
                 <button class="tab" role="tab" type="button" id="tab-en-zh" aria-controls="path-en-zh" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-ja-zh" aria-controls="path-ja-zh" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japanese</button>
                 <button class="tab" role="tab" type="button" id="tab-ko-zh" aria-controls="path-ko-zh" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-kr" /></svg></span>Korean</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-hi">For Hindi speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-hi" aria-labelledby="tab-path-base-hi" hidden>
+              <p class="visually-hidden" id="tabs-hi">For Hindi speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-hi">
                 <button class="tab" role="tab" type="button" id="tab-en-hi" aria-controls="path-en-hi" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
               </div>
             </div>
-            <div class="tab-group">
-              <p class="tab-group-label" id="tabs-ar">For Arabic speakers</p>
+            <div class="path-group" role="tabpanel" id="path-group-ar" aria-labelledby="tab-path-base-ar" hidden>
+              <p class="visually-hidden" id="tabs-ar">For Arabic speakers</p>
               <div class="tabs" role="tablist" aria-labelledby="tabs-ar">
                 <button class="tab" role="tab" type="button" id="tab-en-ar" aria-controls="path-en-ar" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-us" /></svg></span>English</button>
                 <button class="tab" role="tab" type="button" id="tab-de-ar" aria-controls="path-de-ar" aria-selected="false" tabindex="-1"><span class="flag flag-sm"><svg aria-hidden="true"><use href="#flag-de" /></svg></span>German</button>
@@ -3986,9 +4010,10 @@
         }
         loadMorePanels()
 
-        // The path section splits one set of tabs over several tablists, so tabs belong together by section.
+        // The path section has a tablist of explanation languages and, under each, a tablist of its courses.
+        // The course tabs of the whole section form one set, so picking one hides the ladder of any other.
         document.querySelectorAll('section').forEach((section) => {
-          const tabs = Array.from(section.querySelectorAll('[role="tab"]:not(.demo-tab)'))
+          const tabs = Array.from(section.querySelectorAll('[role="tab"]:not(.demo-tab):not([data-path-base])'))
           const select = async (tab) => {
             if (!document.getElementById(tab.getAttribute('aria-controls'))) {
               await loadMorePanels()
@@ -4003,16 +4028,36 @@
               }
             })
           }
-          tabs.forEach((tab, index) => {
-            tab.addEventListener('click', () => select(tab))
-            tab.addEventListener('keydown', (event) => {
-              const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key]
-              if (step) {
-                const next = tabs[(index + step + tabs.length) % tabs.length]
-                select(next)
-                next.focus()
-              }
+          tabs.forEach((tab) => tab.addEventListener('click', () => select(tab)))
+        })
+
+        const pathBases = Array.from(document.querySelectorAll('[data-path-base]'))
+        pathBases.forEach((base) => {
+          base.addEventListener('click', () => {
+            if (base.getAttribute('aria-selected') === 'true') {
+              return
+            }
+            pathBases.forEach((other) => {
+              const selected = other === base
+              other.setAttribute('aria-selected', String(selected))
+              other.tabIndex = selected ? 0 : -1
+              document.getElementById(other.getAttribute('aria-controls')).hidden = !selected
             })
+            const list = base.parentElement
+            list.scrollLeft += base.getBoundingClientRect().left - list.getBoundingClientRect().left - (list.clientWidth - base.offsetWidth) / 2
+            document.getElementById(base.getAttribute('aria-controls')).querySelector('[role="tab"]').click()
+          })
+        })
+
+        document.querySelectorAll('[role="tab"]:not(.demo-tab)').forEach((tab) => {
+          tab.addEventListener('keydown', (event) => {
+            const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key]
+            if (step) {
+              const siblings = Array.from(tab.closest('[role="tablist"]').querySelectorAll('[role="tab"]'))
+              const next = siblings[(siblings.indexOf(tab) + step + siblings.length) % siblings.length]
+              next.click()
+              next.focus()
+            }
           })
         })
 
@@ -4027,6 +4072,7 @@
             .find(Boolean)
           if (preferred && preferred.getAttribute('aria-selected') !== 'true') {
             preferred.click()
+            document.querySelector(`[data-path-base="${preferred.dataset.base}"]`).click()
           }
         }
       })()
