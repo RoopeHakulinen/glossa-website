@@ -431,20 +431,100 @@
         height: 14px;
       }
 
-      /* Word sheet demo */
+      /* Feature demos in the hero */
       .demo {
         position: relative;
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: 6px;
         box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      .demo-tabs {
+        display: flex;
+        border-bottom: 1px solid var(--border);
+        background: var(--surface-sunken);
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .demo-tab {
+        position: relative;
+        flex: 1 0 auto;
+        font: inherit;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--muted);
+        background: none;
+        border: 0;
+        padding: 12px 14px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      @media (max-width: 520px) {
+        .demo-tab {
+          padding: 11px 8px;
+          font-size: 0.75rem;
+        }
+      }
+      .demo-tab:hover {
+        color: var(--text);
+      }
+      .demo-tab[aria-selected='true'] {
+        color: var(--text);
+        background: var(--surface);
+      }
+      .demo-tab::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background: var(--accent);
+        transform: scaleX(0);
+        transform-origin: left;
+      }
+      .demo-tab[aria-selected='true']::after {
+        transform: scaleX(1);
+      }
+      /* While the tabs turn by themselves, the line under the open one shows when the next opens. */
+      .demo.is-rotating .demo-tab[aria-selected='true']::after {
+        animation: demo-progress var(--demo-duration, 9s) linear both;
+      }
+      @keyframes demo-progress {
+        from {
+          transform: scaleX(0);
+        }
+        to {
+          transform: scaleX(1);
+        }
+      }
+      .demo-panels {
+        display: grid;
+      }
+      /* All panels share one cell, so the card keeps the height of the tallest one. */
+      .demo-panel {
+        grid-area: 1 / 1;
+        position: relative;
         padding: 22px;
+        min-width: 0;
+      }
+      @media (max-width: 520px) {
+        .demo-panel {
+          padding: 18px 16px;
+        }
+      }
+      .demo-panel[hidden] {
+        display: block;
+        visibility: hidden;
+      }
+      .demo-panel .mock-lang {
+        position: static;
+        float: right;
+        margin: 1px 0 0 12px;
       }
       .demo-label {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin: 0 0 10px;
+        margin: 0 0 12px;
         font-size: 0.8125rem;
         font-weight: 600;
         color: var(--subtle);
@@ -453,31 +533,28 @@
       }
       .demo-sentence {
         font-family: var(--serif);
-        font-size: clamp(1.6rem, 3vw, 2rem);
+        font-size: clamp(1.5rem, 3vw, 1.9rem);
         margin: 0;
-        line-height: 1.3;
+        line-height: 1.5;
       }
-      .word-button {
-        font: inherit;
-        color: inherit;
-        background: none;
-        border: 0;
+      .demo-sentence rt {
+        font-family: var(--sans);
+        font-size: 0.4em;
+        color: var(--muted);
+      }
+      .word {
         padding: 0 2px;
         margin: 0 -2px;
         border-bottom: 2px dotted var(--border-strong);
         border-radius: 3px 3px 0 0;
-        cursor: pointer;
-        transition: background 150ms;
+        transition: background 200ms, border-color 200ms;
       }
-      .word-button:hover {
-        background: var(--accent-soft);
-      }
-      .word-button[aria-pressed='true'] {
+      .word.is-on {
         background: var(--highlight);
         border-bottom-color: var(--accent);
       }
       .demo-translation {
-        margin: 6px 0 18px;
+        margin: 4px 0 16px;
         color: var(--muted);
         font-family: var(--serif);
         font-style: italic;
@@ -498,6 +575,13 @@
         font-weight: 600;
         margin: 0;
         line-height: 1.2;
+      }
+      .lemma small {
+        font-family: var(--sans);
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--muted);
+        margin-left: 6px;
       }
       .play {
         display: inline-grid;
@@ -524,11 +608,6 @@
         font-size: 1.1rem;
         margin: 10px 0 12px;
       }
-      .note {
-        font-size: 0.875rem;
-        color: var(--muted);
-        margin: -6px 0 12px;
-      }
       .forms {
         width: 100%;
         border-collapse: collapse;
@@ -551,7 +630,7 @@
       .forms tbody th {
         font-weight: 500;
         color: var(--muted);
-        width: 34%;
+        width: 40%;
       }
       .forms td {
         font-family: var(--serif);
@@ -560,18 +639,6 @@
       .forms .hit {
         background: var(--highlight);
         font-weight: 600;
-      }
-      .example {
-        font-family: var(--serif);
-        margin: 0 0 14px;
-        padding-left: 12px;
-        border-left: 3px solid var(--border);
-      }
-      .example span {
-        display: block;
-        color: var(--muted);
-        font-size: 0.9375rem;
-        font-style: italic;
       }
       .sheet-actions {
         display: flex;
@@ -594,6 +661,226 @@
         background: var(--accent-soft);
         color: var(--accent);
         font-weight: 600;
+      }
+      .demo-prompt {
+        font-size: 0.9375rem;
+        color: var(--muted);
+        margin: 0 0 12px;
+      }
+      .demo-gap {
+        display: inline-block;
+        min-width: 4.5ch;
+        padding: 0 8px;
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
+        background: var(--surface);
+        font-family: var(--serif);
+        line-height: 1.35;
+        vertical-align: baseline;
+        transition: border-color 200ms, background 200ms;
+      }
+      .demo-gap.is-wrong {
+        border-color: var(--wrong);
+        background: var(--wrong-soft);
+        color: var(--wrong);
+        text-decoration: line-through;
+      }
+      .demo-caret::after {
+        content: '';
+        display: inline-block;
+        width: 1px;
+        height: 1em;
+        margin-left: 1px;
+        vertical-align: -0.12em;
+        background: currentColor;
+        animation: demo-blink 1s steps(1) infinite;
+      }
+      @keyframes demo-blink {
+        50% {
+          opacity: 0;
+        }
+      }
+      .demo-check {
+        display: inline-block;
+        margin: 18px 0 0;
+        padding: 9px 18px;
+        border-radius: 4px;
+        background: var(--primary);
+        color: var(--on-primary);
+        font-size: 0.875rem;
+        font-weight: 600;
+        transition: transform 120ms;
+      }
+      .demo-check.is-pressed {
+        transform: scale(0.95);
+      }
+      .demo-result {
+        margin-top: 16px;
+        padding: 14px 16px;
+        border-radius: 4px;
+        border-left: 3px solid var(--wrong);
+        background: var(--wrong-soft);
+      }
+      .demo-result p {
+        margin: 0;
+        color: var(--text);
+      }
+      .demo-result p + p,
+      .demo-result .sheet-actions {
+        margin-top: 8px;
+      }
+      .demo-result .verdict {
+        color: var(--wrong);
+        font-weight: 600;
+      }
+      .demo-result .fix {
+        font-family: var(--serif);
+        font-size: 1.15rem;
+      }
+      .demo-result .fix b {
+        color: var(--correct);
+      }
+      .demo-source {
+        margin: 0 0 14px;
+        padding: 10px 12px;
+        border-left: 3px solid var(--border-strong);
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        color: var(--text);
+      }
+      .demo-source small {
+        display: block;
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        color: var(--subtle);
+        margin-bottom: 2px;
+      }
+      .bubbles {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .bubble {
+        max-width: 85%;
+        padding: 10px 14px;
+        border-radius: 14px;
+        font-size: 0.9375rem;
+        line-height: 1.5;
+        color: var(--text);
+      }
+      .bubble p {
+        margin: 0;
+      }
+      .bubble p + p {
+        margin-top: 6px;
+      }
+      .bubble-them {
+        align-self: flex-start;
+        background: var(--surface-sunken);
+        border-bottom-left-radius: 4px;
+      }
+      .bubble-me {
+        align-self: flex-end;
+        background: var(--accent-soft);
+        border-bottom-right-radius: 4px;
+      }
+      .bubble .target {
+        font-family: var(--serif);
+        font-size: 1.1rem;
+      }
+      .bubble .meaning {
+        display: block;
+        font-size: 0.8125rem;
+        color: var(--muted);
+        font-style: italic;
+      }
+      .bubble-name {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--subtle);
+        margin-bottom: 2px;
+      }
+      .bubble .word {
+        border-bottom-width: 1px;
+      }
+      .typing {
+        align-self: flex-start;
+        display: inline-flex;
+        gap: 4px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: var(--surface-sunken);
+      }
+      .typing span {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--subtle);
+        animation: demo-dot 1s ease-in-out infinite;
+      }
+      .typing span:nth-child(2) {
+        animation-delay: 150ms;
+      }
+      .typing span:nth-child(3) {
+        animation-delay: 300ms;
+      }
+      @keyframes demo-dot {
+        50% {
+          opacity: 0.3;
+          transform: translateY(-2px);
+        }
+      }
+      /* The animation's starting state applies only once the script runs it; without the script, every panel shows its end. */
+      .demo.is-animated [data-at] {
+        transition: opacity 300ms ease, transform 300ms ease;
+      }
+      .demo.is-animated [data-at]:not(.is-shown) {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      .demo [data-hide-at].is-gone,
+      .demo:not(.is-animated) [data-hide-at] {
+        display: none;
+      }
+      .demo-pointer {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 2;
+        width: 26px;
+        height: 26px;
+        margin: -13px 0 0 -13px;
+        border-radius: 50%;
+        background: rgb(8 115 127 / 22%);
+        border: 2px solid var(--accent);
+        pointer-events: none;
+        opacity: 0;
+        transition: transform 700ms cubic-bezier(0.4, 0, 0.2, 1), opacity 300ms;
+      }
+      .demo-pointer.is-shown {
+        opacity: 1;
+      }
+      .demo-pointer.is-tapping {
+        animation: demo-tap 350ms ease-out;
+      }
+      @keyframes demo-tap {
+        50% {
+          scale: 0.7;
+        }
+      }
+      .word-note {
+        margin: 14px 0 0;
+        padding: 10px 12px;
+        border-top: 1px solid var(--border);
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+      .word-note b {
+        font-family: var(--serif);
+        font-size: 1.05rem;
+        color: var(--text);
+        margin-right: 4px;
       }
 
       /* Facts strip */
@@ -1976,92 +2263,85 @@
           </div>
 
           <div class="demo" role="group" aria-labelledby="demo-label">
-            <p class="demo-label" id="demo-label">
-              <svg width="14" height="14" aria-hidden="true"><use href="#icon-arrow" /></svg>Toca cualquier palabra
-            </p>
-            <p class="demo-sentence" lang="ru">
-              <button class="word-button" type="button" aria-pressed="false" aria-controls="sheet-ya" data-sheet="sheet-ya">Я</button>
-              <button class="word-button" type="button" aria-pressed="false" aria-controls="sheet-chitat" data-sheet="sheet-chitat">чита́ю</button>
-              <button class="word-button" type="button" aria-pressed="true" aria-controls="sheet-kniga" data-sheet="sheet-kniga">кни́гу</button>.
-            </p>
-            <p class="demo-translation">Estoy leyendo un libro.</p>
-
-            <div class="sheet" id="sheet-kniga" aria-live="polite">
-              <div class="sheet-head">
-                <p class="lemma" lang="ru">кни́га</p>
-                <span class="play" aria-hidden="true"><svg><use href="#icon-speaker" /></svg></span>
-                <p class="pos">sustantivo · femenino · inanimado</p>
-              </div>
-              <p class="gloss">libro</p>
-              <table class="forms" lang="ru">
-                <thead>
-                  <tr><th scope="col" lang="es">Caso</th><th scope="col" lang="es">Singular</th><th scope="col" lang="es">Plural</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row" lang="es">Nominativo</th><td>кни́га</td><td>кни́ги</td></tr>
-                  <tr><th scope="row" lang="es">Genitivo</th><td>кни́ги</td><td>книг</td></tr>
-                  <tr><th scope="row" lang="es">Dativo</th><td>кни́ге</td><td>кни́гам</td></tr>
-                  <tr><th scope="row" lang="es">Acusativo</th><td class="hit">кни́гу</td><td>кни́ги</td></tr>
-                  <tr><th scope="row" lang="es">Instrumental</th><td>кни́гой</td><td>кни́гами</td></tr>
-                  <tr><th scope="row" lang="es">Preposicional</th><td>кни́ге</td><td>кни́гах</td></tr>
-                </tbody>
-              </table>
-              <div class="sheet-actions">
-                <span class="chip">Gramática: El caso acusativo</span>
-                <span class="chip chip-accent">+ Añadir a Vocabulario</span>
-              </div>
+            <p class="visually-hidden" id="demo-label">Lo que hace Glossa, en cuatro demostraciones breves</p>
+            <div class="demo-tabs" role="tablist" aria-label="Demostraciones">
+              <button class="demo-tab" type="button" role="tab" id="demo-tab-words" aria-controls="demo-words" aria-selected="true">Toca una palabra</button>
+              <button class="demo-tab" type="button" role="tab" id="demo-tab-feedback" aria-controls="demo-feedback" aria-selected="false" tabindex="-1">Corrección</button>
+              <button class="demo-tab" type="button" role="tab" id="demo-tab-ask" aria-controls="demo-ask" aria-selected="false" tabindex="-1">Preguntar a la IA</button>
+              <button class="demo-tab" type="button" role="tab" id="demo-tab-conversation" aria-controls="demo-conversation" aria-selected="false" tabindex="-1">Conversación</button>
             </div>
+            <div class="demo-panels">
+              <div class="demo-panel" id="demo-words" role="tabpanel" aria-labelledby="demo-tab-words" data-duration="9000">
+                <span class="mock-lang"><span class="flag"><svg aria-hidden="true"><use href="#flag-jp" /></svg></span>Japonés</span>
+                <p class="demo-label">Cada palabra, a un toque</p>
+                <p class="demo-sentence" lang="ja"><span class="word"><ruby>昨日<rt>きのう</rt></ruby></span>、<span class="word"><ruby>本<rt>ほん</rt></ruby></span>を<span class="word" data-tap="1600"><ruby>読<rt>よ</rt></ruby>みました</span>。</p>
+                <p class="demo-translation">Ayer leí un libro.</p>
+                <div class="sheet" data-at="1900">
+                  <div class="sheet-head">
+                    <p class="lemma" lang="ja">読む<small>よむ</small></p>
+                    <span class="play" aria-hidden="true"><svg><use href="#icon-speaker" /></svg></span>
+                    <p class="pos">verbo · godan · esta forma: pasado cortés</p>
+                  </div>
+                  <p class="gloss">leer</p>
+                  <table class="forms">
+                    <thead>
+                      <tr><th scope="col">Forma</th><th scope="col">Japonés</th></tr>
+                    </thead>
+                    <tbody lang="ja">
+                      <tr><th scope="row" lang="es">Forma de diccionario</th><td>読む</td></tr>
+                      <tr><th scope="row" lang="es">Presente cortés</th><td>読みます</td></tr>
+                      <tr><th scope="row" lang="es">Pasado cortés</th><td class="hit">読みました</td></tr>
+                      <tr><th scope="row" lang="es">Pasado simple</th><td>読んだ</td></tr>
+                    </tbody>
+                  </table>
+                  <div class="sheet-actions">
+                    <span class="chip">Gramática: El pasado cortés, ‑mashita</span>
+                    <span class="chip chip-accent">+ Añadir a Vocabulario</span>
+                  </div>
+                </div>
+              </div>
 
-            <div class="sheet" id="sheet-chitat" hidden>
-              <div class="sheet-head">
-                <p class="lemma" lang="ru">чита́ть</p>
-                <span class="play" aria-hidden="true"><svg><use href="#icon-speaker" /></svg></span>
-                <p class="pos">verbo · imperfectivo · par aspectual <span lang="ru">прочита́ть</span></p>
+              <div class="demo-panel" id="demo-feedback" role="tabpanel" aria-labelledby="demo-tab-feedback" data-duration="10000" hidden>
+                <span class="mock-lang"><span class="flag"><svg aria-hidden="true"><use href="#flag-sv" /></svg></span>Sueco</span>
+                <p class="demo-label">Correcciones que explican por qué</p>
+                <p class="demo-prompt">Completa con el adjetivo <span lang="sv">stor</span> (grande).</p>
+                <p class="demo-sentence" lang="sv">Vi bor i ett <span class="demo-gap" data-type="900" data-mark="2700:is-wrong">stor</span> hus.</p>
+                <span class="demo-check" data-tap="2500">Comprobar</span>
+                <div class="demo-result" data-at="2900">
+                  <p class="verdict">Casi. La respuesta correcta:</p>
+                  <p class="fix" lang="sv">Vi bor i ett <b>stort</b> hus.</p>
+                  <p><span lang="sv">Hus</span> es una palabra ett. En singular indefinido, el adjetivo ante una palabra ett lleva -t: <span lang="sv">ett stort hus</span>, pero <span lang="sv">en stor bil</span>.</p>
+                  <div class="sheet-actions">
+                    <span class="chip">Gramática: Concordancia del adjetivo</span>
+                  </div>
+                </div>
               </div>
-              <p class="gloss">leer</p>
-              <table class="forms" lang="ru">
-                <thead>
-                  <tr><th scope="col" lang="es">Persona</th><th scope="col" lang="es">Presente</th><th scope="col" lang="es">Pasado</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">я</th><td class="hit">чита́ю</td><td>чита́л <span lang="es">(m)</span></td></tr>
-                  <tr><th scope="row">ты</th><td>чита́ешь</td><td>чита́ла <span lang="es">(f)</span></td></tr>
-                  <tr><th scope="row">он/она́</th><td>чита́ет</td><td>чита́ло <span lang="es">(n)</span></td></tr>
-                  <tr><th scope="row">мы</th><td>чита́ем</td><td>чита́ли <span lang="es">(pl)</span></td></tr>
-                  <tr><th scope="row">вы</th><td>чита́ете</td><td></td></tr>
-                  <tr><th scope="row">они́</th><td>чита́ют</td><td></td></tr>
-                </tbody>
-              </table>
-              <div class="sheet-actions">
-                <span class="chip">Gramática: Presente, primera conjugación</span>
-                <span class="chip chip-accent">+ Añadir a Vocabulario</span>
-              </div>
-            </div>
 
-            <div class="sheet" id="sheet-ya" hidden>
-              <div class="sheet-head">
-                <p class="lemma" lang="ru">я</p>
-                <span class="play" aria-hidden="true"><svg><use href="#icon-speaker" /></svg></span>
-                <p class="pos">pronombre · primera persona del singular</p>
+              <div class="demo-panel" id="demo-ask" role="tabpanel" aria-labelledby="demo-tab-ask" data-duration="11000" hidden>
+                <span class="mock-lang"><span class="flag"><svg aria-hidden="true"><use href="#flag-nl" /></svg></span>Neerlandés</span>
+                <p class="demo-label">Un tutor que conoce tu curso</p>
+                <p class="demo-source"><small>De tu texto de lectura</small><span lang="nl">Het meisje leest een boek.</span></p>
+                <div class="bubbles">
+                  <div class="bubble bubble-me" data-at="700"><p>¿Por qué <span lang="nl">het meisje</span> y no <span lang="nl">de meisje</span>? Una niña es femenina.</p></div>
+                  <div class="typing" data-at="1700" data-hide-at="3100" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="bubble bubble-them" data-at="3100">
+                    <p><span lang="nl">Meisje</span> es un diminutivo: termina en -je. En neerlandés, todo diminutivo es una palabra het, se refiera a lo que se refiera: <span lang="nl">het meisje</span>, <span lang="nl">het huisje</span>, <span lang="nl">het katje</span>.</p>
+                    <p data-at="5000">Así que el artículo depende de la terminación, no del significado. Para referirse a ella después se suele usar <span lang="nl">ze</span>.</p>
+                  </div>
+                </div>
               </div>
-              <p class="gloss">yo</p>
-              <p class="note">Se escribe con minúscula salvo al comienzo de una oración.</p>
-              <table class="forms" lang="ru">
-                <thead>
-                  <tr><th scope="col" lang="es">Caso</th><th scope="col" lang="es">Forma</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row" lang="es">Nominativo</th><td class="hit">я</td></tr>
-                  <tr><th scope="row" lang="es">Genitivo</th><td>меня́</td></tr>
-                  <tr><th scope="row" lang="es">Dativo</th><td>мне</td></tr>
-                  <tr><th scope="row" lang="es">Acusativo</th><td>меня́</td></tr>
-                  <tr><th scope="row" lang="es">Instrumental</th><td>мной</td></tr>
-                  <tr><th scope="row" lang="es">Preposicional</th><td>мне</td></tr>
-                </tbody>
-              </table>
-              <div class="sheet-actions">
-                <span class="chip">Gramática: Pronombres personales</span>
-                <span class="chip chip-accent">+ Añadir a Vocabulario</span>
+
+              <div class="demo-panel" id="demo-conversation" role="tabpanel" aria-labelledby="demo-tab-conversation" data-duration="11000" hidden>
+                <span class="mock-lang"><span class="flag"><svg aria-hidden="true"><use href="#flag-tr" /></svg></span>Turco</span>
+                <p class="demo-label">Practica situaciones reales conversando</p>
+                <div class="bubbles">
+                  <div class="bubble bubble-them" data-at="400"><span class="bubble-name">Camarero</span><span class="target" lang="tr"><span class="word">Hoş</span> <span class="word">geldiniz</span>! <span class="word">Ne</span> <span class="word">alırsınız</span>?</span><span class="meaning">¡Bienvenido! ¿Qué va a tomar?</span></div>
+                  <div class="bubble bubble-me" data-at="2300"><span class="target" lang="tr">Bir çay, lütfen.</span></div>
+                  <div class="typing" data-at="3300" data-hide-at="4600" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="bubble bubble-them" data-at="4600"><span class="bubble-name">Camarero</span><span class="target" lang="tr"><span class="word">Tabii</span>. <span class="word" data-tap="7600">Şekerli</span> <span class="word">mi</span>, <span class="word">şekersiz</span> <span class="word">mi</span>?</span><span class="meaning">Claro. ¿Con azúcar o sin azúcar?</span></div>
+                  <div class="bubble bubble-me" data-at="6400"><span class="target" lang="tr">Şekersiz, lütfen.</span></div>
+                </div>
+                <p class="word-note" data-at="7900"><b lang="tr">şekerli</b> con azúcar: <span lang="tr">şeker</span> (azúcar) + -li (con). Su contrario, -siz, significa sin.</p>
               </div>
             </div>
           </div>
@@ -3686,17 +3966,6 @@
 
     <script>
       ;(() => {
-        const wordButtons = document.querySelectorAll('.word-button')
-        wordButtons.forEach((button) => {
-          button.addEventListener('click', () => {
-            wordButtons.forEach((other) => {
-              const selected = other === button
-              other.setAttribute('aria-pressed', String(selected))
-              document.getElementById(other.dataset.sheet).hidden = !selected
-            })
-          })
-        })
-
         // Only the first course's ladder is in the page. With all of them inline the page was over half a megabyte,
         // and readers that do not run scripts (search and AI assistant fetchers) stopped before the pricing.
         let morePanels = null
@@ -3716,7 +3985,7 @@
 
         // The path section splits one set of tabs over several tablists, so tabs belong together by section.
         document.querySelectorAll('section').forEach((section) => {
-          const tabs = Array.from(section.querySelectorAll('[role="tab"]'))
+          const tabs = Array.from(section.querySelectorAll('[role="tab"]:not(.demo-tab)'))
           const select = async (tab) => {
             if (!document.getElementById(tab.getAttribute('aria-controls'))) {
               await loadMorePanels()
@@ -3756,6 +4025,183 @@
           }
         }
       })()
+    </script>
+    <script>
+        // The hero's feature demos play one after another until the visitor picks one; after that, the
+        // chosen demo plays once and stays. With reduced motion, each demo shows its end state at once.
+        ;(() => {
+          const demo = document.querySelector('.demo')
+          if (!demo) {
+            return
+          }
+          const tabs = Array.from(demo.querySelectorAll('.demo-tab'))
+          const panelOf = (tab) => document.getElementById(tab.getAttribute('aria-controls'))
+          const still = matchMedia('(prefers-reduced-motion: reduce)')
+          let timers = []
+          let current = 0
+          let chosen = false
+          let visible = false
+
+          const later = (milliseconds, action) => timers.push(setTimeout(action, milliseconds))
+          const stop = () => {
+            timers.forEach(clearTimeout)
+            timers = []
+          }
+
+          const steps = (panel, name) =>
+            Array.from(panel.querySelectorAll(`[data-${name}]`)).map((element) => [element, element.dataset[name.replace(/-(\w)/g, (_, letter) => letter.toUpperCase())]])
+
+          const reset = (panel) => {
+            panel.querySelectorAll('.is-shown, .is-gone, .is-on, .is-wrong, .is-pressed, .demo-caret').forEach((element) => {
+              element.classList.remove('is-shown', 'is-gone', 'is-on', 'is-wrong', 'is-pressed', 'demo-caret')
+            })
+            steps(panel, 'type').forEach(([element]) => {
+              element.dataset.text ??= element.textContent
+              element.textContent = ''
+            })
+          }
+
+          const finish = (panel) => {
+            steps(panel, 'at').forEach(([element]) => element.classList.add('is-shown'))
+            steps(panel, 'hide-at').forEach(([element]) => element.classList.add('is-gone'))
+            steps(panel, 'type').forEach(([element]) => {
+              element.textContent = element.dataset.text ?? element.textContent
+              element.classList.remove('demo-caret')
+            })
+            panel.querySelector('.demo-pointer')?.classList.remove('is-shown')
+            steps(panel, 'mark').forEach(([element, value]) => element.classList.add(value.split(':')[1]))
+            steps(panel, 'tap')
+              .filter(([element]) => element.classList.contains('word'))
+              .forEach(([element]) => element.classList.add('is-on'))
+          }
+
+          const pointerOf = (panel) => {
+            let pointer = panel.querySelector('.demo-pointer')
+            if (!pointer) {
+              pointer = document.createElement('span')
+              pointer.className = 'demo-pointer'
+              pointer.setAttribute('aria-hidden', 'true')
+              panel.append(pointer)
+            }
+            return pointer
+          }
+
+          const play = (panel) => {
+            reset(panel)
+            const pointer = pointerOf(panel)
+            pointer.classList.remove('is-shown', 'is-tapping')
+            const start = panel.getBoundingClientRect()
+            pointer.style.transform = `translate(${start.width * 0.82}px, ${start.height * 0.9}px)`
+            steps(panel, 'at').forEach(([element, at]) => later(Number(at), () => element.classList.add('is-shown')))
+            steps(panel, 'hide-at').forEach(([element, at]) => later(Number(at), () => element.classList.add('is-gone')))
+            steps(panel, 'mark').forEach(([element, value]) => {
+              const [at, name] = value.split(':')
+              later(Number(at), () => element.classList.add(name))
+            })
+            steps(panel, 'type').forEach(([element, at]) => {
+              const text = element.dataset.text
+              later(Number(at), () => element.classList.add('demo-caret'))
+              Array.from(text).forEach((_, index) => later(Number(at) + 250 + index * 140, () => (element.textContent = text.slice(0, index + 1))))
+              later(Number(at) + 250 + text.length * 140 + 400, () => element.classList.remove('demo-caret'))
+            })
+            steps(panel, 'tap').forEach(([element, at]) => {
+              later(Math.max(0, Number(at) - 900), () => {
+                const box = panel.getBoundingClientRect()
+                const target = element.getBoundingClientRect()
+                pointer.classList.add('is-shown')
+                pointer.style.transform = `translate(${target.left - box.left + target.width / 2}px, ${target.top - box.top + target.height / 2}px)`
+              })
+              later(Number(at), () => {
+                pointer.classList.remove('is-tapping')
+                void pointer.offsetWidth
+                pointer.classList.add('is-tapping')
+                element.classList.add(element.classList.contains('word') ? 'is-on' : 'is-pressed')
+              })
+              later(Number(at) + 250, () => element.classList.contains('word') || element.classList.remove('is-pressed'))
+              later(Number(at) + 1200, () => pointer.classList.remove('is-shown'))
+            })
+          }
+
+          const show = (index) => {
+            stop()
+            current = index
+            tabs.forEach((tab, tabIndex) => {
+              const selected = tabIndex === index
+              tab.setAttribute('aria-selected', String(selected))
+              tab.tabIndex = selected ? 0 : -1
+              panelOf(tab).hidden = !selected
+            })
+            const list = tabs[index].parentElement
+            list.scrollLeft = tabs[index].offsetLeft - (list.clientWidth - tabs[index].offsetWidth) / 2
+            const panel = panelOf(tabs[index])
+            if (still.matches) {
+              finish(panel)
+              return
+            }
+            const duration = Number(panel.dataset.duration)
+            demo.style.setProperty('--demo-duration', `${duration}ms`)
+            // Restarting the line's animation needs a frame without the class.
+            demo.classList.remove('is-rotating')
+            void demo.offsetWidth
+            demo.classList.toggle('is-rotating', !chosen)
+            play(panel)
+            if (!chosen) {
+              later(duration, () => show((index + 1) % tabs.length))
+            }
+          }
+
+          tabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => {
+              chosen = true
+              show(index)
+            })
+            tab.addEventListener('keydown', (event) => {
+              const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key]
+              if (step) {
+                chosen = true
+                const next = (index + step + tabs.length) % tabs.length
+                show(next)
+                tabs[next].focus()
+              }
+            })
+          })
+
+          const begin = () => {
+            stop()
+            demo.classList.remove('is-rotating')
+            demo.classList.toggle('is-animated', !still.matches)
+            if (still.matches) {
+              tabs.forEach((tab) => finish(panelOf(tab)))
+            } else if (visible && !document.hidden) {
+              show(current)
+            } else {
+              finish(panelOf(tabs[current]))
+            }
+          }
+          begin()
+          still.addEventListener('change', begin)
+          // Out of view or in a background tab, the demos wait, and start the open one again on return.
+          const resume = () => {
+            if (still.matches) {
+              return
+            }
+            const running = visible && !document.hidden
+            if (running) {
+              show(current)
+            } else {
+              stop()
+              demo.classList.remove('is-rotating')
+              finish(panelOf(tabs[current]))
+            }
+          }
+          new IntersectionObserver(([entry]) => {
+            if (entry.isIntersecting !== visible) {
+              visible = entry.isIntersecting
+              resume()
+            }
+          }, { threshold: 0.4 }).observe(demo)
+          document.addEventListener('visibilitychange', resume)
+        })()
     </script>
     <script>
       // A link shared with ?ref=… names where it was posted; without one, its utm_source does, which AI
