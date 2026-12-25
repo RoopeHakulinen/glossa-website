@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Turkish course for English speakers, A1 to C1","description":"A Turkish course from first words to C1: 76 modules in eight tiers, vowel harmony and the suffixes explained directly, and practice papers for the TYS exam.","url":"https://glossa.study/courses/turkish","teaches":"Turkish","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Turkish course really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 76 modules, the grammar reference, word practice and the placement test are free, with 5 Ask AI questions a day. Premium adds the extras listed above."}},{"@type":"Question","name":"How far does the course go?","acceptedAnswer":{"@type":"Answer","text":"From first words to C1, in eight tiers. The last tiers cover formal and official Turkish, style, spoken Turkish and literature."}},{"@type":"Question","name":"Which Turkish does it teach?","acceptedAnswer":{"@type":"Answer","text":"The standard Turkish of Türkiye, spelled by the rules of the Turkish Language Association (Türk Dil Kurumu)."}},{"@type":"Question","name":"Can I practise speaking?","acceptedAnswer":{"@type":"Answer","text":"The Turkish in the course comes with audio, and Premium has conversation practice with an AI character. There is no rating of your pronunciation, because the speech assessment Glossa uses does not cover Turkish."}},{"@type":"Question","name":"Does it prepare me for the TYS?","acceptedAnswer":{"@type":"Answer","text":"The course teaches Turkish up to C1, and Premium adds two timed practice papers for the TYS. The papers have no speaking test and are shorter than the real exam in reading and listening. The exam page has the details."}},{"@type":"Question","name":"I speak Arabic or Russian. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Turkish is also taught with explanations in Arabic and in Russian, with the same 76 modules, specializations and TYS papers, and the grammar compared with that language."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course is free: all 76 modules, the grammar reference, word practice and the placement test. Practice papers, specializations and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course: eight tiers, 76 modules">
@@ -1008,6 +1031,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

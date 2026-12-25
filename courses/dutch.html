@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Learn Dutch from A1 to C1: a full course","description":"A Dutch course for English speakers: 76 modules from first words to C1, grammar explained, feedback that says why, 13 specializations and NT2 practice papers.","url":"https://glossa.study/courses/dutch","teaches":"Dutch","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Dutch course really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 76 modules from A1 to C1, the grammar reference, word practice, the placement test and 5 Ask AI questions a day are free. Premium adds the specializations, exam papers, stories, conversations and other extras."}},{"@type":"Question","name":"Which Dutch does the course teach?","acceptedAnswer":{"@type":"Answer","text":"The standard Dutch of the Netherlands. A module in the advanced tier covers the varieties of Dutch, including the Dutch of Flanders."}},{"@type":"Question","name":"I already know some Dutch. Do I have to start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. The placement test finds your level, so you can start from the tier that fits."}},{"@type":"Question","name":"Does it help with inburgering or the NT2 exam?","acceptedAnswer":{"@type":"Answer","text":"The course goes from A1 to C1, past the B1 and B2 levels of the Staatsexamen NT2, and Premium has practice papers for both programmes. The papers do not cover speaking and give no pass mark; the NT2 page explains what they cover."}},{"@type":"Question","name":"I speak German. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dutch for German speakers is a shorter course explained in German, built around what differs from German: Niederländisch für Deutschsprachige."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course is free, with the grammar reference, word practice and the placement test. Specializations, NT2 practice papers, stories, conversation practice and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course, tier by tier">
@@ -1017,6 +1040,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

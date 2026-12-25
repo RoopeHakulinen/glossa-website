@@ -288,6 +288,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -624,14 +641,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -781,6 +799,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Glossa an official TORFL preparation course?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa is not connected with the Russian state testing system or any test centre. The papers follow the published test descriptions and model tests, with original content."}},{"@type":"Question","name":"Which level do I need?","acceptedAnswer":{"@type":"Answer","text":"That depends on who asks for the certificate. Russian universities ask for TORFL-1 (B1) for bachelor's programmes and TORFL-2 (B2) for master's programmes. For any other purpose, check with the institution that asks for it."}},{"@type":"Question","name":"Will a paper tell me whether I would pass?","acceptedAnswer":{"@type":"Answer","text":"No. It shows your share of points in each section against 66%, but the papers are shorter than the real subtests, the writing rating is an estimate, and there is no speaking. Use them to find weak spots, not to predict a result."}},{"@type":"Question","name":"What is free?","acceptedAnswer":{"@type":"Answer","text":"The whole Russian course from the alphabet to C1, the grammar reference, word practice and the placement test are free. The TORFL practice papers, conversation practice, stories and the other extras are part of Premium."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -819,6 +838,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The Russian course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="From practice paper 1, TORFL-1 reading">
@@ -1002,6 +1025,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

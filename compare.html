@@ -280,6 +280,23 @@
         width: 18px;
         height: 18px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .cta-row {
         display: flex;
         flex-wrap: wrap;
@@ -487,7 +504,8 @@
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -520,6 +538,7 @@
       }
     </style>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -733,6 +752,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+            <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+            <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+          </p>
         </div>
       </section>
     </main>

@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Polish course for English speakers, A1 to C1","description":"A full Polish course from first words to C1: 76 modules in eight tiers, cases and aspect explained directly, and practice papers for the B1 and B2 certificate.","url":"https://glossa.study/courses/polish","teaches":"Polish","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Polish course really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 76 modules, the grammar reference, word practice and the placement test are free, with 5 Ask AI questions a day. Premium adds the extras listed above."}},{"@type":"Question","name":"How far does the course go?","acceptedAnswer":{"@type":"Answer","text":"From first words to C1, in eight tiers. The last tiers cover formal and official Polish, style, spoken Polish and literature."}},{"@type":"Question","name":"I already know some Polish. Do I have to start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. The placement test finds the tier to start from."}},{"@type":"Question","name":"Does it prepare me for the B1 exam for Polish citizenship?","acceptedAnswer":{"@type":"Answer","text":"The course teaches Polish up to C1, and Premium adds timed practice papers for the B1 and B2 certificate. The papers have no oral part and are shorter than the real exam in listening, reading and grammar. The exam page has the details."}},{"@type":"Question","name":"I speak Ukrainian or Russian. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Polish for Ukrainian speakers and Polish for Russian speakers are shorter courses of 40 modules, explained in Ukrainian or Russian and built around what differs from that language, with the same certificate papers."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course is free: all 76 modules, the grammar reference, word practice and the placement test. Practice papers, specializations and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course: eight tiers, 76 modules">
@@ -1006,6 +1029,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

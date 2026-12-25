@@ -73,6 +73,11 @@ function alternates(page, available) {
   return links.join('\n    ')
 }
 
+// Apple has no Ukrainian badge, so the Ukrainian pages show the English one.
+const stores = (locale) => `<p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-${locale === 'uk' ? 'en' : locale}.svg" alt="${escapeAttribute(strings[locale].appStore)}" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-${locale}.png" alt="${escapeAttribute(strings[locale].googlePlay)}" width="155" height="60" /></a>
+            </p>`
 const button = (locale) => `<a class="button" href="https://app.glossa.study">${strings[locale].start}<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>`
 
 function panel(page) {
@@ -260,6 +265,7 @@ function render(page, pages) {
             <div class="cta-row">
               ${button(page.locale)}
             </div>
+            ${stores(page.locale)}
             ${page.fineprint ? `<p class="fineprint">${page.fineprint}</p>` : ''}
           </div>
           ${panel(page)}
@@ -272,6 +278,7 @@ function render(page, pages) {
           <div class="cta-row">
             ${button(page.locale)}
           </div>
+          ${stores(page.locale)}
         </div>
       </section>`
     : ''
@@ -305,6 +312,7 @@ ${css
   .join('\n')}
     </style>
     ${structuredData(page)}<script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>

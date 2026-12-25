@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Испанский язык от A1 до C1 с объяснениями на русском","description":"Бесплатный курс испанского для русскоговорящих: кастильский вариант от первых слов до C1, 78 модулей, грамматика в сравнении с русским и разбор каждой ошибки.","url":"https://glossa.study/ru/courses/spanish","teaches":"Испанский язык","inLanguage":"ru","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс правда бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Все 78 модулей от A1 до C1, грамматический справочник, тренировка слов и тест на уровень бесплатны, без ограничения числа уроков. Premium добавляет дополнения из таблицы выше."}},{"@type":"Question","name":"Какой испанский преподаёт курс?","acceptedAnswer":{"@type":"Answer","text":"Кастильский, то есть испанский язык Испании. В последней ступени есть модуль о вариантах испанского языка."}},{"@type":"Question","name":"Я уже немного знаю испанский. Начинать с самого начала?","acceptedAnswer":{"@type":"Answer","text":"Нет. Тест на уровень подскажет, с какой ступени начать, а открыть можно любой модуль."}},{"@type":"Question","name":"Объяснения действительно на русском?","acceptedAnswer":{"@type":"Answer","text":"Да: объяснения, задания и разбор ошибок написаны на русском, а в упражнениях на перевод вы переводите и с русского на испанский, и обратно."}},{"@type":"Question","name":"Поможет ли курс подготовиться к DELE?","acceptedAnswer":{"@type":"Answer","text":"Курс даёт грамматику и лексику от A1 до C1, а в Premium есть пробные варианты для каждого уровня DELE. Это тренировка, а не прогноз результата: устной части в них нет, а результат — лишь приблизительная оценка."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Весь курс, грамматический справочник, тренировка слов и тест на уровень бесплатны. Пробные варианты DELE, специализации, рассказы, разговорная практика и другие дополнения входят в Premium: 8,99 € в месяц или 69,99 € в год.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: 8 ступеней, 78 модулей">
@@ -1014,6 +1037,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

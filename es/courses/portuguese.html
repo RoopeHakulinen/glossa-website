@@ -292,6 +292,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -628,14 +645,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -785,6 +803,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Curso de portugués de Brasil para hispanohablantes","description":"Portugués de Brasil del A1 al C1 explicado en español: 40 módulos centrados en lo que cambia respecto al español, de los sonidos nasales al portuñol. Gratis.","url":"https://glossa.study/es/courses/portuguese","teaches":"Portugués de Brasil","inLanguage":"es","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Es portugués de Brasil o de Portugal?","acceptedAnswer":{"@type":"Answer","text":"De Brasil: el vocabulario, la ortografía y el audio siguen la norma brasileña. Un módulo de la fase 8 explica en qué se diferencia el portugués de Portugal."}},{"@type":"Question","name":"¿Por qué tiene 40 módulos y no 76, como el curso para angloparlantes?","acceptedAnswer":{"@type":"Answer","text":"Porque un hispanohablante ya trae buena parte de la gramática y del vocabulario. El curso no repite lo que funciona igual que en español y se concentra en lo que cambia, sin dejar de llegar al C1."}},{"@type":"Question","name":"¿El curso es realmente gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Los 40 módulos, la referencia gramatical, la práctica de vocabulario, la prueba de nivel y las trampas comunes son gratis. Premium añade los exámenes de práctica del Celpe-Bras, los modismos y los demás extras."}},{"@type":"Question","name":"¿En qué español están las explicaciones?","acceptedAnswer":{"@type":"Answer","text":"En un español latinoamericano neutro, tratando de tú, con la palabra de España al lado cuando es distinta."}},{"@type":"Question","name":"Ya sé algo de portugués. ¿Tengo que empezar desde cero?","acceptedAnswer":{"@type":"Answer","text":"No. La prueba de nivel encuentra la fase que te corresponde, y puedes empezar ahí."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -831,6 +850,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Todo el curso es gratis, con la referencia gramatical, la práctica de vocabulario y la prueba de nivel. Los exámenes de práctica del Celpe-Bras y los demás extras forman parte de Premium, que cuesta 8,99 € al mes o 69,99 € al año.</p>
           </div>
           <div class="demo" role="group" aria-label="El curso en ocho fases">
@@ -976,6 +999,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

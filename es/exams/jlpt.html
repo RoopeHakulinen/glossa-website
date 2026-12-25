@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Glossa es un curso oficial de preparación para el JLPT?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa no tiene relación con la Fundación Japón ni con Japan Educational Exchanges and Services. Los exámenes de práctica siguen las guías del examen que publica el JLPT, con contenido original. En la página web del JLPT hay preguntas de muestra y cuadernos oficiales de práctica; consúltalos para conocer el formato vigente."}},{"@type":"Question","name":"¿Los exámenes incluyen expresión escrita u oral?","acceptedAnswer":{"@type":"Answer","text":"No, porque el JLPT no tiene ninguna de las dos. Evalúa el conocimiento de la lengua, la comprensión lectora y la auditiva. El curso tiene ejercicios de expresión oral con corrección de la pronunciación, y Premium incluye práctica de conversación con un personaje de IA."}},{"@type":"Question","name":"¿Para qué nivel practico?","acceptedAnswer":{"@type":"Answer","text":"Cada nivel es un examen aparte, así que eliges uno. Las fases del curso siguen el N5 al N1, y los exámenes de cada nivel dicen para qué fase están escritos: la fase 3 para el N5, la fase 6 para el N4 y el N3, la fase 7 para el N2 y la fase 8 para el N1. Como en el examen real, las palabras por encima del nivel llevan su lectura."}},{"@type":"Question","name":"¿Qué es gratis?","acceptedAnswer":{"@type":"Answer","text":"Todo el curso de japonés, la gramática de referencia, la práctica de vocabulario y la prueba de nivel son gratuitos. Los exámenes de práctica JLPT, las especializaciones, la práctica de conversación, las historias y los demás extras forman parte de Premium."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">El curso de japonés es gratuito. Los exámenes de práctica forman parte de Premium, por 8,99 € al mes o 69,99 € al año. También disponible para angloparlantes y para quienes hablan portugués, chino, vietnamita, indonesio o coreano.</p>
           </div>
           <div class="demo" role="group" aria-label="Del examen de práctica 1 del N3, comprensión lectora">
@@ -963,6 +986,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

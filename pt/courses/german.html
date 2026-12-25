@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Curso de alemão para falantes de português, A1 a C1","description":"Curso grátis de alemão explicado em português do Brasil, do A1 ao C1 em 48 módulos, focado no que é novo: os casos, a posição do verbo e os três gêneros.","url":"https://glossa.study/pt/courses/german","teaches":"Alemão","inLanguage":"pt-BR","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O curso de alemão é grátis mesmo?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os 48 módulos do A1 ao C1, a referência gramatical, a prática de palavras, as armadilhas comuns e o teste de nivelamento são grátis, sem limite de lições. O Premium acrescenta os simulados do Goethe-Zertifikat e do TestDaF, as expressões idiomáticas e os outros extras da tabela."}},{"@type":"Question","name":"Preciso saber inglês ou um pouco de alemão para começar?","acceptedAnswer":{"@type":"Answer","text":"Não. O curso começa pelos sons e pelas primeiras palavras e é todo explicado em português do Brasil, comparando o alemão com o português, não com o inglês."}},{"@type":"Question","name":"Até que nível o curso vai?","acceptedAnswer":{"@type":"Answer","text":"Até o C1. A última fase trata dos conectivos e da concessão, do estilo nominal, da formação de palavras, das partículas modais, do registro e das variedades do alemão, e da tradução do português para o alemão."}},{"@type":"Question","name":"Como o curso ensina os casos do alemão?","acceptedAnswer":{"@type":"Answer","text":"Aos poucos e comparando com os pronomes do português, que já distinguem “ele”, “o” e “lhe”. O acusativo e o dativo vêm na terceira fase, as preposições de dois casos na quarta, as terminações do adjetivo na quinta e o genitivo na sexta, cada um com exercícios e o erro típico explicado."}},{"@type":"Question","name":"Que alemão eu aprendo?","acceptedAnswer":{"@type":"Answer","text":"O alemão padrão da Alemanha, com áudio em voz alemã. Um módulo da última fase trata do alemão da Áustria e da Suíça."}},{"@type":"Question","name":"Por que o curso tem 48 módulos e o de espanhol só 40?","acceptedAnswer":{"@type":"Answer","text":"Porque o alemão está mais longe do português: no começo se entende pouco do alemão escrito, e os casos, a ordem das palavras e as terminações do adjetivo precisam de mais espaço. Mesmo assim, o curso é mais curto que o de alemão para falantes de inglês, com 76 módulos, porque não reensina o que o português já dá, como o gênero e a concordância."}},{"@type":"Question","name":"O Glossa prepara para o Goethe-Zertifikat ou o TestDaF?","acceptedAnswer":{"@type":"Answer","text":"O curso cobre a gramática e o vocabulário do A1 ao C1, e o Premium acrescenta dois simulados cronometrados para cada nível do Goethe-Zertifikat, do A1 ao C2, e para o TestDaF. Eles não incluem a prova oral nem dão uma nota ou um nível TDN: são prática, não uma previsão do seu resultado. O Glossa não tem vínculo com o Goethe-Institut nem com o TestDaF-Institut."}},{"@type":"Question","name":"Já sei um pouco de alemão. Preciso começar do zero?","acceptedAnswer":{"@type":"Answer","text":"Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">O curso inteiro é grátis: os 48 módulos, a referência gramatical, a prática de palavras e o teste de nivelamento. Os simulados do Goethe-Zertifikat e do TestDaF, as expressões idiomáticas e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.</p>
           </div>
           <div class="demo" role="group" aria-label="O curso: oito fases, 48 módulos">
@@ -998,6 +1021,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

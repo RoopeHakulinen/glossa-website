@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Glossa пов'язана з BAMF, g.a.s.t., Goethe-Інститутом, telc чи TestDaF-Institut?","acceptedAnswer":{"@type":"Answer","text":"Ні. Glossa не пов'язана з жодною з цих організацій і не має їхнього схвалення. Варіанти відповідають опублікованим описам іспитів і зразкам, а зміст у них оригінальний. g.a.s.t. публікує пробні набори DTZ (Übungssätze) на своїх сторінках; попрацюйте і з ними."}},{"@type":"Question","name":"Який іспит мені потрібен?","acceptedAnswer":{"@type":"Answer","text":"Якщо ви відвідуєте інтеграційний курс, він закінчується DTZ. Для інших цілей той, хто просить сертифікат (роботодавець, університет чи установа), вирішує, які іспити й рівні визнає, тож уточніть у них. TestDaF призначено для тих, хто хоче навчатися в німецькому університеті."}},{"@type":"Question","name":"Чи покаже пробний варіант, чи я складу іспит?","acceptedAnswer":{"@type":"Answer","text":"Ні. Усної частини немає, письмо оцінює ШІ, а варіанти Goethe, telc і TestDaF коротші за справжні іспити, тож результат підказує, над чим працювати, а не передбачає оцінку."}},{"@type":"Question","name":"Що безкоштовно?","acceptedAnswer":{"@type":"Answer","text":"Увесь курс німецької для україномовних від A1 до C1, граматичний довідник і тренування слів безкоштовні. Пробні варіанти, розмовна практика, оповідання та інші доповнення входять у Premium."}},{"@type":"Question","name":"Де подивитися сам курс?","acceptedAnswer":{"@type":"Answer","text":"На сторінці курсу німецької для україномовних: ступені, модулі й те, що входить у Premium."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Курс німецької безкоштовний. Пробні варіанти входять у Premium, 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="З пробного варіанта DTZ № 1, читання">
@@ -1008,6 +1031,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

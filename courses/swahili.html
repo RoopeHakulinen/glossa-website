@@ -288,6 +288,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -624,14 +641,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -781,6 +799,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Learn Swahili: a full course from first words to C1","description":"A complete Swahili course for English speakers, from first words to C1: 79 modules, the noun classes, agreement and verb extensions explained directly. Free.","url":"https://glossa.study/courses/swahili","teaches":"Swahili","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Swahili course free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 79 modules, the grammar reference, word practice, the common traps and the placement test are free. Premium adds the specializations, stories, conversation practice and the other extras."}},{"@type":"Question","name":"Which Swahili does it teach?","acceptedAnswer":{"@type":"Answer","text":"Standard Swahili (Kiswahili sanifu), as used in Tanzania and Kenya. A module in tier 8 compares the two countries and looks at the coastal dialects and at Swahili in Uganda, Rwanda, Burundi and Congo; another shows spoken Swahili and Sheng for recognition."}},{"@type":"Question","name":"Are the noun classes hard?","acceptedAnswer":{"@type":"Answer","text":"There are many of them, but they are regular: once you know the class of a noun, the agreement follows. The course teaches one or two at a time, with practice in between."}},{"@type":"Question","name":"Does it have exam papers?","acceptedAnswer":{"@type":"Answer","text":"No. The Swahili course has no exam preparation."}},{"@type":"Question","name":"Can I practise speaking?","acceptedAnswer":{"@type":"Answer","text":"Not with pronunciation feedback: speech assessment does not cover Swahili. Premium has conversation practice with an AI character in everyday and work situations, and the reading and listening texts in the course have audio."}},{"@type":"Question","name":"I already know some Swahili. Do I have to start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. Take the placement test and start at the tier it suggests."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -819,6 +838,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course, the grammar reference and word practice are free. Specializations, stories, conversation practice and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course, tier by tier">
@@ -994,6 +1017,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Ranskan kurssi suomeksi, tasot A1–C1","description":"Ranskan kurssi suomenkielisille: 76 moduulia alkeista C1-tasolle, kielioppi suomeen verrattuna, palaute joka kertoo miksi sekä DELF- ja TCF-harjoituskokeet.","url":"https://glossa.study/fi/courses/french","teaches":"Ranska","inLanguage":"fi","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Onko ranskan kurssi todella maksuton?","acceptedAnswer":{"@type":"Answer","text":"On. Kaikki 76 moduulia tasoilta A1–C1, kielioppiosio, sanaharjoittelu, tasotesti, yleiset sudenkuopat ja viisi tekoälykysymystä päivässä ovat maksuttomia. Premium tuo ammatilliset erikoisalat, harjoituskokeet, tarinat, keskustelut ja muut lisäosat."}},{"@type":"Question","name":"Mitä ranskaa kurssilla opetetaan?","acceptedAnswer":{"@type":"Answer","text":"Ranskassa puhuttua ranskaa. Edistyneellä tasolla on moduulit puhutusta ranskasta ja ranskasta muissa maissa."}},{"@type":"Question","name":"Osaan jo vähän ranskaa. Pitääkö aloittaa alusta?","acceptedAnswer":{"@type":"Answer","text":"Ei tarvitse. Tasotesti ehdottaa, miltä tasolta aloittaa."}},{"@type":"Question","name":"Valmistaako kurssi DELF- tai TCF-kokeeseen?","acceptedAnswer":{"@type":"Answer","text":"Kurssi etenee alkeista C1-tasolle, ja Premiumissa on harjoituskokeet DELF A1–B2-, DALF C1- ja C2- sekä TCF- ja TCF IRN -tutkintoihin. Niissä ei ole puhumisen osakoetta, eikä tulosta muuteta arvosanaksi tai tasoksi, joten harjoituskoe ei kerro, miten varsinainen koe menisi."}},{"@type":"Question","name":"Miten tämä eroaa englanninkielisestä ranskan kurssista?","acceptedAnswer":{"@type":"Answer","text":"Tasot, aiheet ja harjoituskokeet ovat samat, mutta selitykset, ohjeet ja palaute ovat suomeksi, kielioppia verrataan suomeen ja käännöstehtävät tehdään suomesta ja suomeksi."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Koko kurssi on maksuton, samoin kielioppiosio, sanaharjoittelu ja tasotesti. Ammatilliset erikoisalat, DELF-, DALF- ja TCF-harjoituskokeet, tarinat, keskusteluharjoitukset ja muut lisäosat kuuluvat Premiumiin, joka maksaa 8,99 € kuukaudessa tai 69,99 € vuodessa.</p>
           </div>
           <div class="demo" role="group" aria-label="Kurssi taso tasolta">
@@ -1014,6 +1037,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

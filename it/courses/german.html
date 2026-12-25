@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Corso di tedesco per italiani, dall’A1 al C1","description":"Corso gratuito di tedesco spiegato in italiano, dall’A1 al C1 in 48 moduli, centrato su ciò che è nuovo per un italiano: i casi, il neutro e l’ordine del verbo.","url":"https://glossa.study/it/courses/german","teaches":"Tedesco","inLanguage":"it","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Il corso di tedesco è davvero gratuito?","acceptedAnswer":{"@type":"Answer","text":"Sì. I 48 moduli dall’A1 al C1, la grammatica di riferimento, il ripasso delle parole, il test di posizionamento e le unità sugli errori tipici sono gratuiti, senza limiti di lezioni. Premium aggiunge gli extra della tabella."}},{"@type":"Question","name":"Quale tedesco insegna?","acceptedAnswer":{"@type":"Answer","text":"Il tedesco standard di Germania, con l’ortografia riformata e l’audio in voce tedesca. Gli usi dell’Austria e della Svizzera compaiono nelle note dove sono diversi e in un modulo dell’ultima fase."}},{"@type":"Question","name":"Come spiega i casi a chi parla italiano?","acceptedAnswer":{"@type":"Answer","text":"Uno alla volta, a partire da ciò che l’italiano fa con l’ordine delle parole e le preposizioni: l’accusativo e il dativo nella fase 3, le preposizioni a doppio caso con wo? e wohin? nella fase 4, le desinenze dell’aggettivo nella fase 5 e il genitivo nella fase 6. Ogni parola si può toccare per vederne il genere e le forme, e gli articoli si imparano insieme al nome, perché molti generi non coincidono con l’italiano (die Sonne, der Mond)."}},{"@type":"Question","name":"Perché 48 moduli e non 40, come i corsi di francese e spagnolo per italiani?","acceptedAnswer":{"@type":"Answer","text":"Perché il tedesco è più lontano dall’italiano: il primo giorno si capisce poco tedesco scritto, e i casi, l’ordine delle parole e le desinenze dell’aggettivo hanno bisogno di più spazio."}},{"@type":"Question","name":"Fin dove arriva?","acceptedAnswer":{"@type":"Answer","text":"Fino al C1: l’ultima fase tratta i connettivi e la concessione, lo stile nominale e i participi prima del nome, la formazione delle parole, le particelle modali e le espressioni idiomatiche, il registro e il tedesco di Austria e Svizzera, e la traduzione dall’italiano."}},{"@type":"Question","name":"So già un po’ di tedesco. Devo cominciare da zero?","acceptedAnswer":{"@type":"Answer","text":"No. Il test di posizionamento ti indica da quale fase cominciare. Se parti da zero non serve sapere altro: il corso comincia dai suoni e dalle prime parole."}},{"@type":"Question","name":"Serve per preparare il Goethe-Zertifikat o il TestDaF?","acceptedAnswer":{"@type":"Answer","text":"Il corso copre la grammatica e il lessico dall’A1 al C1, e Premium aggiunge simulazioni a tempo per il Goethe-Zertifikat di tutti i livelli, dall’A1 al C2, e per il TestDaF. Non includono la prova orale e non danno un voto né un livello TDN, quindi sono un allenamento, non una previsione del tuo risultato."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Il corso completo, la grammatica di riferimento, il ripasso delle parole e il test di posizionamento sono gratuiti. Le simulazioni d’esame Goethe e TestDaF e gli altri extra fanno parte di Premium, 8,99 € al mese o 69,99 € all’anno.</p>
           </div>
           <div class="demo" role="group" aria-label="Il corso: 8 fasi, 48 moduli">
@@ -1008,6 +1031,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

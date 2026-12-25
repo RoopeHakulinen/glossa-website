@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Курс английского языка для русскоговорящих, A1–C1","description":"Американский английский от первых слов до C1 с объяснениями на русском: 76 модулей, грамматика в сравнении с русским, пробные варианты IELTS, TOEFL и Cambridge.","url":"https://glossa.study/ru/courses/english","teaches":"Английский","inLanguage":"ru","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс действительно бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Все 76 модулей от A1 до C1, грамматический справочник, тренировка слов, типичные ловушки и тест на определение уровня бесплатны, вместе с 5 вопросами к ИИ в день. Premium добавляет дополнения из таблицы выше."}},{"@type":"Question","name":"Я уже немного знаю английский. Нужно начинать с нуля?","acceptedAnswer":{"@type":"Answer","text":"Нет. Тест на определение уровня подскажет, с какого места курса начать."}},{"@type":"Question","name":"Какому английскому учит курс?","acceptedAnswer":{"@type":"Answer","text":"Американскому английскому: произношение, написание и словарь — американские. В ступени 8 есть модули о различиях американского и британского английского и о других вариантах языка, а тексты о Великобритании написаны на британском английском и озвучены британским голосом."}},{"@type":"Question","name":"Поможет ли курс подготовиться к IELTS, TOEFL или Cambridge?","acceptedAnswer":{"@type":"Answer","text":"Курс доходит до C1, а в Premium есть по два пробных варианта с таймером для семи экзаменов. Сдать экзамен они не гарантируют и результат не предсказывают. Какой экзамен и какой балл нужен, решает тот, кто запрашивает сертификат: университет, работодатель или миграционная служба страны, которая устанавливает и остальные условия. Glossa не связана с Cambridge University Press &amp; Assessment, British Council, IDP или ETS."}},{"@type":"Question","name":"Чем этот курс отличается от курса английского с объяснениями на английском?","acceptedAnswer":{"@type":"Answer","text":"Английский материал и экзаменационные варианты те же, а объяснения написаны на русском, сравнивают английскую грамматику с русской и дополнены упражнениями на перевод."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Весь курс бесплатный: все 76 модулей, грамматический справочник, тренировка слов и тест на определение уровня. Специализации, рассказы, разговорная практика, пробные варианты экзаменов Cambridge, IELTS и TOEFL и другие дополнения входят в Premium: 8,99 € в месяц или 69,99 € в год.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: восемь ступеней, 76 модулей">
@@ -1017,6 +1040,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

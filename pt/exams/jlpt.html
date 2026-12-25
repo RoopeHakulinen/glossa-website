@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O Glossa é um curso oficial de preparação para o JLPT?","acceptedAnswer":{"@type":"Answer","text":"Não. O Glossa não tem vínculo com a Fundação Japão nem com a Japan Educational Exchanges and Services. Os simulados seguem as especificações publicadas pelo JLPT, com conteúdo original. O site do JLPT tem as suas próprias questões de exemplo e apostilas oficiais de prática; consulte-os para conhecer o formato atual."}},{"@type":"Question","name":"Os simulados têm prova de escrita ou oral?","acceptedAnswer":{"@type":"Answer","text":"Não, porque o JLPT não tem nenhuma das duas. Ele avalia conhecimento da língua, leitura e compreensão auditiva. O curso tem exercícios de fala com avaliação da pronúncia, e o Premium tem prática de conversação com um personagem de IA."}},{"@type":"Question","name":"Para que nível devo me preparar?","acceptedAnswer":{"@type":"Answer","text":"Cada nível é uma prova independente, então você escolhe um. As fases do curso seguem o N5 ao N1, e os simulados de cada nível dizem para que fase foram escritos: a Fase 3 para o N5, a Fase 7 para o N2 e a Fase 8 para o N1. Como na prova real, as palavras acima do nível trazem a leitura."}},{"@type":"Question","name":"O que é grátis?","acceptedAnswer":{"@type":"Answer","text":"Todo o curso de japonês, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. Os simulados do JLPT, as especializações, a prática de conversação, as histórias e os outros extras fazem parte do Premium."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">O curso de japonês é grátis. Os simulados fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano. Também disponível para falantes de inglês, espanhol, chinês, vietnamita, indonésio e coreano.</p>
           </div>
           <div class="demo" role="group" aria-label="Do simulado 1 do N3, leitura">
@@ -947,6 +970,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

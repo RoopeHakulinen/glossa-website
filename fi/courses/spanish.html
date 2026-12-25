@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Espanjan kurssi alusta C1-tasolle, kielioppi selitettynä","description":"Ilmainen espanjan kurssi suomenkielisille: kastilianespanjaa alkeista C1-tasolle 78 moduulissa, kielioppi suomeen verraten ja palaute, joka kertoo miksi.","url":"https://glossa.study/fi/courses/spanish","teaches":"Espanja","inLanguage":"fi","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Onko espanjan kurssi todella ilmainen?","acceptedAnswer":{"@type":"Answer","text":"On. Kaikki 78 moduulia A1:stä C1:een, kielioppiopas, sanaharjoittelu ja tasotesti ovat ilmaisia, eikä oppituntien määrää rajoiteta. Premium tuo yllä luetellut lisät."}},{"@type":"Question","name":"Mitä espanjaa kurssi opettaa?","acceptedAnswer":{"@type":"Answer","text":"Espanjassa puhuttua kastilianespanjaa. Viimeisellä tasolla on moduuli espanjan varieteeteista."}},{"@type":"Question","name":"Osaan jo vähän espanjaa. Pitääkö aloittaa alusta?","acceptedAnswer":{"@type":"Answer","text":"Ei tarvitse. Tasotesti kertoo, miltä tasolta kannattaa aloittaa, ja voit avata minkä tahansa moduulin."}},{"@type":"Question","name":"Onko kaikki tosiaan suomeksi?","acceptedAnswer":{"@type":"Answer","text":"On: selitykset, tehtävänannot ja palaute ovat suomeksi, ja käännöstehtävissä käännetään sekä suomesta espanjaksi että espanjasta suomeksi."}},{"@type":"Question","name":"Auttaako kurssi DELE-kokeeseen?","acceptedAnswer":{"@type":"Answer","text":"Kurssi opettaa kieliopin ja sanaston A1:stä C1:een, ja Premiumissa on harjoituskokeet kaikille DELE-tasoille. Ne ovat harjoitusta, eivät ennuste tuloksesta: suullista osaa ei ole, ja tulos on vain suuntaa antava."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Koko kurssi, kielioppiopas, sanaharjoittelu ja tasotesti ovat ilmaisia. DELE-harjoituskokeet, erikoisalakurssit, tarinat, keskusteluharjoitukset ja muut lisät kuuluvat Premiumiin, joka maksaa 8,99 € kuukaudessa tai 69,99 € vuodessa.</p>
           </div>
           <div class="demo" role="group" aria-label="Kurssi: 8 tasoa, 78 moduulia">
@@ -1010,6 +1033,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

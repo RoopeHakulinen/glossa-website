@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Связана ли Glossa с Комиссией или с telc?","acceptedAnswer":{"@type":"Answer","text":"Нет. Glossa не связана ни с Национальной комиссией по стандартам государственного языка, ни с telc gGmbH. Варианты построены по опубликованным описаниям экзаменов, с оригинальными материалами."}},{"@type":"Question","name":"Какой экзамен нужен для гражданства?","acceptedAnswer":{"@type":"Answer","text":"Экзамен по государственному языку для получения гражданства уровня B1, который проводит Национальная комиссия по стандартам государственного языка; для сдачи нужно 70% общего результата. Остальные условия устанавливают украинские органы, которые принимают решение о гражданстве."}},{"@type":"Question","name":"Можно ли сдать экзамен для гражданства онлайн?","acceptedAnswer":{"@type":"Answer","text":"Нет. Его сдают на компьютере в экзаменационных центрах с отметкой «для получения гражданства» в Киеве, Львове и Харькове. telc Ukrainian B2 Online, наоборот, сдают только онлайн."}},{"@type":"Question","name":"Что бесплатно?","acceptedAnswer":{"@type":"Answer","text":"Весь курс украинского от алфавита до C1, справочник по грамматике и тренировка слов бесплатны. Пробные варианты, разговорная практика, рассказы и другие дополнения входят в Premium."}},{"@type":"Question","name":"Есть ли такие же варианты на английском?","acceptedAnswer":{"@type":"Answer","text":"Да, в курсе Ukrainian for English speakers те же варианты с инструкциями на английском. Страница экзаменов на английском."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Курс украинского бесплатный. Пробные варианты входят в Premium — 8,99 € в месяц или 69,99 € в год.</p>
           </div>
           <div class="demo" role="group" aria-label="Из пробного варианта 1 для гражданства, чтение">
@@ -1001,6 +1024,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

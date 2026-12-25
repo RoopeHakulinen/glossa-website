@@ -366,6 +366,23 @@
         margin: 0 0 30px;
         max-width: 34em;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .cta-row {
         display: flex;
         flex-wrap: wrap;
@@ -1804,14 +1821,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -1844,6 +1862,7 @@
     </style>
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://glossa.study/#organization", "name": "Glossa", "url": "https://glossa.study/", "email": "support@glossa.study", "logo": "https://glossa.study/apple-touch-icon.png"}, {"@type": "WebSite", "name": "Glossa", "url": "https://glossa.study/fi/", "inLanguage": "fi", "publisher": {"@id": "https://glossa.study/#organization"}}, {"@type": "WebApplication", "name": "Glossa", "url": "https://app.glossa.study/", "description": "Glossa on kokonainen kurssi tosissaan opiskeleville, jotka haluavat oikeaa kielitaitoa. Kielioppi selitetään suoraan, jokaisella laajalla kurssilla on yli 5000 tehtävää ja palaute, joka kertoo miksi, ja jokaisen vastaan tulevan sanan merkitys, muodot ja ääntäminen ovat yhden napautuksen päässä.", "inLanguage": "fi", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (web browser)", "publisher": {"@id": "https://glossa.study/#organization"}, "offers": [{"@type": "Offer", "name": "Free", "price": 0, "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Premium", "price": 8.99, "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 8.99, "priceCurrency": "EUR", "billingDuration": "P1M"}}, {"@type": "Offer", "name": "Premium", "price": 69.99, "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 69.99, "priceCurrency": "EUR", "billingDuration": "P1Y"}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -1923,6 +1942,10 @@
               <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
               <a class="link-arrow" href="#path">Katso polku C1-tasolle</a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Maksuton, ei seurantaa. Kirjaudu Googlella. Ei pelillistämistä.</p>
             <ul class="hero-flags" aria-label="Kielet">
               <li><span class="flag flag-sm"><svg role="img" aria-label="Ruotsin lippu"><use href="#flag-sv" /></svg></span>Ruotsi</li>
@@ -3639,6 +3662,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+            <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+            <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+          </p>
         </div>
       </section>
     </main>

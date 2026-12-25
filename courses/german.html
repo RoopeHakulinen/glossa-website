@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"German course for English speakers, A1 to C1","description":"A German course from first words to C1: 76 modules in eight tiers, cases, adjective endings and word order explained, with Goethe, telc and TestDaF papers.","url":"https://glossa.study/courses/german","teaches":"German","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the German course really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 76 modules from A1 to C1, the grammar reference, word practice, the common traps and the placement test are free, with 5 Ask AI questions a day. Premium adds the extras listed above."}},{"@type":"Question","name":"I already know some German. Do I have to start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. The placement test suggests where in the course to start."}},{"@type":"Question","name":"Which German does it teach?","acceptedAnswer":{"@type":"Answer","text":"The standard German of Germany. A Tier 8 module covers German in Austria and Switzerland, such as Grüß Gott, Jänner and the Swiss spelling without ß."}},{"@type":"Question","name":"Can it prepare me for the Goethe, telc or TestDaF exam?","acceptedAnswer":{"@type":"Answer","text":"The course goes up to C1, and Premium adds timed practice papers for 15 exams (DTZ, Goethe, telc and TestDaF), for reading, listening and writing. They cannot tell you whether you would pass or which result you would get. See the German exams page."}},{"@type":"Question","name":"Is there a version for speakers of other languages?","acceptedAnswer":{"@type":"Answer","text":"Yes. German for Russian, Finnish, Ukrainian, Turkish, Arabic and Vietnamese speakers has the same tiers and exam papers, with explanations in that language and grammar compared with it. Alemán para hispanohablantes is a shorter course of 48 modules, explained in Spanish and built around what is new and different for a Spanish speaker, with the Goethe and TestDaF papers and no specializations. German for French, Italian and Brazilian Portuguese speakers are shorter courses of the same kind, of 48 modules each."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course is free: all 76 modules, the grammar reference, word practice and the placement test. Specializations, stories, conversation practice, DTZ, Goethe, telc and TestDaF practice papers and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course: eight tiers, 76 modules">
@@ -1032,6 +1055,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

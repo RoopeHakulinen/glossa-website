@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Glossa connected with Inep?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa is not affiliated with Inep or Brazil's ministries. The papers follow Inep's published exam descriptions, with original content. Inep publishes a commented collection of tasks and past papers on its website."}},{"@type":"Question","name":"Which level will I get?","acceptedAnswer":{"@type":"Answer","text":"Glossa cannot say. The level depends on the lower of your written and oral grades, and the papers cover only the written part and give no grade."}},{"@type":"Question","name":"Do the papers cover European Portuguese exams?","acceptedAnswer":{"@type":"Answer","text":"No. The Celpe-Bras certifies Brazilian Portuguese, and so does the course. The CAPLE certificates of the University of Lisbon test European Portuguese and are not covered."}},{"@type":"Question","name":"What is free?","acceptedAnswer":{"@type":"Answer","text":"The whole Brazilian Portuguese course from A1 to C1, the grammar reference, word practice and the placement test are free. The Celpe-Bras papers, conversation practice, stories and the other extras are part of Premium. See the course page."}},{"@type":"Question","name":"I speak Spanish, Italian or French. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Brazilian Portuguese for Spanish, Italian and French speakers has the same four papers, with the instructions in that language. For Spanish, see the page in Spanish."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The Brazilian Portuguese course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for Spanish, Italian and French speakers.</p>
           </div>
           <div class="demo" role="group" aria-label="From practice paper 1, Tarefa 1 (the report's soundtrack, shown as text)">
@@ -996,6 +1019,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

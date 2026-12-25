@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Cours d’espagnol pour francophones, de A1 à C1","description":"Cours d’espagnol d’Espagne expliqué en français, de A1 à C1 : 40 modules sur ce qui diffère du français, avec des corrections qui disent pourquoi. Gratuit.","url":"https://glossa.study/fr/courses/spanish","teaches":"Espagnol","inLanguage":"fr","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le cours d’espagnol est-il vraiment gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les 40 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Premium ajoute les examens blancs du DELE, les expressions idiomatiques et les autres extras."}},{"@type":"Question","name":"Quel espagnol vais-je apprendre ?","acceptedAnswer":{"@type":"Answer","text":"L’espagnol d’Espagne, avec vosotros, le pretérito perfecto tel qu’on l’emploie en Espagne et des voix espagnoles. Un module du niveau C1 traite l’espagnol d’Amérique latine."}},{"@type":"Question","name":"Pourquoi seulement 40 modules ?","acceptedAnswer":{"@type":"Answer","text":"Parce que le cours ne réexplique pas ce que le français vous donne déjà. Il mène au C1 en se concentrant sur ce qui diffère : sons et accent, temps du passé, pronoms, prépositions, subjonctif et faux amis."}},{"@type":"Question","name":"Je connais déjà un peu d’espagnol. Dois-je recommencer à zéro ?","acceptedAnswer":{"@type":"Answer","text":"Non. Passez le test de positionnement : il indique par quel palier commencer."}},{"@type":"Question","name":"Glossa prépare-t-il au DELE ?","acceptedAnswer":{"@type":"Answer","text":"Il y a deux examens blancs pour chaque niveau de A1 à C2, avec compréhension écrite, compréhension orale et expression écrite. L’épreuve orale n’est pas incluse, et Glossa ne dit pas si vous réussiriez l’examen. Glossa n’a aucun lien avec l’Instituto Cervantes."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Tout le cours est gratuit : les 40 modules, la grammaire de référence, la révision du vocabulaire et le test de positionnement. Les examens blancs du DELE, les expressions idiomatiques et les autres extras font partie de Premium, 8,99 € par mois ou 69,99 € par an.</p>
           </div>
           <div class="demo" role="group" aria-label="Le cours : huit paliers, 40 modules">
@@ -977,6 +1000,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

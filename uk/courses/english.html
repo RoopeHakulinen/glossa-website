@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Курс англійської мови для україномовних, A1–C1","description":"Американська англійська від A1 до C1 з поясненнями українською: 76 модулів, граматика в порівнянні з українською, пробні варіанти IELTS, TOEFL і Cambridge.","url":"https://glossa.study/uk/courses/english","teaches":"Англійська","inLanguage":"uk","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс справді безкоштовний?","acceptedAnswer":{"@type":"Answer","text":"Так. Усі 76 модулів від A1 до C1, граматичний довідник, тренування слів, типові пастки й тест на визначення рівня безкоштовні, разом із 5 запитаннями до ШІ на день. Premium додає доповнення з таблиці вище."}},{"@type":"Question","name":"Я вже трохи знаю англійську. Треба починати з нуля?","acceptedAnswer":{"@type":"Answer","text":"Ні. Тест на визначення рівня підкаже, з якого місця курсу почати."}},{"@type":"Question","name":"Якої англійської навчає курс?","acceptedAnswer":{"@type":"Answer","text":"Американської: вимова, написання і словник — американські. У ступені 8 є модулі про відмінності американської й британської англійської та про інші варіанти мови, а тексти про Велику Британію написано британською англійською й озвучено британським голосом."}},{"@type":"Question","name":"Чи допоможе курс підготуватися до IELTS, TOEFL або Cambridge?","acceptedAnswer":{"@type":"Answer","text":"Курс доходить до C1, а в Premium є по два пробні варіанти з таймером для семи іспитів. Скласти іспит вони не гарантують і результату не передбачають. Який іспит і який бал потрібен, вирішує той, хто вимагає сертифікат: університет, роботодавець або міграційна служба країни, яка встановлює й інші умови. Glossa не повâязана з Cambridge University Press &amp; Assessment, British Council, IDP чи ETS."}},{"@type":"Question","name":"Чи є на Glossa інші курси для україномовних?","acceptedAnswer":{"@type":"Answer","text":"Так, з поясненнями українською є ще шість мов: іспанська з пробними варіантами DELE, німецька з пробними варіантами DTZ, Goethe, telc і TestDaF, польська з пробними варіантами державних іспитів з польської рівнів B1 і B2, фінська з пробними варіантами YKI, французька з пробними варіантами DELF, DALF, TCF і TCF IRN і шведська з пробними варіантами sfi і Tisus."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Увесь курс безкоштовний: усі 76 модулів, граматичний довідник, тренування слів і тест на визначення рівня. Спеціалізації, оповідання, розмовна практика, пробні варіанти іспитів Cambridge, IELTS і TOEFL та інші доповнення входять до Premium: 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: вісім ступенів, 76 модулів">
@@ -1015,6 +1038,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>
