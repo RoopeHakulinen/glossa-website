@@ -465,9 +465,6 @@
           padding: 11px 8px;
           font-size: 0.75rem;
         }
-        .demo-panel {
-          padding: 18px 16px;
-        }
       }
       .demo-tab:hover {
         color: var(--text);
@@ -481,7 +478,7 @@
         position: absolute;
         left: 0;
         right: 0;
-        bottom: -1px;
+        bottom: 0;
         height: 2px;
         background: var(--accent);
         transform: scaleX(0);
@@ -511,6 +508,11 @@
         position: relative;
         padding: 22px;
         min-width: 0;
+      }
+      @media (max-width: 520px) {
+        .demo-panel {
+          padding: 18px 16px;
+        }
       }
       .demo-panel[hidden] {
         display: block;
@@ -837,7 +839,8 @@
         opacity: 0;
         transform: translateY(6px);
       }
-      .demo.is-animated [data-at].is-gone {
+      .demo [data-hide-at].is-gone,
+      .demo:not(.is-animated) [data-hide-at] {
         display: none;
       }
       .demo-pointer {
@@ -4062,7 +4065,9 @@
             steps(panel, 'hide-at').forEach(([element]) => element.classList.add('is-gone'))
             steps(panel, 'type').forEach(([element]) => {
               element.textContent = element.dataset.text ?? element.textContent
+              element.classList.remove('demo-caret')
             })
+            panel.querySelector('.demo-pointer')?.classList.remove('is-shown')
             steps(panel, 'mark').forEach(([element, value]) => element.classList.add(value.split(':')[1]))
             steps(panel, 'tap')
               .filter(([element]) => element.classList.contains('word'))
@@ -4160,14 +4165,25 @@
             })
           })
 
-          if (still.matches) {
-            tabs.forEach((tab) => finish(panelOf(tab)))
-            return
+          const begin = () => {
+            stop()
+            demo.classList.remove('is-rotating')
+            demo.classList.toggle('is-animated', !still.matches)
+            if (still.matches) {
+              tabs.forEach((tab) => finish(panelOf(tab)))
+            } else if (visible && !document.hidden) {
+              show(current)
+            } else {
+              finish(panelOf(tabs[current]))
+            }
           }
-          demo.classList.add('is-animated')
-          finish(panelOf(tabs[current]))
+          begin()
+          still.addEventListener('change', begin)
           // Out of view or in a background tab, the demos wait, and start the open one again on return.
           const resume = () => {
+            if (still.matches) {
+              return
+            }
             const running = visible && !document.hidden
             if (running) {
               show(current)
