@@ -44,7 +44,7 @@
         ["The course", "All 80 modules, from hiragana to advanced, with the grammar reference, word practice and the placement test", "Everything in Free"],
         ["Ask AI", "5 questions a day about any word, sentence or answer", "50 questions a day"],
         ["Pronunciation", "Pronunciation feedback in the course's speaking exercises", "Also practice on sentences you type yourself"],
-        ["Specializations", "", "13 professional courses, from law to medicine"],
+        ["Specializations", "", "16 courses, from law to medicine"],
         ["Exam practice", "", "Two timed JLPT practice papers at each of the five levels, N5 to N1"],
         ["Reading and speaking", "", "Stories with AI feedback on your retellings, 38 conversation scenarios with an AI character, lessons on a topic you choose"],
         ["More", "", "Texts on how Japan works, idioms, offline download"]
@@ -68,7 +68,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Japanese for your field",
-      "intro": "Thirteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
+      "intro": "Sixteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -82,7 +82,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

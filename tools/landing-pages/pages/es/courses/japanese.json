@@ -1,7 +1,7 @@
 {
   "title": "Curso de japonés para hispanohablantes, del hiragana al JLPT N1 · Glossa",
   "description": "Curso gratuito de japonés explicado en español, del hiragana al nivel avanzado: 80 módulos que siguen el JLPT N5 a N1, con unos 1000 kanji enseñados paso a paso.",
-  "card": { "title": "Japonés", "text": "Del hiragana y el katakana al japonés avanzado en 80 módulos que siguen el JLPT N5 a N1, explicado en español, con unos 1000 kanji, 13 especializaciones y exámenes de práctica JLPT." },
+  "card": { "title": "Japonés", "text": "Del hiragana y el katakana al japonés avanzado en 80 módulos que siguen el JLPT N5 a N1, explicado en español, con unos 1000 kanji, 16 especializaciones y exámenes de práctica JLPT." },
   "eyebrow": "Curso · Japonés para hispanohablantes",
   "heading": "Aprende <em>japonés</em>, del hiragana al JLPT N1.",
   "lead": "Un curso completo de japonés estándar escrito para hispanohablantes, del primer hiragana al nivel avanzado: 80 módulos en ocho fases que siguen la gramática del JLPT N5 al N1, con unos 1000 kanji enseñados paso a paso. Las explicaciones no están traducidas del inglés: parten del español, de lo que ya te sirve, como las cinco vocales o el sujeto que se omite, y de lo que es nuevo, como el verbo al final, las partículas, las vocales largas y el keigo.",
@@ -18,7 +18,7 @@
       { "title": "Fase 7 · N2 · Intermedio alto", "text": "El keigo de los negocios, la gramática del N2, los compuestos de kanji, las noticias." },
       { "title": "Fase 8 · N1 · Nivel avanzado", "text": "Las formas clásicas, las expresiones del N1, el registro, el japonés hablado y los dialectos." }
     ],
-    "note": "Las ocho fases son gratuitas. Además, 13 especializaciones profesionales con 117 módulos más."
+    "note": "Las ocho fases son gratuitas. Además, 16 especializaciones con 144 módulos más."
   },
   "sections": [
     {
@@ -43,7 +43,7 @@
         ["El curso", "Los 80 módulos en ocho fases, del hiragana al nivel avanzado", "Lo mismo"],
         ["Gramática de referencia, práctica de vocabulario, errores típicos, prueba de nivel", "Incluido", "Incluido"],
         ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
-        ["Cursos de especialización", "No", "13 cursos con 117 módulos en total"],
+        ["Cursos de especialización", "No", "16 cursos con 144 módulos en total"],
         ["Exámenes de práctica JLPT", "No", "Dos con tiempo en cada uno de los cinco niveles, del N5 al N1"],
         ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 38 conversaciones con un personaje de IA"],
         ["19 textos sobre cómo funciona Japón, seis series de modismos y refranes", "No", "Incluido"],
@@ -68,7 +68,7 @@
     {
       "type": "list",
       "eyebrow": "Especializaciones",
-      "heading": "13 cursos de japonés profesional",
+      "heading": "16 cursos de japonés profesional",
       "intro": "Cada curso de especialización tiene nueve módulos en tres etapas, que se abren tras las fases 3, 5 y 7 del curso principal: fundamentos, vocabulario de trabajo y nivel profesional. Cada uno enseña el vocabulario y el registro de un área.",
       "items": [
         "Política y gobierno",
@@ -83,7 +83,10 @@
         "Periodismo y medios",
         "Diplomacia y relaciones internacionales",
         "Turismo y hotelería",
-        "Deporte y fitness"
+        "Deporte y fitness",
+        "Transporte y logística",
+        "Comida y cocina",
+        "Vivir en el extranjero"
       ]
     },
     {

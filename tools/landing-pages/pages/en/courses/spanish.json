@@ -1,7 +1,7 @@
 {
   "title": "Learn Spanish from A1 to C1, grammar explained · Glossa",
   "description": "Free Spanish course for English speakers: Castilian Spanish from first words to C1 in 78 modules, grammar explained, feedback that says why an answer is wrong.",
-  "card": { "title": "Spanish", "text": "Castilian Spanish from first words to C1, with DELE practice papers and 13 professional specializations." },
+  "card": { "title": "Spanish", "text": "Castilian Spanish from first words to C1, with DELE practice papers and 16 specializations." },
   "eyebrow": "Course · Spanish for English speakers",
   "heading": "Learn <em>Spanish</em> with the grammar explained.",
   "lead": "A complete course in Castilian Spanish for English speakers, from pronunciation and first words to the subjunctive, registers and literature at C1. Each module explains its grammar directly, then practises it with exercises whose feedback says what was wrong and why.",
@@ -43,7 +43,7 @@
         ["The course", "All 78 modules in eight tiers, A1 to C1", "The same"],
         ["Grammar reference, word practice, placement test", "Included", "Included"],
         ["Ask AI about any word, sentence or answer", "5 questions a day", "50 questions a day"],
-        ["13 specialization courses", "No", "Included"],
+        ["16 specialization courses", "No", "Included"],
         ["DELE practice papers, A1 to C2", "No", "Timed papers, writing rated by AI"],
         ["Stories, with AI feedback on your retellings", "No", "Included"],
         ["Conversation practice with an AI character", "No", "Typed or spoken"],
@@ -67,7 +67,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Spanish for your field",
-      "intro": "Thirteen specialization courses, each with nine modules in three stages (foundations, working vocabulary and professional), which open as you reach tiers 4, 6 and 8 of the course. They are part of Premium.",
+      "intro": "Sixteen specialization courses, each with nine modules in three stages (foundations, working vocabulary and professional), which open as you reach tiers 4, 6 and 8 of the course. They are part of Premium.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -81,7 +81,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

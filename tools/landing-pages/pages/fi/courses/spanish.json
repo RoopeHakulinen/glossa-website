@@ -1,7 +1,7 @@
 {
   "title": "Espanjan kurssi alusta C1-tasolle, kielioppi selitettynä · Glossa",
   "description": "Ilmainen espanjan kurssi suomenkielisille: kastilianespanjaa alkeista C1-tasolle 78 moduulissa, kielioppi suomeen verraten ja palaute, joka kertoo miksi.",
-  "card": { "title": "Espanja", "text": "Espanjassa puhuttua espanjaa alkeista C1-tasolle suomeksi selitettynä, DELE-harjoituskokeet ja 13 erikoisalaa." },
+  "card": { "title": "Espanja", "text": "Espanjassa puhuttua espanjaa alkeista C1-tasolle suomeksi selitettynä, DELE-harjoituskokeet ja 16 erikoisalaa." },
   "eyebrow": "Kurssi · Espanja suomenkielisille",
   "heading": "Opi <em>espanjaa</em> suomeksi selitettynä.",
   "lead": "Kokonainen kastilianespanjan kurssi suomenkielisille ääntämisestä ja ensimmäisistä sanoista subjunktiivin hienouksiin, tyyliin ja kirjallisuuteen C1-tasolla. Jokainen moduuli selittää kieliopin suoraan, verraten suomeen siellä, missä vertailu auttaa, ja harjoittaa sen tehtävillä, joiden palaute kertoo, mikä meni väärin ja miksi.",
@@ -43,7 +43,7 @@
         ["Kurssi", "Kaikki 78 moduulia kahdeksalla tasolla, A1–C1", "Sama"],
         ["Kielioppiopas, sanaharjoittelu, tasotesti", "Mukana", "Mukana"],
         ["Kysy tekoälyltä sanasta, lauseesta tai vastauksesta", "5 kysymystä päivässä", "50 kysymystä päivässä"],
-        ["13 erikoisalakurssia", "Ei", "Mukana"],
+        ["16 erikoisalakurssia", "Ei", "Mukana"],
         ["DELE-harjoituskokeet, A1–C2", "Ei", "Ajastettuina, kirjoitustehtävät tekoälyn arvioimina"],
         ["Tarinat, joiden omin sanoin kertomisen tekoäly tarkistaa", "Ei", "Mukana"],
         ["Keskusteluharjoitukset tekoälyhahmon kanssa", "Ei", "Kirjoittaen tai puhuen"],
@@ -69,7 +69,7 @@
       "type": "list",
       "eyebrow": "Erikoisalat",
       "heading": "Espanjaa omalle alallesi",
-      "intro": "Kolmetoista erikoisalakurssia, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa: perusteet, työsanasto ja ammattitaso. Vaiheet avautuvat, kun pääset kurssilla tasoille 4, 6 ja 8. Erikoisalakurssit kuuluvat Premiumiin.",
+      "intro": "Kuusitoista erikoisalakurssia, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa: perusteet, työsanasto ja ammattitaso. Vaiheet avautuvat, kun pääset kurssilla tasoille 4, 6 ja 8. Erikoisalakurssit kuuluvat Premiumiin.",
       "items": [
         "Politiikka ja hallinto",
         "Juridiikka ja lakityö",
@@ -83,7 +83,10 @@
         "Journalismi ja media",
         "Diplomatia ja kansainväliset suhteet",
         "Matkailu ja hotelliala",
-        "Urheilu ja kuntoilu"
+        "Urheilu ja kuntoilu",
+        "Liikenne ja logistiikka",
+        "Ruoka ja ruoanlaitto",
+        "Asuminen ulkomailla"
       ]
     },
     {

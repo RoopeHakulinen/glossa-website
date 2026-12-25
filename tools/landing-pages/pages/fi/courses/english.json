@@ -1,7 +1,7 @@
 {
   "title": "Englannin kurssi alusta C1-tasolle, kielioppi suomeksi · Glossa",
   "description": "Ilmainen englannin kurssi: amerikanenglantia A1:stä C1:een 76 moduulissa, kielioppi suomeen verraten, IELTS-, TOEFL- ja Cambridge-harjoituskokeet.",
-  "card": { "title": "Englanti", "text": "Amerikanenglantia alkeista C1-tasolle suomeksi selitettynä, IELTS-, TOEFL- ja Cambridge-harjoituskokeet ja 13 erikoistumiskurssia." },
+  "card": { "title": "Englanti", "text": "Amerikanenglantia alkeista C1-tasolle suomeksi selitettynä, IELTS-, TOEFL- ja Cambridge-harjoituskokeet ja 16 erikoistumiskurssia." },
   "eyebrow": "Kurssi · Englanti suomenkielisille",
   "heading": "Opi <em>englantia</em> suomeksi selitettynä.",
   "lead": "Kokonainen amerikanenglannin kurssi suomenkielisille ääntämisestä ja ensimmäisistä sanoista inversioon, tyyliin sekä akateemiseen ja liike-elämän englantiin C1-tasolla. Selitykset on kirjoitettu suomenkielisille, ei käännetty: ne käyvät suoraan läpi sen, mitä suomessa ei ole, kuten artikkelit, kestomuodot ja do-apuverbin.",
@@ -44,7 +44,7 @@
         ["Kielioppiopas, sanaharjoittelu, tasotesti", "Mukana", "Mukana"],
         ["13 ansasarjaa suomenkielisille", "Mukana", "Mukana"],
         ["Kysy tekoälyltä sanasta, lauseesta tai vastauksesta", "5 kysymystä päivässä", "50 kysymystä päivässä"],
-        ["13 erikoistumiskurssia, 117 moduulia", "Ei", "Mukana"],
+        ["16 erikoistumiskurssia, 144 moduulia", "Ei", "Mukana"],
         ["Harjoituskokeet: Cambridge, IELTS ja TOEFL", "Ei", "Kaksi ajastettua koetta seitsemään kokeeseen, kirjoitustehtävät tekoälyn arvioimina"],
         ["Kuusi tarinaa, ja tekoäly tarkistaa omin sanoin kertomisesi", "Ei", "Mukana"],
         ["36 keskusteluharjoitusta tekoälyhahmon kanssa", "Ei", "Kirjoittaen tai puhuen"],
@@ -71,7 +71,7 @@
       "type": "list",
       "eyebrow": "Erikoistumiskurssit",
       "heading": "Englantia omalle alallesi",
-      "intro": "13 erikoistumiskurssia, kussakin yhdeksän moduulia kolmessa vaiheessa: perusteet on kirjoitettu tason 4 osaajille, työsanasto tason 6 ja ammattitaso tason 8 osaajille.",
+      "intro": "16 erikoistumiskurssia, kussakin yhdeksän moduulia kolmessa vaiheessa: perusteet on kirjoitettu tason 4 osaajille, työsanasto tason 6 ja ammattitaso tason 8 osaajille.",
       "items": [
         "Politiikka ja hallinto",
         "Juridiikka ja lakityö",
@@ -85,7 +85,10 @@
         "Journalismi ja media",
         "Diplomatia ja kansainväliset suhteet",
         "Matkailu ja hotelliala",
-        "Urheilu ja kuntoilu"
+        "Urheilu ja kuntoilu",
+        "Liikenne ja logistiikka",
+        "Ruoka ja ruoanlaitto",
+        "Asuminen ulkomailla"
       ]
     },
     {

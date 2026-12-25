@@ -1,7 +1,7 @@
 {
   "title": "Curso de coreano para hispanohablantes, del hangul al TOPIK 6 · Glossa",
   "description": "Curso gratuito de coreano explicado en español, del hangul al nivel avanzado: 80 módulos que siguen el TOPIK 1 a 6, con los niveles de habla enseñados en orden.",
-  "card": { "title": "Coreano", "text": "Del hangul al coreano avanzado en 80 módulos que siguen el TOPIK 1 a 6, explicado en español, con 13 especializaciones y exámenes de práctica TOPIK." },
+  "card": { "title": "Coreano", "text": "Del hangul al coreano avanzado en 80 módulos que siguen el TOPIK 1 a 6, explicado en español, con 16 especializaciones y exámenes de práctica TOPIK." },
   "eyebrow": "Curso · Coreano para hispanohablantes",
   "heading": "Aprende <em>coreano</em>, del hangul al TOPIK 6.",
   "lead": "Un curso completo de coreano estándar de Corea del Sur escrito para hispanohablantes, del alfabeto al nivel avanzado: 80 módulos en ocho fases que siguen la gramática del TOPIK 1 al 6. Las explicaciones no están traducidas del inglés: parten del español, de lo que ya te sirve, como el sujeto que se omite o <span lang=\"es\">tú</span> y <span lang=\"es\">usted</span>, y de lo que es nuevo, como el verbo al final, las partículas y los niveles de habla.",
@@ -18,7 +18,7 @@
       { "title": "Fase 7 · TOPIK 5 · Intermedio alto", "text": "El coreano de negocios, los conectores formales, las palabras sinocoreanas, las noticias, el coreano administrativo." },
       { "title": "Fase 8 · TOPIK 6 · Nivel avanzado", "text": "La gramática literaria, los niveles de habla antiguos, los refranes, el coreano hablado, los dialectos, la literatura." }
     ],
-    "note": "Las ocho fases son gratuitas. Además, 13 especializaciones profesionales con 117 módulos más."
+    "note": "Las ocho fases son gratuitas. Además, 16 especializaciones con 144 módulos más."
   },
   "sections": [
     {
@@ -43,7 +43,7 @@
         ["El curso", "Los 80 módulos en ocho fases, del hangul al nivel avanzado", "Lo mismo"],
         ["Gramática de referencia, práctica de vocabulario, errores típicos, prueba de nivel", "Incluido", "Incluido"],
         ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
-        ["Cursos de especialización", "No", "13 cursos con 117 módulos en total"],
+        ["Cursos de especialización", "No", "16 cursos con 144 módulos en total"],
         ["Exámenes de práctica TOPIK I y TOPIK II", "No", "Dos de cada uno, con tiempo"],
         ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 38 conversaciones con un personaje de IA"],
         ["19 textos sobre cómo funciona Corea del Sur, seis series de modismos y refranes", "No", "Incluido"],
@@ -65,7 +65,7 @@
     {
       "type": "list",
       "eyebrow": "Especializaciones",
-      "heading": "13 cursos de coreano profesional",
+      "heading": "16 cursos de coreano profesional",
       "intro": "Cada curso de especialización tiene nueve módulos en tres etapas, escritas para el nivel de las fases 4, 6 y 8 del curso principal: fundamentos, vocabulario de trabajo y nivel profesional.",
       "items": [
         "Política y gobierno",
@@ -80,7 +80,10 @@
         "Periodismo y medios",
         "Diplomacia y relaciones internacionales",
         "Turismo y hotelería",
-        "Deporte y fitness"
+        "Deporte y fitness",
+        "Transporte y logística",
+        "Comida y cocina",
+        "Vivir en el extranjero"
       ]
     },
     {

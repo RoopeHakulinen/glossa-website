@@ -18,7 +18,7 @@
       { "title": "Fase 7 · Intermediário superior", "text": "O keigo no mundo dos negócios, a gramática do N2, os compostos de kanji, o noticiário." },
       { "title": "Fase 8 · Nível avançado", "text": "As formas clássicas, as expressões do N1, o registro, o japonês falado e os dialetos." }
     ],
-    "note": "As oito fases são grátis e seguem o JLPT do N5 ao N1. Além delas, 13 especializações profissionais com mais 117 módulos."
+    "note": "As oito fases são grátis e seguem o JLPT do N5 ao N1. Além delas, 16 especializações com mais 144 módulos."
   },
   "sections": [
     {
@@ -44,7 +44,7 @@
         ["O curso", "Os 80 módulos em oito fases, do hiragana ao nível avançado", "O mesmo"],
         ["Referência gramatical, prática de palavras, armadilhas comuns, teste de nivelamento", "Incluídos", "Incluídos"],
         ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
-        ["Cursos de especialização", "—", "13 cursos com 117 módulos no total"],
+        ["Cursos de especialização", "—", "16 cursos com 144 módulos no total"],
         ["Simulados do JLPT", "—", "Dois simulados cronometrados para cada um dos cinco níveis, do N5 ao N1"],
         ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 38 conversas com um personagem de IA"],
         ["19 textos sobre como o Japão funciona, seis séries de expressões idiomáticas", "—", "Incluídos"],
@@ -69,7 +69,7 @@
     {
       "type": "list",
       "eyebrow": "Especializações",
-      "heading": "13 cursos de japonês profissional",
+      "heading": "16 cursos de japonês profissional",
       "intro": "Cada curso de especialização tem nove módulos em três etapas: Fundamentos depois da Fase 3, Vocabulário de trabalho depois da Fase 5 e Nível profissional depois da Fase 7. Cada um ensina o vocabulário e o registro de uma área.",
       "items": [
         "Política e governo",
@@ -84,7 +84,10 @@
         "Jornalismo e mídia",
         "Diplomacia e relações internacionais",
         "Turismo e hotelaria",
-        "Esporte e fitness"
+        "Esporte e fitness",
+        "Transporte e logística",
+        "Comida e culinária",
+        "Morar no exterior"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "description": "A complete Swahili course for English speakers, from first words to C1: 79 modules, the noun classes, agreement and verb extensions explained directly. Free.",
   "card": {
     "title": "Swahili",
-    "text": "A full course from first words to C1 in 79 modules, with 13 professional specializations."
+    "text": "A full course from first words to C1 in 79 modules, with 16 specializations."
   },
   "eyebrow": "Course · Swahili for English speakers",
   "heading": "Learn <em>Swahili</em>, from first words to C1.",
@@ -46,7 +46,7 @@
         "text": "Agreement in depth, press Swahili, proverbs and riddles, Sheng, Swahili across borders, literature."
       }
     ],
-    "note": "79 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+    "note": "79 modules in eight tiers, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -108,7 +108,7 @@
         [
           "Specializations",
           "—",
-          "13 professional courses, 117 modules"
+          "16 courses, 144 modules"
         ],
         [
           "Stories",
@@ -137,7 +137,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Swahili for your field",
-      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -151,7 +151,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

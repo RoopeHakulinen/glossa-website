@@ -44,7 +44,7 @@
         ["The course", "All 77 modules in eight tiers, A1 to C1", "Included"],
         ["Grammar reference, word practice, placement test", "Included", "Included"],
         ["Ask AI questions", "5 a day", "50 a day"],
-        ["Specialization courses", "—", "13 courses with 117 modules"],
+        ["Specialization courses", "—", "16 courses with 144 modules"],
         ["Stories", "—", "6 stories, with AI feedback on your retellings"],
         ["Conversation practice", "—", "36 scenarios with an AI character, typed or spoken"],
         ["Lessons on a topic you choose", "—", "Included"],
@@ -61,7 +61,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Arabic for your field",
-      "intro": "Thirteen specialization courses, each with nine modules in three stages: Foundations written for learners at Tier 4, Working vocabulary at Tier 6, and Professional at Tier 8.",
+      "intro": "Sixteen specialization courses, each with nine modules in three stages: Foundations written for learners at Tier 4, Working vocabulary at Tier 6, and Professional at Tier 8.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -75,7 +75,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "title": "Learn Georgian: a full course from the script to C1 · Glossa",
   "description": "A complete Georgian course for English speakers, from the Mkhedruli script to C1: 76 modules, the ergative, screeves and preverbs explained directly. Free.",
-  "card": { "title": "Georgian", "text": "A full course from the Mkhedruli script to C1 in 76 modules, with 13 professional specializations and State Language Exam papers." },
+  "card": { "title": "Georgian", "text": "A full course from the Mkhedruli script to C1 in 76 modules, with 16 specializations and State Language Exam papers." },
   "eyebrow": "Course · Georgian for English speakers",
   "heading": "Learn <em>Georgian</em>, from the script to C1.",
   "lead": "A complete course in the standard literary Georgian of Georgia, written for English speakers. It starts with the Mkhedruli script and a phonetic Georgian keyboard, then takes the ergative and dative subjects, the screeves, preverbs and object marking one step at a time. Every answer gets feedback that says why, and every Georgian word can be tapped for its forms and meaning.",
@@ -19,7 +19,7 @@
       { "title": "7 · Upper intermediate", "text": "Complex sentences, word formation, the whole verb system, official Georgian." },
       { "title": "8 · Advanced", "text": "Aspect through preverbs, word order, style, spoken Georgian and the dialects." }
     ],
-    "note": "76 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+    "note": "76 modules in eight tiers, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -44,7 +44,7 @@
         ["The course", "All 76 modules in eight tiers, from the script to C1", "The same"],
         ["Grammar and words", "The grammar reference, word practice, common traps and a placement test", "The same"],
         ["Ask AI", "5 questions a day", "50 questions a day"],
-        ["Specializations", "—", "13 professional courses, 117 modules"],
+        ["Specializations", "—", "16 courses, 144 modules"],
         ["Stories", "—", "Six stories, with AI feedback on your retellings"],
         ["Conversation practice", "—", "36 scenarios with an AI character, and lessons on a topic you choose"],
         ["Exam preparation", "—", "Timed practice papers for Georgia's State Language Exam, tests A and B"],
@@ -67,7 +67,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Georgian for your field",
-      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -81,7 +81,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

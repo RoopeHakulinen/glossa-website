@@ -3,7 +3,7 @@
   "description": "A complete Indonesian course for English speakers, from first words to C1: 77 modules, the prefixes, suffixes and passives explained directly, UKBI papers. Free.",
   "card": {
     "title": "Indonesian",
-    "text": "A full course from first words to C1 in 77 modules, with 13 professional specializations and UKBI papers."
+    "text": "A full course from first words to C1 in 77 modules, with 16 specializations and UKBI papers."
   },
   "eyebrow": "Course · Indonesian for English speakers",
   "heading": "Learn <em>Indonesian</em>, from first words to C1.",
@@ -46,7 +46,7 @@
         "text": "Formal style, word origins, spoken Jakarta Indonesian, regional words and Malay, literature."
       }
     ],
-    "note": "77 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+    "note": "77 modules in eight tiers, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -108,7 +108,7 @@
         [
           "Specializations",
           "—",
-          "13 professional courses, 117 modules"
+          "16 courses, 144 modules"
         ],
         [
           "Stories",
@@ -152,7 +152,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Indonesian for your field",
-      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -166,7 +166,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

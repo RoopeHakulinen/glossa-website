@@ -1,7 +1,7 @@
 {
   "title": "Brazilian Portuguese course, A1 to C1 · Glossa",
   "description": "A Brazilian Portuguese course for English speakers from first words to C1: 76 modules, grammar explained directly, feedback that says why. Free to use.",
-  "card": { "title": "Brazilian Portuguese", "text": "76 modules from A1 to C1, with 13 professional specializations and Celpe-Bras practice papers." },
+  "card": { "title": "Brazilian Portuguese", "text": "76 modules from A1 to C1, with 16 specializations and Celpe-Bras practice papers." },
   "eyebrow": "Course · Brazilian Portuguese for English speakers",
   "heading": "Learn <em>Brazilian Portuguese</em> from first words to C1.",
   "lead": "A complete course in the Portuguese of Brazil, written for English speakers: 76 modules in eight tiers, with the grammar explained directly, over 5,000 exercises with feedback that gives the reason, and every Portuguese word open to tap for its meaning, forms and audio.",
@@ -45,7 +45,7 @@
         ["Grammar reference, word practice, placement test", "Included", "Included"],
         ["Common traps (false friends and typical errors)", "Included", "Included"],
         ["Ask AI questions", "5 a day", "50 a day"],
-        ["Specialization courses", "Not included", "13 fields, 117 modules"],
+        ["Specialization courses", "Not included", "16 fields, 144 modules"],
         ["Conversation practice with an AI character, typed or spoken", "Not included", "Included"],
         ["Stories with AI feedback on your retellings", "Not included", "Included"],
         ["Celpe-Bras practice papers", "Not included", "4 timed papers"],
@@ -70,7 +70,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Portuguese for your field",
-      "intro": "Thirteen specialization courses teach the vocabulary of a profession in nine modules each, in three stages: Foundations from Tier 4, Working vocabulary from Tier 6 and Professional from Tier 8.",
+      "intro": "Sixteen specialization courses teach the vocabulary of a profession in nine modules each, in three stages: Foundations from Tier 4, Working vocabulary from Tier 6 and Professional from Tier 8.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -84,7 +84,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

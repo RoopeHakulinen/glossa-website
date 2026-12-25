@@ -1,7 +1,7 @@
 {
   "title": "Learn Greek: a full Modern Greek course from A1 to C1 · Glossa",
   "description": "A complete Modern Greek course for English speakers, from the alphabet to C1: 76 modules, the cases, the two verb stems and aspect explained directly. Free.",
-  "card": { "title": "Greek", "text": "A full Modern Greek course from the alphabet to C1 in 76 modules, with 13 professional specializations and Ellinomatheia B1 and B2 papers." },
+  "card": { "title": "Greek", "text": "A full Modern Greek course from the alphabet to C1 in 76 modules, with 16 specializations and Ellinomatheia B1 and B2 papers." },
   "eyebrow": "Course · Greek for English speakers",
   "heading": "Learn <em>Greek</em>, from the alphabet to C1.",
   "lead": "A complete course in the standard Modern Greek of Greece, in the monotonic spelling, written for English speakers. It starts with the alphabet, its sounds and the written accent, with typing on a Greek keyboard, then takes the cases, the two verb stems and aspect one step at a time. Every answer gets feedback that says why, and every Greek word can be tapped for its forms and meaning.",
@@ -19,7 +19,7 @@
       { "title": "7 · Upper intermediate", "text": "Verb government, word formation, formal address, official Greek." },
       { "title": "8 · Advanced", "text": "Particles and word order, registers and diglossia, spoken Greek, literature." }
     ],
-    "note": "76 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+    "note": "76 modules in eight tiers, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -44,7 +44,7 @@
         ["The course", "All 76 modules in eight tiers, from the alphabet to C1", "The same"],
         ["Grammar and words", "The grammar reference, word practice, common traps and a placement test", "The same"],
         ["Ask AI", "5 questions a day", "50 questions a day"],
-        ["Specializations", "—", "13 professional courses, 117 modules"],
+        ["Specializations", "—", "16 courses, 144 modules"],
         ["Stories", "—", "Twelve stories, with AI feedback on your retellings"],
         ["Conversation practice", "—", "36 scenarios with an AI character, and lessons on a topic you choose"],
         ["Exam preparation", "—", "Timed practice papers for the Certificate of Attainment in Greek at B1 and B2"],
@@ -67,7 +67,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Greek for your field",
-      "intro": "Thirteen professional courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages: foundations, working vocabulary and professional. Each stage opens when you reach tier 4, 6 or 8 of the main course.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -81,7 +81,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

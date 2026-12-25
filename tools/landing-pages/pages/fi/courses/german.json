@@ -45,7 +45,7 @@
         ["Kielioppiopas, sanaharjoittelu, tasotesti", "Sisältyy", "Sisältyy"],
         ["Yleiset sudenkuopat suomenkielisille", "12 kokonaisuutta", "Sisältyy"],
         ["Kysy tekoälyltä", "5 kysymystä päivässä", "50 kysymystä päivässä"],
-        ["Ammatilliset erikoisalat", "—", "13 erikoisalaa, 117 moduulia"],
+        ["Ammatilliset erikoisalat", "—", "16 erikoisalaa, 144 moduulia"],
         ["Tarinat", "—", "12 tarinaa; kerro tarina omin sanoin ja saat tekoälyltä palautteen"],
         ["Keskusteluharjoitukset", "—", "36 tilannetta tekoälyhahmon kanssa, kirjoittaen tai puhuen"],
         ["Oppitunnit itse valitsemastasi aiheesta", "—", "Sisältyy"],
@@ -73,7 +73,7 @@
       "type": "list",
       "eyebrow": "Ammatilliset erikoisalat",
       "heading": "Saksaa oman alasi tarpeisiin",
-      "intro": "Kolmetoista ammatillista erikoisalaa, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa: perusteet on kirjoitettu pääkurssin tason 4 osaajille, työelämän sanasto tason 6 ja ammattitaso tason 8 osaajille. Premiumilla jokainen vaihe on auki alusta asti.",
+      "intro": "Kuusitoista erikoisalaa, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa: perusteet on kirjoitettu pääkurssin tason 4 osaajille, työelämän sanasto tason 6 ja ammattitaso tason 8 osaajille. Premiumilla jokainen vaihe on auki alusta asti.",
       "items": [
         "Politiikka ja hallinto",
         "Juridiikka ja lakityö",
@@ -87,7 +87,10 @@
         "Journalismi ja media",
         "Diplomatia ja kansainväliset suhteet",
         "Matkailu ja hotelliala",
-        "Urheilu ja kuntoilu"
+        "Urheilu ja kuntoilu",
+        "Liikenne ja logistiikka",
+        "Ruoka ja ruoanlaitto",
+        "Asuminen ulkomailla"
       ]
     },
     {

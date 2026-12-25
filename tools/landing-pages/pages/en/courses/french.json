@@ -1,7 +1,7 @@
 {
   "title": "Learn French from A1 to C1: a full course · Glossa",
-  "description": "A French course for English speakers: 76 modules from first words to C1, grammar explained directly, feedback that says why, 13 specializations and DELF papers.",
-  "card": { "title": "French", "text": "The French of France, from first words to C1, with DELF, DALF and TCF papers and 13 professional specializations." },
+  "description": "A French course for English speakers: 76 modules from first words to C1, grammar explained directly, feedback that says why, 16 specializations and DELF papers.",
+  "card": { "title": "French", "text": "The French of France, from first words to C1, with DELF, DALF and TCF papers and 16 specializations." },
   "eyebrow": "Course · French for English speakers",
   "heading": "Learn <em>French</em> from first words to C1.",
   "lead": "A complete course in the French of France: 76 modules in eight tiers, with the grammar explained directly, from <span lang=\"fr\">être</span> and the articles to the subjunctive, the passive and the literary tenses. Every answer gets feedback that says why, and every French word can be tapped for its meaning, forms and audio.",
@@ -45,7 +45,7 @@
         ["Grammar reference, word practice, placement test, common traps", "Included", "Included"],
         ["Speaking exercises with pronunciation feedback", "Included", "Included"],
         ["Ask AI about anything in a lesson", "5 questions a day", "50 questions a day"],
-        ["Specialization courses", "No", "13 fields, 117 modules"],
+        ["Specialization courses", "No", "16 fields, 144 modules"],
         ["Stories, with AI feedback on your retellings", "No", "12 stories"],
         ["Conversation practice with an AI character", "No", "36 scenarios, from the <span lang=\"fr\">boulangerie</span> to the notary"],
         ["DELF, DALF and TCF practice papers", "No", "Two timed papers for each of the eight exams"],
@@ -73,7 +73,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "French for your field",
-      "intro": "Thirteen specialization courses of nine modules each, in three stages written for A2, B1–B2 and C1 texts: Foundations, Working vocabulary and Professional.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages written for A2, B1–B2 and C1 texts: Foundations, Working vocabulary and Professional.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -87,7 +87,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

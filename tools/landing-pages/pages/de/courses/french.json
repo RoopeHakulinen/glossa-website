@@ -45,7 +45,7 @@
         ["Grammatikübersicht, Wortschatztraining, Einstufungstest, typische Fallen", "Enthalten", "Enthalten"],
         ["Sprechübungen mit Feedback zur Aussprache", "Enthalten", "Enthalten"],
         ["Fragen an die KI zu allem in einer Lektion", "5 Fragen am Tag", "50 Fragen am Tag"],
-        ["Spezialisierungen", "Nein", "13 Fachgebiete, 117 Module"],
+        ["Spezialisierungen", "Nein", "16 Fachgebiete, 144 Module"],
         ["Geschichten, mit KI-Feedback auf deine Nacherzählung", "Nein", "6 Geschichten"],
         ["Gesprächsübungen mit einer KI-Figur", "Nein", "36 Situationen, von der <span lang=\"fr\">boulangerie</span> bis zum Notar"],
         ["Übungsprüfungen für DELF, DALF und TCF", "Nein", "Zwei Übungsprüfungen mit Zeitlimit für jede der acht Prüfungen"],
@@ -72,7 +72,7 @@
       "type": "list",
       "eyebrow": "Spezialisierungen",
       "heading": "Französisch für dein Fachgebiet",
-      "intro": "Dreizehn Spezialisierungen mit je neun Modulen in drei Etappen: Grundlagen (Texte auf A2-Niveau), Arbeitswortschatz (B1–B2) und Fachniveau (C1).",
+      "intro": "Sechzehn Spezialisierungen mit je neun Modulen in drei Etappen: Grundlagen (Texte auf A2-Niveau), Arbeitswortschatz (B1–B2) und Fachniveau (C1).",
       "items": [
         "Politik und Staat",
         "Recht und juristische Praxis",
@@ -86,7 +86,10 @@
         "Journalismus und Medien",
         "Diplomatie und internationale Beziehungen",
         "Tourismus und Hotellerie",
-        "Sport und Fitness"
+        "Sport und Fitness",
+        "Verkehr und Logistik",
+        "Essen und Kochen",
+        "Leben im Ausland"
       ]
     },
     {

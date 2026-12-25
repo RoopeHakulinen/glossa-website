@@ -43,7 +43,7 @@
         ["Ask AI", "5 questions a day about any exercise or text.", "50 questions a day."],
         ["Practice", "Exercises with audio, and review of the words you learn.", "Conversation practice with an AI character in 36 scenarios, and lessons written on a topic you choose."],
         ["Reading", "The texts in the modules.", "12 stories with AI feedback on your retellings, 19 texts on how Türkiye works (the state, taxes, work, healthcare, renting, residence permits, e-Devlet) and six sets of idioms."],
-        ["Specializations and exams", "Not included.", "13 professional specializations and timed practice papers for the TYS exam."],
+        ["Specializations and exams", "Not included.", "16 specializations and timed practice papers for the TYS exam."],
         ["Offline", "Not included.", "Download modules and stories to use offline."]
       ],
       "note": "Premium is €8.99 a month or €69.99 a year. The Turkish course has no pronunciation feedback or pronunciation practice, as the speech assessment Glossa uses does not cover Turkish."
@@ -60,7 +60,7 @@
     {
       "type": "list",
       "eyebrow": "Specializations",
-      "heading": "13 professional specializations",
+      "heading": "16 specializations",
       "intro": "Each specialization has nine modules in three stages, Foundations, Working vocabulary and Professional, which open as you reach tiers 4, 6 and 8 of the course.",
       "items": [
         "Politics and government",
@@ -75,7 +75,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

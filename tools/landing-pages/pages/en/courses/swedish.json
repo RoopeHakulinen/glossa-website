@@ -1,7 +1,7 @@
 {
   "title": "Swedish course for English speakers, A1 to C1 · Glossa",
   "description": "A complete Swedish course from first words to C1: 75 modules in eight tiers, grammar explained directly and feedback that says why. Free, with Premium extras.",
-  "card": { "title": "Swedish", "text": "75 modules from first words to C1, with grammar explained and 13 professional specializations." },
+  "card": { "title": "Swedish", "text": "75 modules from first words to C1, with grammar explained and 16 specializations." },
   "eyebrow": "Course · Swedish for English speakers",
   "heading": "Learn <em>Swedish</em> from first words to C1.",
   "lead": "Swedish as it is spoken in Sweden, in 75 modules across eight tiers: from pronunciation, <span lang=\"sv\">en</span> and <span lang=\"sv\">ett</span> to the s-passive, nominal style, academic Swedish and the language of law and the housing market. Grammar is explained directly, and every answer gets feedback with a reason.",
@@ -44,7 +44,7 @@
         ["All 75 modules, A1 to C1", "Yes", "Yes"],
         ["Grammar reference, word practice, placement test", "Yes", "Yes"],
         ["Ask AI about any exercise", "5 questions a day", "50 questions a day"],
-        ["13 specialization courses", "No", "Yes"],
+        ["16 specialization courses", "No", "Yes"],
         ["Stories with AI feedback on your retellings", "No", "Yes"],
         ["Conversation practice with an AI character", "No", "Yes"],
         ["Lessons on a topic you choose", "No", "Yes"],
@@ -71,7 +71,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Swedish for your field",
-      "intro": "Thirteen specialization courses, each with nine modules in three stages (foundations, working vocabulary, professional) that open as you reach Tiers 4, 6 and 8 of the core course:",
+      "intro": "Sixteen specialization courses, each with nine modules in three stages (foundations, working vocabulary, professional) that open as you reach Tiers 4, 6 and 8 of the core course:",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -85,7 +85,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

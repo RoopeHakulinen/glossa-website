@@ -1,7 +1,7 @@
 {
   "title": "Learn Dutch from A1 to C1: a full course · Glossa",
-  "description": "A Dutch course for English speakers: 76 modules from first words to C1, grammar explained, feedback that says why, 13 specializations and NT2 practice papers.",
-  "card": { "title": "Dutch", "text": "The standard Dutch of the Netherlands, from first words to C1, with 13 professional specializations." },
+  "description": "A Dutch course for English speakers: 76 modules from first words to C1, grammar explained, feedback that says why, 16 specializations and NT2 practice papers.",
+  "card": { "title": "Dutch", "text": "The standard Dutch of the Netherlands, from first words to C1, with 16 specializations." },
   "eyebrow": "Course · Dutch for English speakers",
   "heading": "Learn <em>Dutch</em> from first words to C1.",
   "lead": "A complete course in the standard Dutch of the Netherlands: 76 modules in eight tiers, with the grammar explained directly, from <span lang=\"nl\">de</span> and <span lang=\"nl\">het</span> to verb clusters, the passive and nominal style. Every answer gets feedback that says why, and every Dutch word can be tapped for its meaning, forms and audio.",
@@ -44,7 +44,7 @@
         ["The course", "All 76 modules, A1 to C1", "The same"],
         ["Grammar reference, word practice, placement test", "Included", "Included"],
         ["Ask AI, the tutor for questions about Dutch", "5 questions a day", "50 questions a day"],
-        ["Specialization courses", "No", "13 fields, 117 modules"],
+        ["Specialization courses", "No", "16 fields, 144 modules"],
         ["Stories, with AI feedback on your retellings", "No", "Included"],
         ["Conversation practice with an AI character", "No", "36 scenarios, from the bakery to the <span lang=\"nl\">notaris</span>"],
         ["Staatsexamen NT2 and inburgeringsexamen A2 practice papers", "No", "Two papers each for Programma I, Programma II and the A2 exam"],
@@ -70,7 +70,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Dutch for your field",
-      "intro": "Thirteen specialization courses of nine modules each, in three stages written for A2, B1–B2 and C1 texts: Foundations, Working vocabulary and Professional.",
+      "intro": "Sixteen specialization courses of nine modules each, in three stages written for A2, B1–B2 and C1 texts: Foundations, Working vocabulary and Professional.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -84,7 +84,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

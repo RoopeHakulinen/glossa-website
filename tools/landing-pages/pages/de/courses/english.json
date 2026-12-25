@@ -44,7 +44,7 @@
         ["Grammatikübersicht, Wortschatztraining, Einstufungstest", "Enthalten", "Enthalten"],
         ["13 Stolperfallen-Sets für Deutschsprachige", "Enthalten", "Enthalten"],
         ["Fragen an die KI zu einem Wort, Satz oder einer Antwort", "5 am Tag", "50 am Tag"],
-        ["13 Spezialisierungen mit 117 Modulen", "Nein", "Enthalten"],
+        ["16 Spezialisierungen mit 144 Modulen", "Nein", "Enthalten"],
         ["Übungsprüfungen für Cambridge, IELTS und TOEFL", "Nein", "Je zwei Übungsprüfungen mit Zeitlimit für sieben Prüfungen, Schreibaufgaben von der KI bewertet"],
         ["Sechs Geschichten, mit KI-Feedback zu deiner Nacherzählung", "Nein", "Enthalten"],
         ["36 Gesprächsübungen mit einer KI-Figur", "Nein", "Geschrieben oder gesprochen"],
@@ -71,7 +71,7 @@
       "type": "list",
       "eyebrow": "Spezialisierungen",
       "heading": "Englisch für deinen Beruf",
-      "intro": "13 Spezialisierungen mit je neun Modulen in drei Stufen: Grundlagen für das Niveau von Stufe 4, Arbeitswortschatz für Stufe 6 und Fachniveau für Stufe 8.",
+      "intro": "16 Spezialisierungen mit je neun Modulen in drei Stufen: Grundlagen für das Niveau von Stufe 4, Arbeitswortschatz für Stufe 6 und Fachniveau für Stufe 8.",
       "items": [
         "Politik und Staat",
         "Recht und juristische Praxis",
@@ -85,7 +85,10 @@
         "Journalismus und Medien",
         "Diplomatie und internationale Beziehungen",
         "Tourismus und Hotellerie",
-        "Sport und Fitness"
+        "Sport und Fitness",
+        "Verkehr und Logistik",
+        "Essen und Kochen",
+        "Leben im Ausland"
       ]
     },
     {

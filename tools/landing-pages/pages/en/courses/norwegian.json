@@ -1,7 +1,7 @@
 {
   "title": "Norwegian course for English speakers, A1 to C1 · Glossa",
   "description": "A complete Norwegian Bokmål course from first words to C1: 76 modules in eight tiers, grammar explained directly, Norskprøven and Bergenstesten papers. Free.",
-  "card": { "title": "Norwegian", "text": "Norwegian Bokmål in 76 modules from first words to C1, with 13 specializations and Norskprøven and Bergenstesten papers." },
+  "card": { "title": "Norwegian", "text": "Norwegian Bokmål in 76 modules from first words to C1, with 16 specializations and Norskprøven and Bergenstesten papers." },
   "eyebrow": "Course · Norwegian for English speakers",
   "heading": "Learn <em>Norwegian</em> from first words to C1.",
   "lead": "Norwegian Bokmål as it is taught to adults in Norway, with the pronunciation of standard East Norwegian, in 76 modules across eight tiers: from pitch accent, the three genders and the present tense to the passives, nominal style, academic Norwegian, the dialects and Nynorsk. Grammar is explained directly, and every answer gets feedback with a reason.",
@@ -45,7 +45,7 @@
         ["Grammar reference, word practice, placement test", "Yes", "Yes"],
         ["12 sets of common traps for English speakers", "Yes", "Yes"],
         ["Ask AI about any exercise", "5 questions a day", "50 questions a day"],
-        ["13 specialization courses", "No", "Yes"],
+        ["16 specialization courses", "No", "Yes"],
         ["12 stories with AI feedback on your retellings", "No", "Yes"],
         ["Conversation practice with an AI character", "No", "Yes"],
         ["Lessons on a topic you choose", "No", "Yes"],
@@ -72,7 +72,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Norwegian for your field",
-      "intro": "Thirteen specialization courses, each with nine modules in three stages (foundations, working vocabulary, professional) that open as you reach Tiers 4, 6 and 8 of the core course:",
+      "intro": "Sixteen specialization courses, each with nine modules in three stages (foundations, working vocabulary, professional) that open as you reach Tiers 4, 6 and 8 of the core course:",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -86,7 +86,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

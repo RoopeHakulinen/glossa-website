@@ -1,7 +1,7 @@
 {
   "title": "Learn Hindi: a full course from Devanagari to C1 · Glossa",
   "description": "A complete Hindi course for English speakers, from the Devanagari script to C1: 78 modules, postpositions, ने and compound verbs explained directly. Free.",
-  "card": { "title": "Hindi", "text": "Standard Hindi from the Devanagari script to C1 in 78 modules, with pronunciation feedback and 13 professional specializations." },
+  "card": { "title": "Hindi", "text": "Standard Hindi from the Devanagari script to C1 in 78 modules, with pronunciation feedback and 16 specializations." },
   "eyebrow": "Course · Hindi for English speakers",
   "heading": "Learn <em>Hindi</em>, from the script to C1.",
   "lead": "A complete course in the standard Hindi of India, written in Devanagari, for English speakers. The first tier is the script and its sounds; after it come gender and agreement, postpositions and the oblique case, the dative constructions, the <span lang=\"hi\">ने</span> construction and compound verbs, one step at a time. Every answer gets feedback that says why, and every Hindi word can be tapped for its forms and meaning.",
@@ -18,7 +18,7 @@
       { "title": "7 · Upper intermediate", "text": "Word formation, formal address, echo words, verb government, official Hindi." },
       { "title": "8 · Advanced", "text": "Tense and aspect, word order and particles, Hindi and Urdu, spoken Hindi, literature." }
     ],
-    "note": "78 modules in eight tiers, plus 13 professional specializations with 117 more modules."
+    "note": "78 modules in eight tiers, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -45,7 +45,7 @@
         ["Grammar reference, word practice, placement test", "Included", "Included"],
         ["Common traps for English speakers", "12 sets", "Included"],
         ["Ask AI questions", "5 a day", "50 a day"],
-        ["Specialization courses", "—", "13 courses with 117 modules"],
+        ["Specialization courses", "—", "16 courses with 144 modules"],
         ["Stories", "—", "12 stories, with AI feedback on your retellings"],
         ["Conversation practice", "—", "36 scenarios with an AI character, typed or spoken"],
         ["Lessons on a topic you choose", "—", "Included"],
@@ -60,7 +60,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Hindi for your field",
-      "intro": "Thirteen specialization courses, each with nine modules in three stages: Foundations written for learners at Tier 4, Working vocabulary at Tier 6, and Professional at Tier 8.",
+      "intro": "Sixteen specialization courses, each with nine modules in three stages: Foundations written for learners at Tier 4, Working vocabulary at Tier 6, and Professional at Tier 8.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -74,7 +74,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

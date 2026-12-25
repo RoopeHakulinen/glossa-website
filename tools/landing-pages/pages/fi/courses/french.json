@@ -45,7 +45,7 @@
         ["Kielioppiosio, sanaharjoittelu, tasotesti ja yleiset sudenkuopat", "Mukana", "Mukana"],
         ["Puhetehtävät ja palaute ääntämisestä", "Mukana", "Mukana"],
         ["Kysy tekoälyltä mistä tahansa oppitunnin kohdasta", "5 kysymystä päivässä", "50 kysymystä päivässä"],
-        ["Ammatilliset erikoisalat", "Ei", "13 alaa, 117 moduulia"],
+        ["Ammatilliset erikoisalat", "Ei", "16 alaa, 144 moduulia"],
         ["Tarinat ja tekoälyn palaute uudelleenkerronnasta", "Ei", "6 tarinaa"],
         ["Keskusteluharjoitukset tekoälyhahmon kanssa", "Ei", "36 tilannetta, leipomosta notaarin vastaanotolle"],
         ["DELF-, DALF- ja TCF-harjoituskokeet", "Ei", "Kaksi ajastettua koetta kuhunkin kahdeksaan tutkintoon"],
@@ -73,7 +73,7 @@
       "type": "list",
       "eyebrow": "Erikoisalat",
       "heading": "Ranskaa omalle alallesi",
-      "intro": "Kolmetoista ammatillista erikoisalaa, kussakin yhdeksän moduulia kolmessa vaiheessa: Perusteet (A2-tason tekstit), Työsanasto (B1–B2) ja Ammattitaso (C1).",
+      "intro": "Kuusitoista erikoisalaa, kussakin yhdeksän moduulia kolmessa vaiheessa: Perusteet (A2-tason tekstit), Työsanasto (B1–B2) ja Ammattitaso (C1).",
       "items": [
         "Politiikka ja hallinto",
         "Juridiikka ja lakityö",
@@ -87,7 +87,10 @@
         "Journalismi ja media",
         "Diplomatia ja kansainväliset suhteet",
         "Matkailu ja hotelliala",
-        "Urheilu ja kuntoilu"
+        "Urheilu ja kuntoilu",
+        "Liikenne ja logistiikka",
+        "Ruoka ja ruoanlaitto",
+        "Asuminen ulkomailla"
       ]
     },
     {

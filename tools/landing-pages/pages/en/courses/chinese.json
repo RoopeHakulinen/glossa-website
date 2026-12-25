@@ -44,7 +44,7 @@
         ["The course", "All 80 modules, from pinyin to HSK 7–9, with the grammar reference, word practice and the placement test", "Everything in Free"],
         ["Ask AI", "5 questions a day about any word, sentence or answer", "50 questions a day"],
         ["Pronunciation", "Pronunciation feedback in the course's speaking exercises", "Also practice on sentences you type yourself"],
-        ["Specializations", "", "13 professional courses, from law to medicine"],
+        ["Specializations", "", "16 courses, from law to medicine"],
         ["Exam practice", "", "Two timed HSK practice papers at each level, from HSK 1 to HSK 7–9"],
         ["Reading and speaking", "", "Stories with AI feedback on your retellings, 36 conversation scenarios with an AI character, lessons on a topic you choose"],
         ["More", "", "Texts on how China works, idioms, offline download"]
@@ -70,7 +70,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Chinese for your field",
-      "intro": "Thirteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
+      "intro": "Sixteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -84,7 +84,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

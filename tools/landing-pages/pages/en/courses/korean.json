@@ -3,7 +3,7 @@
   "description": "A free Korean course for English speakers from Hangul to advanced: 80 modules that follow TOPIK 1 to 6, with speech levels and honorifics taught in order.",
   "card": {
     "title": "Korean",
-    "text": "From Hangul to advanced Korean in 80 modules that follow TOPIK 1 to 6, with 13 professional specializations and TOPIK papers."
+    "text": "From Hangul to advanced Korean in 80 modules that follow TOPIK 1 to 6, with 16 specializations and TOPIK papers."
   },
   "eyebrow": "Course · Korean for English speakers",
   "heading": "Learn <em>Korean</em>, from Hangul to TOPIK 6.",
@@ -46,7 +46,7 @@
         "text": "Literary grammar, older speech levels, idioms, spoken Korean, dialects, literature."
       }
     ],
-    "note": "80 modules in eight tiers that follow TOPIK 1 to 6, plus 13 professional specializations with 117 more modules."
+    "note": "80 modules in eight tiers that follow TOPIK 1 to 6, plus 16 specializations with 144 more modules."
   },
   "sections": [
     {
@@ -109,7 +109,7 @@
         [
           "Specializations",
           "—",
-          "13 professional courses, 117 modules"
+          "16 courses, 144 modules"
         ],
         [
           "Exam practice",
@@ -143,7 +143,7 @@
       "type": "list",
       "eyebrow": "Specializations",
       "heading": "Korean for your field",
-      "intro": "Thirteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
+      "intro": "Sixteen specialization courses, nine modules each, in three stages: Foundations after Tier 3, Working vocabulary after Tier 5 and Professional after Tier 7. Each teaches the vocabulary and register of one field.",
       "items": [
         "Politics and government",
         "Law and legal practice",
@@ -157,7 +157,10 @@
         "Journalism and media",
         "Diplomacy and international relations",
         "Tourism and hospitality",
-        "Sports and fitness"
+        "Sports and fitness",
+        "Transport and logistics",
+        "Food and cooking",
+        "Living abroad"
       ]
     },
     {

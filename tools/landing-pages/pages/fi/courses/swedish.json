@@ -44,7 +44,7 @@
         ["Kaikki 75 moduulia, A1–C1", "Kyllä", "Kyllä"],
         ["Kielioppiopas, sanaharjoittelu, tasotesti", "Kyllä", "Kyllä"],
         ["Kysy tekoälyltä mistä tahansa tehtävästä", "5 kysymystä päivässä", "50 kysymystä päivässä"],
-        ["13 erikoisalakurssia", "Ei", "Kyllä"],
+        ["16 erikoisalakurssia", "Ei", "Kyllä"],
         ["Tarinat ja tekoälyn palaute uudelleenkerronnasta", "Ei", "Kyllä"],
         ["Keskusteluharjoitukset tekoälyhahmon kanssa", "Ei", "Kyllä"],
         ["Oppitunnit itse valitsemastasi aiheesta", "Ei", "Kyllä"],
@@ -71,7 +71,7 @@
       "type": "list",
       "eyebrow": "Erikoisalat",
       "heading": "Ruotsia omalle alallesi",
-      "intro": "Kolmetoista erikoisalakurssia, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa (perusteet, työsanasto, ammattitaso). Vaiheet avautuvat, kun pääkurssissa pääset tasoille 4, 6 ja 8:",
+      "intro": "Kuusitoista erikoisalakurssia, joissa kussakin on yhdeksän moduulia kolmessa vaiheessa (perusteet, työsanasto, ammattitaso). Vaiheet avautuvat, kun pääkurssissa pääset tasoille 4, 6 ja 8:",
       "items": [
         "Politiikka ja hallinto",
         "Juridiikka ja lakityö",
@@ -85,7 +85,10 @@
         "Journalismi ja media",
         "Diplomatia ja kansainväliset suhteet",
         "Matkailu ja hotelliala",
-        "Urheilu ja kuntoilu"
+        "Urheilu ja kuntoilu",
+        "Liikenne ja logistiikka",
+        "Ruoka ja ruoanlaitto",
+        "Asuminen ulkomailla"
       ]
     },
     {

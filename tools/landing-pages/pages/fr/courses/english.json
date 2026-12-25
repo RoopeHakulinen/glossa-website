@@ -44,7 +44,7 @@
         ["Le cours", "Les 76 modules en huit paliers, de A1 à C1", "Identique"],
         ["Grammaire de référence, révision du vocabulaire, test de positionnement", "Inclus", "Inclus"],
         ["Questions à l’IA sur un mot, une phrase ou une réponse", "5 questions par jour", "50 questions par jour"],
-        ["Spécialisations professionnelles", "Non", "13 spécialisations, 117 modules au total"],
+        ["Spécialisations professionnelles", "Non", "16 spécialisations, 144 modules au total"],
         ["Histoires et conversation", "Non", "6 histoires avec l’avis de l’IA sur votre restitution et 36 conversations avec un personnage IA"],
         ["Examens blancs IELTS, TOEFL et Cambridge", "Non", "Chronométrés, expression écrite évaluée par l’IA"],
         ["Textes sur le fonctionnement des États-Unis et du Royaume-Uni, expressions idiomatiques", "Non", "Inclus"],
@@ -70,7 +70,7 @@
     {
       "type": "list",
       "eyebrow": "Spécialités",
-      "heading": "13 cours d’anglais professionnel",
+      "heading": "16 cours d’anglais professionnel",
       "intro": "Chaque spécialisation compte neuf modules en trois étapes, écrites pour le niveau des paliers 4, 6 et 8 du cours principal : les bases, le vocabulaire de travail et le niveau professionnel.",
       "items": [
         "Politique et gouvernement",
@@ -85,7 +85,10 @@
         "Journalisme et médias",
         "Diplomatie et relations internationales",
         "Tourisme et hôtellerie",
-        "Sport et remise en forme"
+        "Sport et remise en forme",
+        "Transport et logistique",
+        "Cuisine et alimentation",
+        "Vivre à l’étranger"
       ]
     },
     {

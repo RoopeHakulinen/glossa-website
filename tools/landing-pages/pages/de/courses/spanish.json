@@ -1,7 +1,7 @@
 {
   "title": "Spanisch lernen für Deutschsprachige, A1 bis C1 · Glossa",
   "description": "Ein Spanischkurs auf Deutsch von A1 bis C1: 78 Module in acht Stufen, Grammatik im Vergleich zum Deutschen und Feedback mit Begründung. Der Kurs ist kostenlos.",
-  "card": { "title": "Spanisch", "text": "Kastilisches Spanisch von den ersten Wörtern bis C1, auf Deutsch erklärt, mit 13 beruflichen Fachgebieten." },
+  "card": { "title": "Spanisch", "text": "Kastilisches Spanisch von den ersten Wörtern bis C1, auf Deutsch erklärt, mit 16 Fachgebieten." },
   "eyebrow": "Kurs · Spanisch für Deutschsprachige",
   "heading": "Spanisch lernen, mit der Grammatik <em>auf Deutsch erklärt</em>.",
   "lead": "Ein vollständiger Kurs im kastilischen Spanisch Spaniens, von der Aussprache bis C1. Die Erklärungen sind auf Deutsch und vergleichen die Grammatik mit dem Deutschen: <span lang=\"es\">ser</span> und <span lang=\"es\">estar</span>, die Vergangenheitszeiten, der <span lang=\"es\">subjuntivo</span>, die Objektpronomen. Übersetzt wird in beide Richtungen.",
@@ -42,7 +42,7 @@
       "rows": [
         ["Hauptkurs", "Alle 78 Module von A1 bis C1, mit Grammatikübersicht, Wortschatztraining und Einstufungstest", "Dasselbe"],
         ["Fragen an die KI", "5 Fragen am Tag", "50 Fragen am Tag"],
-        ["Berufliche Fachgebiete", "—", "13 Fachgebiete mit zusammen 117 Modulen"],
+        ["Berufliche Fachgebiete", "—", "16 Fachgebiete mit zusammen 144 Modulen"],
         ["Lesen und Sprechen", "—", "6 Geschichten mit KI-Feedback auf deine Nacherzählung, 36 Gespräche mit einer KI-Figur, Lektionen zu einem Thema deiner Wahl"],
         ["Prüfungen", "—", "DELE-Übungsprüfungen mit Zeitlimit für A1 bis C2"],
         ["Landeskunde und Redewendungen", "—", "Texte dazu, wie Spanien funktioniert, von Wahlen bis zur Wohnungssuche, und Redewendungen"],
@@ -53,7 +53,7 @@
     {
       "type": "list",
       "eyebrow": "Fachgebiete",
-      "heading": "13 Fachgebiete für Spanisch im Beruf",
+      "heading": "16 Fachgebiete für Spanisch im Beruf",
       "intro": "Jedes Fachgebiet hat neun Module in drei Etappen, jede für ein Niveau des Hauptkurses geschrieben: Grundlagen für Stufe 4, Arbeitswortschatz für Stufe 6 und Fachniveau für Stufe 8.",
       "items": [
         "Politik und Staat",
@@ -68,7 +68,10 @@
         "Journalismus und Medien",
         "Diplomatie und internationale Beziehungen",
         "Tourismus und Hotellerie",
-        "Sport und Fitness"
+        "Sport und Fitness",
+        "Verkehr und Logistik",
+        "Essen und Kochen",
+        "Leben im Ausland"
       ]
     },
     {

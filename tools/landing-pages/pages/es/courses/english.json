@@ -44,7 +44,7 @@
         ["El curso", "Los 76 módulos en ocho fases, del A1 al C1", "Lo mismo"],
         ["Gramática de referencia, práctica de vocabulario, prueba de nivel", "Incluido", "Incluido"],
         ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
-        ["Cursos de especialización", "No", "13 cursos con 117 módulos en total"],
+        ["Cursos de especialización", "No", "16 cursos con 144 módulos en total"],
         ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 36 conversaciones con un personaje de IA"],
         ["Exámenes de práctica IELTS, TOEFL y Cambridge", "No", "Con tiempo, expresión escrita calificada por IA"],
         ["Textos sobre cómo funcionan Estados Unidos y el Reino Unido, expresiones idiomáticas", "No", "Incluido"],
@@ -70,7 +70,7 @@
     {
       "type": "list",
       "eyebrow": "Especializaciones",
-      "heading": "13 cursos de inglés profesional",
+      "heading": "16 cursos de inglés profesional",
       "intro": "Cada curso de especialización tiene nueve módulos en tres etapas, escritas para el nivel de las fases 4, 6 y 8 del curso principal: fundamentos, vocabulario de trabajo y nivel profesional.",
       "items": [
         "Política y gobierno",
@@ -85,7 +85,10 @@
         "Periodismo y medios",
         "Diplomacia y relaciones internacionales",
         "Turismo y hotelería",
-        "Deporte y fitness"
+        "Deporte y fitness",
+        "Transporte y logística",
+        "Comida y cocina",
+        "Vivir en el extranjero"
       ]
     },
     {
