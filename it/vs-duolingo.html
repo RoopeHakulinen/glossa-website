@@ -294,6 +294,23 @@
         width: 18px;
         height: 18px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .cta-row {
         display: flex;
         flex-wrap: wrap;
@@ -636,14 +653,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -680,6 +698,7 @@
       }
     </style>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -734,6 +753,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Svedese, russo, spagnolo, francese, tedesco, italiano, portoghese brasiliano, finlandese, giapponese, ucraino, olandese, polacco, arabo, cinese, georgiano, turco, coreano, greco, hindi, danese, norvegese, indonesiano e swahili per chi parla inglese, inglese insegnato in inglese, inglese, finlandese, francese, tedesco, polacco, spagnolo, svedese, turco e ucraino per chi parla russo, inglese, spagnolo, francese, olandese e italiano per chi parla tedesco, inglese, spagnolo, svedese, tedesco e francese per chi parla finlandese, inglese, spagnolo, giapponese, tedesco, italiano e francese per chi parla portoghese brasiliano, inglese, spagnolo, francese, tedesco e portoghese brasiliano per chi parla italiano, inglese, italiano, portoghese brasiliano, francese, tedesco, coreano e giapponese per chi parla spagnolo, inglese, spagnolo, italiano, tedesco e portoghese brasiliano per chi parla francese, inglese, finlandese, francese, tedesco, polacco, spagnolo e svedese per chi parla ucraino, danese e norvegese per chi parla svedese, danese e svedese per chi parla norvegese, norvegese e svedese per chi parla danese, inglese, giapponese e coreano per chi parla indonesiano, inglese, giapponese, coreano, tedesco e cinese per chi parla vietnamita, inglese e tedesco per chi parla turco, inglese, coreano e cinese per chi parla giapponese, inglese, giapponese e cinese per chi parla coreano, inglese, giapponese e coreano per chi parla cinese, inglese per chi parla hindi, e inglese, tedesco, francese e turco per chi parla arabo. Gratis.</p>
           </div>
 
@@ -864,6 +887,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+            <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+            <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+          </p>
         </div>
       </section>
     </main>

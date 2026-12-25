@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Glossa an official NT2 preparation course?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa is not connected with the CvTE or DUO. The papers follow the published descriptions of the exams, with original content. The CvTE's own practice environment (oefenexamens) on staatsexamensnt2.nl shows the current format."}},{"@type":"Question","name":"Programma I or Programma II?","acceptedAnswer":{"@type":"Answer","text":"Programma I is at B1 and Programma II at B2. For inburgering, your municipality's plan names which one you take. The authorities that decide on inburgering and naturalisation set the other conditions."}},{"@type":"Question","name":"Do I need the A2 exam or the Staatsexamen?","acceptedAnswer":{"@type":"Answer","text":"That depends on which act applies to you and what you apply for; Mijn Inburgering shows which exams you take. Under the Wet inburgering 2013 the language exams are at A2; in the B1 route of the 2021 act they are the Staatsexamen NT2. Glossa has papers for both."}},{"@type":"Question","name":"What is free?","acceptedAnswer":{"@type":"Answer","text":"The whole Dutch course from A1 to C1, the grammar reference, word practice and the placement test are free. The NT2 and A2 practice papers, conversation practice, stories and the other extras are part of Premium."}},{"@type":"Question","name":"Does Glossa prepare me for the speaking part?","acceptedAnswer":{"@type":"Answer","text":"Not with a practice paper. The course's speaking exercises give pronunciation feedback, and the conversation practice in Premium is practice in answering freely, but neither is rated like the exam."}},{"@type":"Question","name":"I speak German. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dutch for German speakers has the same NT2 and A2 papers, with the instructions and explanations in German: NT2 auf Deutsch."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The Dutch course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available for German speakers.</p>
           </div>
           <div class="demo" role="group" aria-label="From practice paper 1, Programma I reading">
@@ -1036,6 +1059,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

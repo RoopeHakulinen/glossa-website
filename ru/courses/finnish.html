@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Финский язык для русскоговорящих, от A1 до C1","description":"Курс финского от первых слов до C1 с объяснениями на русском: 76 модулей, падежи, чередование согласных, сравнение с русским, разговорный финский. Бесплатно.","url":"https://glossa.study/ru/courses/finnish","teaches":"Финский","inLanguage":"ru","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс действительно бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Все 76 модулей от A1 до C1, справочник по грамматике, тренировка слов, типичные ловушки и тест на уровень бесплатны, плюс 5 вопросов «Спросить ИИ» в день. Premium добавляет материалы из таблицы выше."}},{"@type":"Question","name":"Я уже немного знаю финский. Нужно начинать с самого начала?","acceptedAnswer":{"@type":"Answer","text":"Нет. Тест на уровень подскажет, с чего начать, а открыть можно любую ступень."}},{"@type":"Question","name":"Объяснения действительно на русском?","acceptedAnswer":{"@type":"Answer","text":"Да: задания, объяснения грамматики и разбор ответов написаны по-русски, а грамматика сравнивается с русской. Финский текст остаётся финским, и на каждое слово можно нажать."}},{"@type":"Question","name":"Поможет ли курс подготовиться к YKI?","acceptedAnswer":{"@type":"Answer","text":"Курс доходит до C1, а в Premium есть пробные варианты YKI на всех трёх уровнях для чтения, аудирования и письма. Они не могут сказать, сдадите ли вы экзамен и какую оценку получите. Подробнее — на странице о YKI."}},{"@type":"Question","name":"Есть ли курс с объяснениями на английском?","acceptedAnswer":{"@type":"Answer","text":"Да, Finnish for English speakers с теми же ступенями."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Весь курс бесплатный: все 76 модулей, справочник по грамматике, тренировка слов и тест на уровень. Специализации, рассказы, разговорная практика, пробные варианты YKI и другие дополнения входят в Premium: 8,99 € в месяц или 69,99 € в год.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: восемь ступеней, 76 модулей">
@@ -1007,6 +1030,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

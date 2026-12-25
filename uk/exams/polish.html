@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Glossa — офіційний курс підготовки до сертифікатного іспиту?","acceptedAnswer":{"@type":"Answer","text":"Ні. Glossa не пов'язана ні з Державною комісією, ні з екзаменаційними центрами. Варіанти відповідають опублікованій структурі іспиту, а зміст у них оригінальний. Комісія публікує зразки тестів і варіанти минулих сесій на certyfikatpolski.pl; попрацюйте і з ними."}},{"@type":"Question","name":"Який рівень потрібен для громадянства?","acceptedAnswer":{"@type":"Answer","text":"B1 або вищий. Про визнання польським громадянином вирішує воєвода, і крім сертифіката є інші умови; на запитання про них відповідає воєводське управління (urząd wojewódzki)."}},{"@type":"Question","name":"Чи має сертифікат термін дії?","acceptedAnswer":{"@type":"Answer","text":"Ні. У сертифікаті зазначено складений рівень, і він не має терміну дії. Якщо іспит не складено, його можна складати знову на наступній сесії."}},{"@type":"Question","name":"Що безкоштовно?","acceptedAnswer":{"@type":"Answer","text":"Увесь курс польської для україномовних від A1 до C1, граматичний довідник і тренування слів безкоштовні. Пробні варіанти, ідіоми та інші доповнення входять у Premium."}},{"@type":"Question","name":"Де подивитися сам курс?","acceptedAnswer":{"@type":"Answer","text":"На сторінці курсу польської для україномовних: ступені, модулі й те, що входить у Premium."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Курс польської безкоштовний. Пробні варіанти входять у Premium, 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="З пробного варіанта B1 № 1, читання">
@@ -985,6 +1008,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

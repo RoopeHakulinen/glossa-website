@@ -2,7 +2,7 @@
 
 > Glossa is a language course app for serious learners: complete courses from first words to C1, with grammar explained directly, over 5,000 exercises per full course with feedback that says why an answer is right or wrong, and every word inspectable (meaning, forms, examples, audio). There is no gamification: no streaks, points, leagues, badges or mascots. The whole course is free; Premium costs €8.99 a month or €69.99 a year.
 
-Glossa is made by Glossa, Finland. The app runs in the browser at https://app.glossa.study and can be installed like an app. Sign in with Google. Contact: support@glossa.study. Minimum age: 16.
+Glossa is made by Glossa, Finland. The app runs in the browser at https://app.glossa.study, on iPhone and iPad from the App Store (https://apps.apple.com/app/id6851159744) and on Android from Google Play (https://play.google.com/store/apps/details?id=study.glossa.app). Sign in with Google or Apple. Contact: support@glossa.study. Minimum age: 16.
 
 ## Courses
 

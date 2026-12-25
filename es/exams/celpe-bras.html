@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Glossa tiene relación con el Inep?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa no está afiliada al Inep ni a los ministerios de Brasil. Los exámenes siguen las descripciones que publica el Inep, con contenido original. El Inep publica en su sitio una colección comentada de tareas y exámenes anteriores."}},{"@type":"Question","name":"¿Qué nivel voy a obtener?","acceptedAnswer":{"@type":"Answer","text":"Glossa no puede decirlo. El nivel depende de la más baja de tus notas escrita y oral, y los exámenes de práctica cubren solo la parte escrita y no dan nota."}},{"@type":"Question","name":"Hablo español. ¿Me sirve escribir en portuñol?","acceptedAnswer":{"@type":"Answer","text":"No. Las tareas se escriben en portugués de Brasil, y la IA las califica según la norma brasileña. El curso dedica módulos y series de trampas justamente a los errores típicos del hispanohablante."}},{"@type":"Question","name":"¿Sirve para exámenes de portugués de Portugal?","acceptedAnswer":{"@type":"Answer","text":"No. El Celpe-Bras certifica el portugués de Brasil, igual que el curso. Los certificados CAPLE de la Universidad de Lisboa evalúan el portugués europeo y no se incluyen."}},{"@type":"Question","name":"¿Qué es gratis?","acceptedAnswer":{"@type":"Answer","text":"Todo el curso de portugués de Brasil del A1 al C1, la referencia gramatical, la práctica de vocabulario y la prueba de nivel son gratis. Los exámenes de práctica del Celpe-Bras forman parte de Premium. Consulta la página del curso."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">El curso de portugués de Brasil es gratis. Los exámenes de práctica forman parte de Premium, que cuesta 8,99 € al mes o 69,99 € al año. También disponible para angloparlantes y para quienes hablan italiano o francés.</p>
           </div>
           <div class="demo" role="group" aria-label="Del examen de práctica 1, tarea 1 (el audio del reportaje, aquí como texto)">
@@ -981,6 +1004,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

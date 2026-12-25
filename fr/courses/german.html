@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Cours d’allemand pour francophones, de A1 à C1","description":"Cours gratuit d’allemand expliqué en français, de A1 à C1 en 48 modules, centré sur ce qui est nouveau pour un francophone : les cas et l’ordre des mots.","url":"https://glossa.study/fr/courses/german","teaches":"Allemand","inLanguage":"fr","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le cours d’allemand est-il vraiment gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les 48 modules de A1 à C1, la grammaire de référence, la révision du vocabulaire, le test de positionnement et les séries de pièges courants sont gratuits, sans limite de leçons. Premium ajoute les extras du tableau."}},{"@type":"Question","name":"Faut-il connaître l’anglais pour suivre le cours ?","acceptedAnswer":{"@type":"Answer","text":"Non. Tout est expliqué en français, et la grammaire est comparée au français, pas à l’anglais."}},{"@type":"Question","name":"Comment le cours aborde-t-il les cas et l’ordre des mots ?","acceptedAnswer":{"@type":"Answer","text":"Pas à pas. L’ordre des mots vient d’abord (le verbe en deuxième position au palier 2), puis l’accusatif et le datif au palier 3, le verbe en fin de subordonnée et les terminaisons de l’adjectif au palier 5, le génitif au palier 6. Chaque fois, le cours part de la phrase française et montre ce qui change, par exemple pourquoi « je l’aide » devient Ich helfe ihm, au datif."}},{"@type":"Question","name":"Pourquoi 48 modules et pas 40, comme les cours d’italien et d’espagnol pour francophones ?","acceptedAnswer":{"@type":"Answer","text":"Parce que l’allemand est plus loin du français : on comprend peu d’allemand écrit le premier jour, et les cas, l’ordre des mots et les terminaisons de l’adjectif demandent plus de place."}},{"@type":"Question","name":"Quel allemand enseigne-t-il, et jusqu’à quel niveau ?","acceptedAnswer":{"@type":"Answer","text":"L’allemand standard d’Allemagne, avec l’orthographe réformée, jusqu’au C1. L’usage de l’Autriche et de la Suisse apparaît dans des notes et dans un module du dernier palier."}},{"@type":"Question","name":"Je connais déjà un peu d’allemand. Dois-je commencer à zéro ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le test de positionnement vous indique par quel palier commencer."}},{"@type":"Question","name":"Sert-il à préparer le Goethe-Zertifikat ou le TestDaF ?","acceptedAnswer":{"@type":"Answer","text":"Le cours couvre la grammaire et le vocabulaire de A1 à C1, et Premium ajoute des examens blancs chronométrés pour le Goethe-Zertifikat de tous les niveaux et pour le TestDaF. Ils ne comprennent pas l’épreuve orale et ne donnent ni note ni niveau TDN : c’est un entraînement, pas une prévision de votre résultat."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Le cours complet, la grammaire de référence, la révision du vocabulaire et le test de positionnement sont gratuits. Les examens blancs Goethe et TestDaF et les autres extras font partie de Premium, à 8,99 € par mois ou 69,99 € par an.</p>
           </div>
           <div class="demo" role="group" aria-label="Le cours : 8 paliers, 48 modules">
@@ -1008,6 +1031,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

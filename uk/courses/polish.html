@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Польська мова для україномовних, A1–C1","description":"Курс польської від A1 до C1 з поясненнями українською: 40 модулів про те, чим польська відрізняється від української, слова-пастки й пробні іспити B1 і B2.","url":"https://glossa.study/uk/courses/polish","teaches":"Польська","inLanguage":"uk","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс справді безкоштовний?","acceptedAnswer":{"@type":"Answer","text":"Так. Усі 40 модулів, граматичний довідник, тренування слів і тест на рівень безкоштовні, разом із 5 запитаннями до ШІ на день. Premium додає пробні іспити, ідіоми та інше, що перелічено вище."}},{"@type":"Question","name":"Чому в курсі 40 модулів, а не 76, як у курсі для англомовних?","acceptedAnswer":{"@type":"Answer","text":"Бо україномовному не треба пояснювати з нуля відмінки, вид дієслова чи дієслова руху. Курс так само веде до C1, але зосереджується на тому, чим польська відрізняється від української."}},{"@type":"Question","name":"Я вже трохи знаю польську. Треба починати спочатку?","acceptedAnswer":{"@type":"Answer","text":"Ні. Тест на рівень визначить, з якого ступеня почати."}},{"@type":"Question","name":"Чи підготує курс до іспиту B1 для громадянства?","acceptedAnswer":{"@type":"Answer","text":"Курс навчає польської до C1, а Premium додає пробні іспити B1 і B2 на час. У них немає усної частини, а аудіювання, читання й граматика коротші, ніж на справжньому іспиті. Подробиці на сторінці іспиту."}},{"@type":"Question","name":"Чи є в Glossa інші курси для україномовних?","acceptedAnswer":{"@type":"Answer","text":"Так: англійська, іспанська, німецька, фінська, французька і шведська від A1 до C1, усі з поясненнями українською."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Увесь курс безкоштовний: 40 модулів, граматичний довідник, тренування слів і тест на рівень. Пробні іспити та ідіоми входять у Premium, 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: вісім ступенів, 40 модулів">
@@ -970,6 +993,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

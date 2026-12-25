@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Французька мова для україномовних, A1–C1","description":"Французька від перших слів до C1 з поясненнями українською: 76 модулів, граматика в порівнянні з українською, пробні іспити DELF, DALF і TCF. Курс безкоштовний.","url":"https://glossa.study/uk/courses/french","teaches":"Французька","inLanguage":"uk","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс справді безкоштовний?","acceptedAnswer":{"@type":"Answer","text":"Так. Усі 76 модулів від A1 до C1, граматичний довідник, тренування слів, типові пастки й тест на рівень безкоштовні, разом із 5 запитаннями до ШІ на день. Premium додає доповнення з таблиці вище."}},{"@type":"Question","name":"Я вже трохи знаю французьку. Треба починати з нуля?","acceptedAnswer":{"@type":"Answer","text":"Ні. Тест на рівень підкаже, з якого місця курсу почати."}},{"@type":"Question","name":"Якої французької навчає курс?","acceptedAnswer":{"@type":"Answer","text":"Стандартної французької мови Франції. На ступені 8 є модулі про розмовну французьку і про французьку мову в Бельгії, Швейцарії, Квебеку й Африці: septante, nonante, souper."}},{"@type":"Question","name":"Чи допоможе курс із посвідкою на проживання чи громадянством у Франції?","acceptedAnswer":{"@type":"Answer","text":"Курс веде до C1, а в Premium є по два пробні варіанти TCF IRN, тесту, яким підтверджують знання французької для посвідки на проживання й громадянства, з аудіюванням, читанням і письмом. Говоріння в них немає, і рівня варіант не показує. Подробиці на сторінці іспитів."}},{"@type":"Question","name":"Чим цей курс відрізняється від курсу французької для англомовних?","acceptedAnswer":{"@type":"Answer","text":"Французький матеріал і пробні іспити ті самі, а пояснення написано українською, і вони порівнюють французьку граматику з українською. Англійської чи російської знати не потрібно."}},{"@type":"Question","name":"Чи є в Glossa інші курси для україномовних?","acceptedAnswer":{"@type":"Answer","text":"Так: англійська, іспанська, німецька, польська, фінська і шведська для україномовних, усі з поясненнями українською."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Увесь курс безкоштовний: усі 76 модулів, граматичний довідник, тренування слів і тест на рівень. Спеціалізації, оповідання, розмовна практика, пробні іспити DELF, DALF, TCF і TCF IRN та інші доповнення входять у Premium, 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: вісім ступенів, 76 модулів">
@@ -1021,6 +1044,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

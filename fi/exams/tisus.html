@@ -292,6 +292,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -628,14 +645,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -785,6 +803,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Onko Glossa virallinen YKI-, Tisus- tai sfi-valmennus?","acceptedAnswer":{"@type":"Answer","text":"Ei ole. Glossalla ei ole yhteyttä Opetushallitukseen, Jyväskylän yliopistoon, Tukholman yliopistoon eikä Skolverketiin. Harjoituskokeet noudattavat julkaistuja koekuvauksia, ja aineisto on Glossan omaa."}},{"@type":"Question","name":"Kumpi koe minun pitäisi tehdä?","acceptedAnswer":{"@type":"Answer","text":"Suomen kansalaisuutta ja julkishallinnon ruotsin taitoa varten tarvitset YKI-todistuksen, Ruotsissa opiskelua varten Tisuksen. Tisus osoittaa, että ruotsisi riittää opiskeluun ruotsalaisessa korkeakoulussa. Sfi-kokeet tehdään vain sfi-opetuksessa Ruotsissa kurssin lopussa, eikä niihin voi ilmoittautua erikseen."}},{"@type":"Question","name":"Paljonko ruotsin YKI-keskitaso maksaa?","acceptedAnswer":{"@type":"Answer","text":"Koko testi maksaa 190 euroa (tarkistettu marraskuussa 2026). Testiin ilmoittaudutaan Opetushallituksen ilmoittautumisjärjestelmässä."}},{"@type":"Question","name":"Mikä on maksutonta?","acceptedAnswer":{"@type":"Answer","text":"Koko ruotsin kurssi A1-tasolta C1-tasolle, kielioppiopas ja sanaharjoittelu ovat maksuttomia. Harjoituskokeet, erikoisalakurssit, keskusteluharjoitukset, tarinat ja muut lisäosat kuuluvat Premiumiin."}},{"@type":"Question","name":"Tekeekö Glossa harjoituskokeita ylioppilastutkinnon ruotsiin?","acceptedAnswer":{"@type":"Answer","text":"Ei. Ylioppilastutkinnon ruotsin koe on eri koe."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -831,6 +850,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Ruotsin kurssi on maksuton. Harjoituskokeet kuuluvat Premiumiin, 8,99 € kuukaudessa tai 69,99 € vuodessa.</p>
           </div>
           <div class="demo" role="group" aria-label="Tisus-harjoituskokeesta 1, luetun ymmärtäminen">
@@ -1064,6 +1087,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Aloita maksutta<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fi.png" alt="Hanki se Google Playsta" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

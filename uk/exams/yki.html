@@ -292,6 +292,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -628,14 +645,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -785,6 +803,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Це офіційна підготовка до YKI?","acceptedAnswer":{"@type":"Answer","text":"Ні. Glossa не пов'язана ні з Національним агентством з питань освіти Фінляндії, ні з Університетом Ювяскюля. Варіанти відповідають опублікованим описам іспиту, а їхній зміст оригінальний."}},{"@type":"Question","name":"Який рівень потрібен для громадянства?","acceptedAnswer":{"@type":"Answer","text":"Середній (keskitaso), з оцінкою не нижче 3 в одній із пар вище. Рішення про громадянство ухвалює Міграційна служба Фінляндії (Migri), вона ж встановлює решту умов."}},{"@type":"Question","name":"Завдання теж українською?","acceptedAnswer":{"@type":"Answer","text":"Інструкції й пояснення — українською, а тексти, записи й запитання — фінською, як на іспиті. Відповіді на відкриті запитання й тексти в частині «Письмо» ви пишете фінською."}},{"@type":"Question","name":"Що безкоштовно?","acceptedAnswer":{"@type":"Answer","text":"Увесь курс фінської від A1 до C1, граматичний довідник і тренування слів безкоштовні. Пробні варіанти YKI, розмовна практика, оповідання та інші доповнення входять у Premium. Подробиці на сторінці курсу."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -831,6 +850,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Курс фінської безкоштовний. Пробні варіанти входять у Premium, 8,99 € на місяць або 69,99 € на рік.</p>
           </div>
           <div class="demo" role="group" aria-label="З пробного варіанта № 1, середній рівень, читання">
@@ -976,6 +999,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Почати навчання безкоштовно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Завантажити в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-uk.png" alt="Завантажити з Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

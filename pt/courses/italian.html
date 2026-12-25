@@ -293,6 +293,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -629,14 +646,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -786,6 +804,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Curso de italiano para falantes de português, A1 a C1","description":"Curso grátis de italiano explicado em português do Brasil, do A1 ao C1 em 40 módulos focados no que é diferente do português. Simulados CILS, CELI e PLIDA.","url":"https://glossa.study/pt/courses/italian","teaches":"Italiano","inLanguage":"pt-BR","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O curso de italiano é grátis mesmo?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os 40 módulos do A1 ao C1, a referência gramatical, a prática de palavras, as armadilhas comuns e o teste de nivelamento são grátis, sem limite de lições. O Premium acrescenta os simulados do CILS, do CELI e do PLIDA, as expressões idiomáticas e os outros extras da tabela."}},{"@type":"Question","name":"Já entendo bastante italiano. Preciso começar do zero?","acceptedAnswer":{"@type":"Answer","text":"Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar. Entender bem não é o mesmo que falar sem os hábitos do português, então os módulos de falsos amigos e de erros típicos valem a pena mesmo para quem lê com facilidade."}},{"@type":"Question","name":"Até que nível o curso vai?","acceptedAnswer":{"@type":"Answer","text":"Até o C1. A última fase trata dos conectores e da concessão, das expressões idiomáticas, do italiano das regiões, do registro e da escrita, e da tradução do português para o italiano."}},{"@type":"Question","name":"Como o curso ensina o auxiliar essere e os pronomes ne e ci?","acceptedAnswer":{"@type":"Answer","text":"Com módulos próprios. O português usa sempre “ter”, e o italiano usa essere com os verbos de movimento e de mudança e com os reflexivos, com o particípio concordando com o sujeito: Sono andata a Roma. Ne e ci não existem em português e vêm na quinta fase, e os pronomes combinados, como glielo, na sexta."}},{"@type":"Question","name":"Que italiano eu aprendo?","acceptedAnswer":{"@type":"Answer","text":"O italiano padrão, com áudio em voz italiana. Um módulo da última fase trata do italiano das regiões."}},{"@type":"Question","name":"O curso serve para o B1 da cidadania italiana?","acceptedAnswer":{"@type":"Answer","text":"O curso vai além do B1, e o Premium tem dois simulados para cada nível do CILS, do CELI e do PLIDA, incluindo os B1. Eles não incluem a prova oral nem dão uma nota, então são prática, não uma previsão do seu resultado. O CILS B1 dos simulados é o exame padrão, não a versão B1 cittadinanza. Qual certificado vale para um pedido de cidadania decidem as autoridades italianas; confira antes de se inscrever."}},{"@type":"Question","name":"O Glossa tem vínculo com Siena, Perugia ou a Dante Alighieri?","acceptedAnswer":{"@type":"Answer","text":"Não. Os simulados seguem as descrições que as instituições publicam, com conteúdo próprio do Glossa."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -833,6 +852,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">O curso inteiro é grátis: os 40 módulos, a referência gramatical, a prática de palavras e o teste de nivelamento. Os simulados do CILS, do CELI e do PLIDA, as expressões idiomáticas e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.</p>
           </div>
           <div class="demo" role="group" aria-label="O curso: oito fases, 40 módulos">
@@ -989,6 +1012,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

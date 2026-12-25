@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Curso de japonês para falantes de português, do hiragana ao JLPT N1","description":"Curso grátis de japonês explicado em português do Brasil, do hiragana ao avançado: 80 módulos que seguem a gramática do JLPT N5 ao N1, com cerca de 1.000 kanji.","url":"https://glossa.study/pt/courses/japanese","teaches":"Japonês","inLanguage":"pt-BR","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Preciso saber hiragana antes de começar?","acceptedAnswer":{"@type":"Answer","text":"Não. A primeira fase começa pelo hiragana, depois vêm o katakana e a digitação em kana no celular ou no computador, antes de qualquer kanji. O romaji só aparece como apoio nessa primeira fase."}},{"@type":"Question","name":"Quantos kanji o curso ensina?","acceptedAnswer":{"@type":"Answer","text":"Cerca de 1.000, passo a passo a partir da segunda fase, com furigana que você pode esconder. As antigas especificações do JLPT previam cerca de 2.000 kanji no nível que o N1 substituiu, então aprender o restante, sobretudo para a leitura, faz parte da preparação para o N1."}},{"@type":"Question","name":"O curso prepara para o JLPT?","acceptedAnswer":{"@type":"Answer","text":"As fases seguem a gramática do N5 ao N1, e o Premium tem dois simulados cronometrados para cada nível. Eles mostram a proporção de pontos que você fez, não uma nota do JLPT, e nenhum curso pode prometer aprovação."}},{"@type":"Question","name":"O curso de japonês é grátis mesmo?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os 80 módulos, a referência gramatical, a prática de palavras, o teste de nivelamento e 5 perguntas por dia à IA são grátis. Os simulados do JLPT, as especializações, as histórias, a prática de conversação e os outros extras fazem parte do Premium."}},{"@type":"Question","name":"Posso praticar a fala?","acceptedAnswer":{"@type":"Answer","text":"Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 38 situações e praticar a pronúncia com frases que você digita."}},{"@type":"Question","name":"Já sei um pouco de japonês. Preciso começar do zero?","acceptedAnswer":{"@type":"Answer","text":"Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">O curso inteiro, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. As especializações, os simulados do JLPT, a prática de conversação e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.</p>
           </div>
           <div class="demo" role="group" aria-label="O curso: oito fases, 80 módulos">
@@ -1010,6 +1033,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Comece a aprender grátis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-pt.svg" alt="Baixar na App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-pt.png" alt="Disponível no Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

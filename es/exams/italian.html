@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Glossa es un curso oficial de preparación para el CILS, el CELI o el PLIDA?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa no tiene relación con la Università per Stranieri di Siena, la Università per Stranieri di Perugia ni la Società Dante Alighieri. Los exámenes de práctica siguen sus descripciones publicadas, con contenido original."}},{"@type":"Question","name":"¿Qué examen necesito para la ciudadanía italiana?","acceptedAnswer":{"@type":"Answer","text":"La Società Dante Alighieri afirma que el Estado italiano reconoce el PLIDA B1 para las solicitudes de ciudadanía, y el CILS tiene una versión de su B1 para la ciudadanía. Las autoridades italianas que tramitan tu solicitud deciden qué certificados aceptan y fijan las demás condiciones."}},{"@type":"Question","name":"¿CILS, CELI o PLIDA: cuál me conviene?","acceptedAnswer":{"@type":"Answer","text":"Depende de para qué necesitas el certificado y de dónde puedes presentarlo. Su estructura es distinta: el CILS tiene una prueba propia de estructuras de la lengua y exige aprobar cada prueba, el CELI suma las pruebas escritas y califica de la A a la E, y el PLIDA pide 18 de 30 en cada una de sus cuatro pruebas."}},{"@type":"Question","name":"¿Qué es gratis?","acceptedAnswer":{"@type":"Answer","text":"El curso completo de italiano del A1 al C1, la gramática de referencia y la práctica de vocabulario son gratuitos. Los exámenes de práctica y los demás extras forman parte de Premium."}},{"@type":"Question","name":"¿Están las instrucciones en español?","acceptedAnswer":{"@type":"Answer","text":"Sí. Las instrucciones y los títulos de los exámenes de práctica están en español; los textos, las grabaciones y las preguntas están en italiano, como en el examen real."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">El curso de italiano es gratuito. Los exámenes de práctica forman parte de Premium, por 8,99 € al mes o 69,99 € al año.</p>
           </div>
           <div class="demo" role="group" aria-label="Del examen de práctica 1 del PLIDA B1, comprensión lectora">
@@ -983,6 +1006,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Empieza gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-es.png" alt="Disponible en Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

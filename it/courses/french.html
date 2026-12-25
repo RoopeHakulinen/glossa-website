@@ -296,6 +296,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -632,14 +649,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -789,6 +807,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Corso di francese per italiani, dall’A1 al C1","description":"Corso gratuito di francese spiegato in italiano, dall’A1 al C1 in 40 moduli, centrato su ciò che cambia rispetto all’italiano: vocali nasali, falsi amici.","url":"https://glossa.study/it/courses/french","teaches":"Francese","inLanguage":"it","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Il corso di francese è davvero gratuito?","acceptedAnswer":{"@type":"Answer","text":"Sì. I 40 moduli dall’A1 al C1, la grammatica di riferimento, il ripasso delle parole, il test di posizionamento e le unità sugli errori tipici sono gratuiti, senza limiti di lezioni. Premium aggiunge gli extra della tabella."}},{"@type":"Question","name":"Quale francese insegna?","acceptedAnswer":{"@type":"Answer","text":"Il francese standard di Francia. Gli usi del Belgio, della Svizzera, del Québec e dell’Africa compaiono nelle note dove sono diversi e in un modulo dell’ultima fase."}},{"@type":"Question","name":"Capisco già abbastanza francese scritto. Devo cominciare da zero?","acceptedAnswer":{"@type":"Answer","text":"No. Il test di posizionamento ti indica da quale fase cominciare."}},{"@type":"Question","name":"Fin dove arriva?","acceptedAnswer":{"@type":"Answer","text":"Fino al C1: l’ultima fase tratta i connettivi, la concessione e l’enfasi, le espressioni idiomatiche, il passé simple e il francese fuori dalla Francia, il registro e la scrittura, e la traduzione dall’italiano."}},{"@type":"Question","name":"Serve per preparare il DELF o il TCF?","acceptedAnswer":{"@type":"Answer","text":"Il corso copre la grammatica e il lessico dall’A1 al C1, e Premium aggiunge simulazioni a tempo per il DELF dall’A1 al B2, il DALF C1 e C2, il TCF e il TCF IRN. Non includono la prova orale e non danno un voto né un livello, quindi sono un allenamento, non una previsione del tuo risultato."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -839,6 +858,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Il corso completo, la grammatica di riferimento, il ripasso delle parole e il test di posizionamento sono gratuiti. Le simulazioni d’esame DELF, DALF e TCF e gli altri extra fanno parte di Premium, 8,99 € al mese o 69,99 € all’anno.</p>
           </div>
           <div class="demo" role="group" aria-label="Il corso: 8 fasi, 40 moduli">
@@ -998,6 +1021,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Inizia gratis<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-it.png" alt="Disponibile su Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

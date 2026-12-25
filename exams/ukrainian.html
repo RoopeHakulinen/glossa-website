@@ -290,6 +290,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -626,14 +643,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -783,6 +801,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Glossa connected with the Commission or with telc?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa is not connected with the National Commission on State Language Standards or with telc gGmbH. The papers follow their published exam descriptions, with original content."}},{"@type":"Question","name":"Which exam is the one for citizenship?","acceptedAnswer":{"@type":"Answer","text":"The state language exam for citizenship at level B1, run by the National Commission on State Language Standards, with 70% overall to pass. The Ukrainian authorities that decide on citizenship set the other conditions."}},{"@type":"Question","name":"Can I take the citizenship exam online?","acceptedAnswer":{"@type":"Answer","text":"No. It is taken on a computer at exam centres marked for citizenship in Kyiv, Lviv and Kharkiv. telc Ukrainian B2 Online, by contrast, is taken only online."}},{"@type":"Question","name":"What is free?","acceptedAnswer":{"@type":"Answer","text":"The whole Ukrainian course from the alphabet to C1, the grammar reference and word practice are free. The practice papers, conversation practice, stories and the other extras are part of Premium."}},{"@type":"Question","name":"I speak Russian. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ukrainian for Russian speakers has the same papers, with the instructions and explanations in Russian."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -827,6 +846,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The Ukrainian course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available <a href="/ru/exams/ukrainian">for Russian speakers</a>.</p>
           </div>
           <div class="demo" role="group" aria-label="From citizenship practice paper 1, reading">
@@ -1017,6 +1040,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

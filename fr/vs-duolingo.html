@@ -294,6 +294,23 @@
         width: 18px;
         height: 18px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .cta-row {
         display: flex;
         flex-wrap: wrap;
@@ -636,14 +653,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -680,6 +698,7 @@
       }
     </style>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -734,6 +753,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Suédois, russe, espagnol, français, allemand, italien, portugais du Brésil, finnois, japonais, ukrainien, néerlandais, polonais, arabe, chinois, géorgien, turc, coréen, grec, hindi, danois, norvégien, indonésien et swahili pour anglophones, anglais enseigné en anglais, anglais, finnois, français, allemand, polonais, espagnol, suédois, turc et ukrainien pour russophones, anglais, espagnol, français, néerlandais et italien pour germanophones, anglais, espagnol, suédois, allemand et français pour finnophones, anglais, espagnol, japonais, allemand, italien et français pour lusophones du Brésil, anglais, espagnol, français, allemand et portugais du Brésil pour italophones, anglais, italien, portugais du Brésil, français, allemand, coréen et japonais pour hispanophones, anglais, espagnol, italien, allemand et portugais du Brésil pour francophones, anglais, finnois, français, allemand, polonais, espagnol et suédois pour ukrainophones, danois et norvégien pour suédophones, danois et suédois pour norvégophones, norvégien et suédois pour danophones, anglais, japonais et coréen pour locuteurs de l’indonésien, anglais, japonais, coréen, allemand et chinois pour locuteurs du vietnamien, anglais et allemand pour locuteurs du turc, anglais, coréen et chinois pour locuteurs du japonais, anglais, japonais et chinois pour locuteurs du coréen, anglais, japonais et coréen pour locuteurs du chinois, anglais pour locuteurs du hindi, et anglais, allemand, français et turc pour arabophones. Gratuit.</p>
           </div>
 
@@ -864,6 +887,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Commencer gratuitement<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+            <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="120" height="40" /></a>
+            <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-fr.png" alt="Disponible sur Google Play" width="155" height="60" /></a>
+          </p>
         </div>
       </section>
     </main>

@@ -293,6 +293,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -629,14 +646,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -786,6 +804,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Italienisch lernen von A1 bis C1, auf Deutsch erklärt","description":"Italienisch für Deutschsprachige: 44 Module von A1 bis C1, auf Deutsch erklärt, mit Blick auf das, was anders ist. Mit falschen Freunden und CILS-, CELI- und PLIDA-Übungen.","url":"https://glossa.study/de/courses/italian","teaches":"Italienisch","inLanguage":"de","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist der Kurs wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Alle 44 Module von A1 bis C1, die Grammatikübersicht, das Wortschatztraining, der Einstufungstest, die Stolperfallen-Sets und 5 Fragen am Tag an den KI-Tutor (KI fragen) sind kostenlos, ohne Grenze bei den Lektionen. Premium ergänzt die Extras aus der Tabelle."}},{"@type":"Question","name":"Welches Italienisch lerne ich?","acceptedAnswer":{"@type":"Answer","text":"Das Standarditalienisch Italiens. Ein Modul der letzten Stufe behandelt das Italienisch der Regionen."}},{"@type":"Question","name":"Ich verstehe schon einiges. Muss ich von vorn anfangen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Der Einstufungstest zeigt dir, mit welcher Stufe du beginnst."}},{"@type":"Question","name":"Wie weit geht der Kurs?","acceptedAnswer":{"@type":"Answer","text":"Bis C1: Die letzte Stufe behandelt Konnektoren und Einräumung, Redewendungen, das Italienisch der Regionen, Register und Schreiben und das Übersetzen aus dem Deutschen."}},{"@type":"Question","name":"Hilft der Kurs beim CILS, CELI oder PLIDA?","acceptedAnswer":{"@type":"Answer","text":"Der Kurs lehrt Grammatik und Wortschatz von A1 bis C1, und Premium enthält Übungsprüfungen mit Zeitlimit für alle Stufen von CILS, CELI und PLIDA. Sie haben keine mündliche Prüfung und geben keine Note, sind also Übung, keine Vorhersage deines Ergebnisses. Welches Zertifikat für einen Antrag gilt, entscheiden die italienischen Behörden, die ihn bearbeiten."}},{"@type":"Question","name":"Gibt es Fachwortschatz, etwa für Medizin oder Recht?","acceptedAnswer":{"@type":"Answer","text":"In diesem Kurs nicht. Der Kurs Italienisch für Englischsprachige hat 13 Fachkurse, falls du gut genug Englisch sprichst: Italian for English speakers."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -833,6 +852,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Kostenlos loslegen<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-de.png" alt="Jetzt bei Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Der ganze Kurs ist kostenlos, mit Grammatikübersicht, Wortschatztraining und Einstufungstest. Die Übungsprüfungen für CILS, CELI und PLIDA, Redewendungen und die anderen Extras gehören zu Premium, 8,99 € im Monat oder 69,99 € im Jahr.</p>
           </div>
           <div class="demo" role="group" aria-label="Der Kurs, Stufe für Stufe">
@@ -998,6 +1021,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Kostenlos loslegen<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-de.png" alt="Jetzt bei Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

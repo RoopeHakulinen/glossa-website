@@ -288,6 +288,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -624,14 +641,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -781,6 +799,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Glossa connected with Cambridge, IELTS or ETS?","acceptedAnswer":{"@type":"Answer","text":"No. Glossa is not connected with Cambridge University Press &amp; Assessment, the British Council, IDP or ETS. The papers follow their published test descriptions, with original content."}},{"@type":"Question","name":"Which exam should I take?","acceptedAnswer":{"@type":"Answer","text":"Whoever asks you for a certificate decides which exams and scores they accept, so check with them first. IELTS Academic is for university study and professional registration, IELTS General Training for work, training and migration, and the TOEFL iBT is asked for by universities in the United States and many other countries. Cambridge exams certify one level each, from B1 to C2."}},{"@type":"Question","name":"I need IELTS for a visa or residence permit. Does this help?","acceptedAnswer":{"@type":"Answer","text":"The papers practise the IELTS task formats, but they do not predict a band. The immigration authority of the country decides which tests and bands it accepts and sets the other conditions, so check its requirements before you book."}},{"@type":"Question","name":"What is free?","acceptedAnswer":{"@type":"Answer","text":"The whole English course from A1 to C1, the grammar reference, word practice, the traps and the placement test are free, with 5 Ask AI questions a day. The exam papers, conversations, stories, specializations and the other extras are part of Premium."}},{"@type":"Question","name":"Can I study with explanations in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. The same course, with the same exam papers, is available with explanations in Russian, Ukrainian, Finnish, German, Spanish, Portuguese, Italian, French, Indonesian, Vietnamese, Turkish, Japanese, Korean, Chinese, Hindi and Arabic, with translation exercises both ways."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -819,6 +838,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The English course is free. The practice papers are part of Premium, €8.99 a month or €69.99 a year. Also available with explanations in Russian, Ukrainian, Finnish, German, Spanish, Portuguese, Italian, French, Indonesian, Vietnamese, Turkish, Japanese, Korean, Chinese, Hindi and Arabic.</p>
           </div>
           <div class="demo" role="group" aria-label="From B2 First, practice paper 1, reading part 5">
@@ -999,6 +1022,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

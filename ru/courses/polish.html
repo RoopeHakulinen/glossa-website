@@ -291,6 +291,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -627,14 +644,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -784,6 +802,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Польский язык для русскоговорящих, A1–C1","description":"Курс польского от A1 до C1 с объяснениями на русском: 40 модулей о том, чем польский отличается от русского, ложные друзья переводчика и пробные экзамены B1 и B2.","url":"https://glossa.study/ru/courses/polish","teaches":"Польский","inLanguage":"ru","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Курс действительно бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Все 40 модулей, грамматический справочник, тренировка слов и тест на уровень бесплатны, вместе с 5 вопросами к ИИ в день. Premium добавляет пробные экзамены, фразеологизмы и другое, что перечислено выше."}},{"@type":"Question","name":"Почему в курсе 40 модулей, а не 76, как в курсе для англоговорящих?","acceptedAnswer":{"@type":"Answer","text":"Потому что русскоговорящему не нужно объяснять с нуля падежи, вид глагола или глаголы движения. Курс так же ведёт до C1, но сосредоточен на том, чем польский отличается от русского."}},{"@type":"Question","name":"Я уже немного знаю польский. Нужно начинать сначала?","acceptedAnswer":{"@type":"Answer","text":"Нет. Тест на уровень определит, с какой ступени начать."}},{"@type":"Question","name":"Подготовит ли курс к экзамену B1 для гражданства?","acceptedAnswer":{"@type":"Answer","text":"Курс учит польскому до C1, а Premium добавляет пробные экзамены B1 и B2 с таймером. В них нет устной части, а аудирование, чтение и грамматика короче, чем на настоящем экзамене. Подробности — на странице экзамена."}},{"@type":"Question","name":"Есть ли в Glossa другие курсы для русскоговорящих?","acceptedAnswer":{"@type":"Answer","text":"Да: английский, испанский, немецкий, украинский, финский, французский и шведский от A1 до C1, все с объяснениями на русском."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -829,6 +848,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Весь курс бесплатный: 40 модулей, грамматический справочник, тренировка слов и тест на уровень. Пробные экзамены и фразеологизмы входят в Premium, 8,99 € в месяц или 69,99 € в год.</p>
           </div>
           <div class="demo" role="group" aria-label="Курс: восемь ступеней, 40 модулей">
@@ -972,6 +995,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Начать бесплатно<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-ru.png" alt="Доступно в Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

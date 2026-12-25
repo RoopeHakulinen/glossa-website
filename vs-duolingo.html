@@ -294,6 +294,23 @@
         width: 18px;
         height: 18px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .cta-row {
         display: flex;
         flex-wrap: wrap;
@@ -636,14 +653,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -680,6 +698,7 @@
       }
     </style>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -734,6 +753,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">Swedish, Russian, Spanish, French, German, Italian, Brazilian Portuguese, Finnish, Japanese, Ukrainian, Dutch, Polish, Arabic, Chinese, Georgian, Turkish, Korean, Greek, Hindi, Danish, Norwegian, Indonesian and Swahili for English speakers, English taught in English, English, Finnish, French, German, Polish, Spanish, Swedish, Turkish and Ukrainian for Russian speakers, English, Spanish, French, Dutch and Italian for German speakers, English, Spanish, Swedish, German and French for Finnish speakers, English, Spanish, Japanese, German, Italian and French for Brazilian Portuguese speakers, English, Spanish, French, German and Brazilian Portuguese for Italian speakers, English, Italian, Brazilian Portuguese, French, German, Korean and Japanese for Spanish speakers, English, Spanish, Italian, German and Brazilian Portuguese for French speakers, English, Finnish, French, German, Polish, Spanish and Swedish for Ukrainian speakers, Danish and Norwegian for Swedish speakers, Danish and Swedish for Norwegian speakers, Norwegian and Swedish for Danish speakers, English, Japanese and Korean for Indonesian speakers, English, Japanese, Korean, German and Chinese for Vietnamese speakers, English and German for Turkish speakers, English, Korean and Chinese for Japanese speakers, English, Japanese and Chinese for Korean speakers, English, Japanese and Korean for Chinese speakers, English for Hindi speakers, and English, German, French and Turkish for Arabic speakers. Free.</p>
           </div>
 
@@ -864,6 +887,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+            <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+            <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+          </p>
         </div>
       </section>
     </main>

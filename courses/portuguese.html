@@ -292,6 +292,23 @@
         align-items: center;
         gap: 12px 20px;
       }
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 16px;
+        margin: 16px 0 0;
+      }
+      .stores img {
+        display: block;
+        height: 40px;
+        width: auto;
+      }
+      /* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+      .stores .google-play img {
+        height: 60px;
+        margin: -10px;
+      }
       .fineprint {
         margin: 16px 0 0;
         color: var(--muted);
@@ -628,14 +645,15 @@
         max-width: 18em;
         margin-inline: auto;
       }
-      .closing p:not(.eyebrow) {
+      .closing p:not(.eyebrow, .stores) {
         font-family: var(--serif);
         font-size: 1.15rem;
         color: var(--muted);
         margin: 0 auto 28px;
         max-width: 36em;
       }
-      .closing .cta-row {
+      .closing .cta-row,
+      .closing .stores {
         justify-content: center;
       }
 
@@ -785,6 +803,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Brazilian Portuguese course, A1 to C1","description":"A Brazilian Portuguese course for English speakers from first words to C1: 76 modules, grammar explained directly, feedback that says why. Free to use.","url":"https://glossa.study/courses/portuguese","teaches":"Brazilian Portuguese","inLanguage":"en","provider":{"@type":"Organization","name":"Glossa","url":"https://glossa.study/","email":"support@glossa.study"},"isAccessibleForFree":true,"offers":{"@type":"Offer","category":"Free","price":0,"priceCurrency":"EUR"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this Brazilian or European Portuguese?","acceptedAnswer":{"@type":"Answer","text":"Brazilian. The vocabulary, spelling and audio follow Brazilian norms throughout. One Tier 8 module covers how European Portuguese and the regions of Brazil differ."}},{"@type":"Question","name":"Is the course really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 76 modules from A1 to C1, the grammar reference, word practice and the placement test are free. Premium adds specializations, conversation practice, stories, the Celpe-Bras papers and the other extras."}},{"@type":"Question","name":"I already know some Portuguese. Do I have to start at the beginning?","acceptedAnswer":{"@type":"Answer","text":"No. The placement test finds the tier that fits and starts you there."}},{"@type":"Question","name":"Can I practise speaking?","acceptedAnswer":{"@type":"Answer","text":"Yes. The course has speaking exercises with pronunciation feedback. Premium adds conversation practice with an AI character and pronunciation practice on any sentence you type."}},{"@type":"Question","name":"I speak Spanish, Italian or French. Is there a course for me?","acceptedAnswer":{"@type":"Answer","text":"Yes. Brazilian Portuguese for Spanish speakers is a shorter course of 40 modules, explained in Spanish and built around what differs from Spanish. Brazilian Portuguese for Italian speakers and for French speakers are shorter courses of the same kind, explained in Italian or French."}}]}]}</script>
     <script src="/consent.js"></script>
+    <script src="/stores.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZKW55CH"></script>
   </head>
   <body>
@@ -831,6 +850,10 @@
             <div class="cta-row">
               <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
+            <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
             <p class="fineprint">The whole course is free, with the grammar reference, word practice and the placement test. Specializations, conversation practice, stories, the Celpe-Bras papers and the other extras are part of Premium, €8.99 a month or €69.99 a year.</p>
           </div>
           <div class="demo" role="group" aria-label="The course in eight tiers">
@@ -1021,6 +1044,10 @@
           <div class="cta-row">
             <a class="button" href="https://app.glossa.study">Start learning free<svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
           </div>
+          <p class="stores">
+              <a href="https://apps.apple.com/app/id6851159744"><img src="/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40" /></a>
+              <a class="google-play" href="https://play.google.com/store/apps/details?id=study.glossa.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" width="155" height="60" /></a>
+            </p>
         </div>
       </section>
     </main>

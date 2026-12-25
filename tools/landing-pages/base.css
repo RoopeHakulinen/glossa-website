@@ -266,6 +266,23 @@ a:focus-visible {
   align-items: center;
   gap: 12px 20px;
 }
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin: 16px 0 0;
+}
+.stores img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+/* Google's badge carries its own clear space; this lines its visible edge up with Apple's. */
+.stores .google-play img {
+  height: 60px;
+  margin: -10px;
+}
 .fineprint {
   margin: 16px 0 0;
   color: var(--muted);
@@ -602,14 +619,15 @@ h2 {
   max-width: 18em;
   margin-inline: auto;
 }
-.closing p:not(.eyebrow) {
+.closing p:not(.eyebrow, .stores) {
   font-family: var(--serif);
   font-size: 1.15rem;
   color: var(--muted);
   margin: 0 auto 28px;
   max-width: 36em;
 }
-.closing .cta-row {
+.closing .cta-row,
+.closing .stores {
   justify-content: center;
 }
 
