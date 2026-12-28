@@ -45,7 +45,7 @@
         ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
         ["Cursos de especialización", "No", "16 cursos con 144 módulos en total"],
         ["Exámenes de práctica TOPIK I y TOPIK II", "No", "Dos de cada uno, con tiempo"],
-        ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 38 conversaciones con un personaje de IA"],
+        ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 40 conversaciones con un personaje de IA"],
         ["19 textos sobre cómo funciona Corea del Sur, seis series de modismos y refranes", "No", "Incluido"],
         ["Lecciones sobre un tema que tú eliges", "No", "Incluido"],
         ["Práctica de pronunciación con frases que escribes tú, descarga para usar sin conexión", "No", "Incluido"]
@@ -95,7 +95,7 @@
         { "question": "¿Qué coreano enseña?", "answer": "El coreano estándar de Corea del Sur, basado en el habla de Seúl. La fase 8 tiene también un módulo sobre los dialectos y el coreano de Corea del Norte. Las explicaciones están en un español neutro latinoamericano, con la palabra de España al lado cuando es distinta." },
         { "question": "¿Sirve para preparar el TOPIK?", "answer": "Las fases siguen la gramática del TOPIK 1 al 6, y Premium añade dos exámenes de práctica con tiempo para el TOPIK I y otros dos para el TOPIK II. Muestran la proporción de puntos obtenidos, no un nivel del TOPIK, y ningún curso puede prometer un resultado." },
         { "question": "¿El curso de coreano es gratis de verdad?", "answer": "Sí. Los 80 módulos, la gramática de referencia, la práctica de vocabulario, la prueba de nivel y 5 preguntas a la IA al día son gratuitos. Los exámenes TOPIK, las especializaciones, las historias, la práctica de conversación y los demás extras forman parte de Premium." },
-        { "question": "¿Puedo practicar la expresión oral?", "answer": "Los ejercicios de expresión oral del curso revisan tu pronunciación palabra por palabra. Con Premium también puedes mantener conversaciones escritas o habladas con un personaje de IA en 38 situaciones y practicar la pronunciación con frases que escribes tú." }
+        { "question": "¿Puedo practicar la expresión oral?", "answer": "Los ejercicios de expresión oral del curso revisan tu pronunciación palabra por palabra. Con Premium también puedes mantener conversaciones escritas o habladas con un personaje de IA en 40 situaciones y practicar la pronunciación con frases que escribes tú." }
       ]
     }
   ],

@@ -45,7 +45,7 @@
         ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
         ["Cursos de especialização", "—", "16 cursos com 144 módulos no total"],
         ["Simulados do TOPIK I e do TOPIK II", "—", "Dois simulados cronometrados de cada um"],
-        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 38 conversas com um personagem de IA"],
+        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 40 conversas com um personagem de IA"],
         ["19 textos sobre como a Coreia do Sul funciona, seis séries de expressões idiomáticas e provérbios", "—", "Incluídos"],
         ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
         ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
@@ -95,7 +95,7 @@
         { "question": "Que coreano o curso ensina?", "answer": "O coreano padrão da Coreia do Sul, baseado na fala de Seul. A fase 8 também tem um módulo sobre os dialetos e o coreano da Coreia do Norte. As explicações estão em português do Brasil." },
         { "question": "O curso prepara para o TOPIK?", "answer": "As fases seguem a gramática do TOPIK 1 ao 6, e o Premium tem dois simulados cronometrados do TOPIK I e mais dois do TOPIK II. Eles mostram a proporção de pontos que você fez, não um nível do TOPIK, e nenhum curso pode prometer um resultado." },
         { "question": "O curso de coreano é grátis mesmo?", "answer": "Sim. Os 80 módulos, a referência gramatical, a prática de palavras, o teste de nivelamento e 5 perguntas por dia à IA são grátis. Os simulados do TOPIK, as especializações, as histórias, a prática de conversação e os outros extras fazem parte do Premium." },
-        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 38 situações e praticar a pronúncia com frases que você digita." },
+        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 40 situações e praticar a pronúncia com frases que você digita." },
         { "question": "Já sei um pouco de coreano. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar." }
       ]
     }
