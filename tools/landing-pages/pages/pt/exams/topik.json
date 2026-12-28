@@ -1,0 +1,87 @@
+{
+  "title": "Simulados do TOPIK: TOPIK I e TOPIK II · Glossa",
+  "description": "Simulados cronometrados do TOPIK I e do TOPIK II, com um curso de coreano em português por trás: o que cada prova pede, como os níveis são dados e o que fica de fora.",
+  "card": { "title": "TOPIK (coreano)", "text": "Dois simulados cronometrados do TOPIK I e dois do TOPIK II, nos formatos de tarefa da prova em papel." },
+  "eyebrow": "Preparação para exames · Coreano",
+  "heading": "Prepare-se para o <em>TOPIK</em> I e II.",
+  "lead": "Simulados cronometrados das duas provas do exame de proficiência em coreano: compreensão auditiva e leitura no TOPIK I, e compreensão auditiva, escrita e leitura no TOPIK II, nos formatos de tarefa da prova em papel e com conteúdo original. Por trás deles há um curso completo de coreano para falantes de português, do hangul ao nível avançado, para você trabalhar o que os simulados mostrarem que falta.",
+  "fineprint": "O curso de coreano é grátis. Os simulados fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano. Também disponível para falantes de inglês, espanhol, vietnamita, chinês, indonésio e japonês.",
+  "panel": {
+    "label": "Do simulado 1 do TOPIK I, leitura",
+    "lang": "ko",
+    "text": "저는 매일 아침 공원에서 달리기를 해요. 오늘은 비가 와서 집에서 요가를 했어요. 내일 날씨가 좋으면 다시 공원에 갈 거예요.",
+    "question": "<span lang=\"pt-BR\">Qual afirmação está de acordo com o texto?</span>",
+    "options": ["저는 오늘 공원에서 달렸어요.", "저는 매일 요가를 해요.", "오늘은 날씨가 나빴어요.", "내일은 비가 올 거예요."],
+    "note": "A pergunta está em português, e as opções, em coreano."
+  },
+  "sections": [
+    {
+      "type": "table",
+      "eyebrow": "O exame",
+      "heading": "O que as duas provas pedem",
+      "intro": "O TOPIK (<span lang=\"ko\">한국어능력시험</span>) é organizado pelo Instituto Nacional de Educação Internacional (NIIED, <span lang=\"ko\">국립국제교육원</span>) do Ministério da Educação da Coreia do Sul. Desde 2014 ele tem duas provas: o TOPIK I confere o nível 1 ou 2, e o TOPIK II, o nível 3, 4, 5 ou 6. Cada uma é uma prova única para todos os seus níveis, e a pontuação total decide o nível, sem nota mínima em nenhuma seção. Você pode se inscrever em uma delas ou nas duas. O resultado vale por dois anos a partir do dia em que é divulgado.",
+      "columns": ["Prova", "A prova real em papel", "Nos simulados do Glossa"],
+      "rows": [
+        ["TOPIK I", "Compreensão auditiva, 30 questões em 40 minutos, e leitura, 40 questões em 60 minutos, todas de múltipla escolha: 200 pontos. De 80 a 139 é o nível 1, de 140 a 200, o nível 2.", "Completo: as 70 questões na ordem real, com os mesmos 40 e 60 minutos. Escrito para quem concluiu a fase 4."],
+        ["TOPIK II: compreensão auditiva e leitura", "Compreensão auditiva, 50 questões em 60 minutos, e leitura, 50 questões em 70 minutos, de múltipla escolha, 100 pontos cada uma.", "A metade: 25 questões de compreensão auditiva em 30 minutos e 25 de leitura em 35 minutos, com todos os tipos de tarefa na ordem real."],
+        ["TOPIK II: escrita", "Quatro questões em 50 minutos, escritas à mão: duas de completar frases, um parágrafo que descreve dados (200 a 300 caracteres) e uma redação sobre um tema social (600 a 700 caracteres). 100 pontos.", "Completa, questões 51 a 54 em 50 minutos, corrigida por IA. Os simulados do TOPIK II são escritos para quem concluiu a fase 6; as questões mais difíceis pressupõem a fase 8."],
+        ["Níveis do TOPIK II", "Sobre 300: nível 3 a partir de 120, nível 4 a partir de 150, nível 5 a partir de 190, nível 6 a partir de 230. Abaixo de 120 nenhum nível é dado.", "Os simulados mostram a proporção de pontos de cada seção, não um nível."],
+        ["Prova oral", "Uma prova separada, feita só na Coreia.", "Não incluída: o Glossa não consegue avaliar a fala livre. O curso tem exercícios de fala com correção da pronúncia."]
+      ],
+      "note": "Segundo as informações publicadas pelo NIIED e as provas anteriores que ele divulga em topik.go.kr, revisadas em novembro de 2026. O exame pela internet (IBT) tem menos questões e uma escala própria; os simulados do Glossa seguem a prova em papel. Na Coreia, em 2026, o TOPIK I custa 40.000 wones e o TOPIK II, 55.000; fora da Coreia, cada país define o preço. O TOPIK é aplicado no Brasil. O NIIED não dá nenhuma equivalência entre os níveis do TOPIK e o QECR."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Estudos, trabalho e residência",
+      "heading": "Para que servem os resultados do TOPIK",
+      "intro": "Segundo o NIIED, os resultados do TOPIK servem para:",
+      "items": [
+        "<b>o ingresso e a formatura</b> em universidades coreanas,",
+        "<b>trabalhar</b> na Coreia,",
+        "<b>vistos e residência permanente</b>, e",
+        "a <b>bolsa Global Korea Scholarship</b>."
+      ]
+    },
+    {
+      "type": "reasons",
+      "eyebrow": "O que inclui",
+      "heading": "Simulados para praticar e um curso para aprender",
+      "items": [
+        { "title": "Dois simulados por prova", "text": "Quatro simulados cronometrados no total, com textos e gravações originais nos tipos de tarefa das provas anteriores publicadas: respostas e diálogos, avisos e mensagens, ordem das frases, lacunas, ideias principais, manchetes, textos expositivos e literários. As instruções estão em português." },
+        { "title": "Escrita corrigida por IA", "text": "Nos simulados do TOPIK II, uma IA avalia as suas frases, o seu parágrafo sobre dados e a sua redação pelo conteúdo e pela tarefa, pela organização e pelo uso da língua, e diz o que melhorar. É uma estimativa, não a nota de um examinador." },
+        { "title": "Um curso completo por trás", "text": "80 módulos em oito fases que seguem a gramática do TOPIK 1 ao 6, explicados em português, com todos os níveis de fala e os honoríficos ensinados em ordem e o estilo escrito <span lang=\"ko\">한다체</span> das redações do TOPIK II, para que cada ponto fraco tenha um módulo ao qual voltar." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta do curso recebe uma correção com o motivo e um link para a regra gramatical. Cada palavra coreana pode ser tocada para ver o significado, as formas e o áudio." }
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Limites, sem rodeios",
+      "heading": "Em que diferem da prova real",
+      "items": [
+        "<b>Nenhum nível do TOPIK é dado.</b> Na prova real cada questão vale um número diferente de pontos, e os simulados do TOPIK II são abreviados, então um simulado mostra só a proporção de pontos. Ele usa como nota mínima 40%, o corte mais baixo de cada prova, e não pode dizer que nível você alcançaria.",
+        "<b>A compreensão auditiva e a leitura do TOPIK II têm metade das questões</b>, com todos os tipos de tarefa e o tempo reduzido na mesma proporção. Os simulados do TOPIK I são completos.",
+        "<b>A escrita é contada em palavras, não em caracteres.</b> Os 200 a 300 caracteres da questão 53 equivalem aqui a cerca de 50 a 75 palavras, e os 600 a 700 da questão 54, a cerca de 140 a 175. Dentro da escrita, as questões não têm o peso da prova real.",
+        "<b>As imagens e os gráficos são descritos com palavras</b>, e os ingressos, avisos e mensagens da leitura do TOPIK I são dados como texto.",
+        "<b>As perguntas estão em português</b> nos simulados do TOPIK I, com as opções em coreano; a prova real imprime as perguntas em coreano.",
+        "<b>As gravações podem ser repetidas</b>, e os simulados do TOPIK I mostram o texto de cada gravação depois da resposta. No TOPIK II, ouça cada gravação uma vez e depois responda.",
+        "<b>Não há prova oral</b>, e os formatos próprios do exame pela internet não são cobertos."
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "O Glossa é um curso oficial de preparação para o TOPIK?", "answer": "Não. O Glossa não tem vínculo com o NIIED nem com o Ministério da Educação da Coreia do Sul. Os simulados seguem as informações que o NIIED publica e os tipos de tarefa das suas provas anteriores, com conteúdo original. O NIIED publica provas anteriores com o áudio e as respostas em topik.go.kr; consulte-as para conhecer o formato atual." },
+        { "question": "Faço o TOPIK I ou o TOPIK II?", "answer": "O TOPIK I confere os níveis 1 e 2, e o TOPIK II, os níveis 3 a 6. Os simulados do TOPIK I são escritos para quem concluiu a fase 4 do curso, e os do TOPIK II, para quem concluiu a fase 6." },
+        { "question": "Que nível eu preciso para um visto ou uma universidade?", "answer": "Depende do visto, da universidade ou do empregador. As autoridades coreanas que concedem vistos e residência decidem que nível pedem e definem as outras condições, e cada universidade e cada empregador define a sua própria exigência." },
+        { "question": "O que é grátis?", "answer": "O curso de coreano inteiro, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. Os simulados do TOPIK, as especializações, a prática de conversação, as histórias e os outros extras fazem parte do Premium." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo curso e pratique com os simulados.",
+    "text": "Entre com o Google ou a Apple, faça o teste de nivelamento se já sabe um pouco de coreano e abra o primeiro módulo ou os simulados do TOPIK. <a href=\"/pt/courses/korean\">Mais sobre o curso de coreano para falantes de português</a>."
+  },
+  "trademark": "O TOPIK (Test of Proficiency in Korean, <span lang=\"ko\">한국어능력시험</span>) é organizado pelo Instituto Nacional de Educação Internacional do Ministério da Educação da Coreia do Sul. O Glossa não tem vínculo com ele nem é endossado por ele."
+}

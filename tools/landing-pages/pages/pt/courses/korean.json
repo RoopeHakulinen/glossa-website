@@ -1,0 +1,108 @@
+{
+  "title": "Curso de coreano para falantes de português, do hangul ao TOPIK 6 · Glossa",
+  "description": "Curso grátis de coreano explicado em português do Brasil, do hangul ao avançado: 80 módulos que seguem o TOPIK 1 a 6, com os níveis de fala ensinados em ordem.",
+  "card": { "title": "Coreano", "text": "Do hangul ao coreano avançado em 80 módulos que seguem o TOPIK 1 a 6, explicado em português, com 16 especializações e simulados do TOPIK." },
+  "eyebrow": "Curso · Coreano para falantes de português",
+  "heading": "Aprenda <em>coreano</em>, do hangul ao TOPIK 6.",
+  "lead": "Um curso completo de coreano padrão da Coreia do Sul escrito para quem fala português do Brasil, do alfabeto ao nível avançado: 80 módulos em oito fases que seguem a gramática do TOPIK 1 ao 6. As explicações não são traduzidas do inglês: partem do português, do que já ajuda, como o sujeito que se omite ou “você” e “o senhor”, e do que é novo, como o verbo no fim da frase, as partículas e os níveis de fala.",
+  "fineprint": "O curso inteiro, a referência gramatical, a prática de palavras e o teste de nivelamento são grátis. As especializações, os simulados do TOPIK, a prática de conversação e os outros extras fazem parte do Premium, 8,99 € por mês ou 69,99 € por ano.",
+  "panel": {
+    "label": "O curso: oito fases, 80 módulos",
+    "items": [
+      { "title": "Fase 1 · TOPIK 1 · O hangul e os sons", "text": "O alfabeto, os blocos silábicos, o <span lang=\"ko\">받침</span>, as mudanças de som, como digitar hangul no teclado." },
+      { "title": "Fase 2 · TOPIK 1 · O básico do dia a dia", "text": "Os dois sistemas numéricos e os classificadores, os verbos no estilo polido, o passado, os adjetivos." },
+      { "title": "Fase 3 · TOPIK 1–2 · A vida diária", "text": "Pedidos e sugestões, desejos, capacidade e negação, como ligar frases, o futuro, as compras." },
+      { "title": "Fase 4 · TOPIK 2 · Construir frases", "text": "O estilo formal, os honoríficos, a fala informal (<span lang=\"ko\">반말</span>), as orações que modificam o substantivo." },
+      { "title": "Fase 5 · TOPIK 3 · Ganhando fluência", "text": "A nominalização, a conjectura, o discurso indireto, o estilo escrito, as orações temporais." },
+      { "title": "Fase 6 · TOPIK 4 · Nível intermediário", "text": "A voz passiva e o causativo, o retrospectivo <span lang=\"ko\">-더-</span>, a concessão, a hipótese e o arrependimento." },
+      { "title": "Fase 7 · TOPIK 5 · Intermediário superior", "text": "O coreano dos negócios, os conectivos formais, as palavras sino-coreanas, as notícias, o coreano administrativo." },
+      { "title": "Fase 8 · TOPIK 6 · Nível avançado", "text": "A gramática literária, os antigos níveis de fala, os provérbios, o coreano falado, os dialetos, a literatura." }
+    ],
+    "note": "As oito fases são grátis. Além delas, 16 especializações com mais 144 módulos."
+  },
+  "sections": [
+    {
+      "type": "reasons",
+      "eyebrow": "Como ensina",
+      "heading": "O que o curso ensina, e como",
+      "items": [
+        { "title": "Escrito para quem fala português", "text": "As explicações comparam com o português: com <span lang=\"ko\">좋다</span>, o que agrada é o sujeito, ao contrário de “gostar de”; a dupla negação de “não veio ninguém” está em <span lang=\"ko\">아무도 안 왔어요</span>; e o que o português diz com o subjuntivo, o coreano diz com terminações." },
+        { "title": "Primeiro o hangul", "text": "A primeira fase ensina o alfabeto, os blocos silábicos, as consoantes finais (<span lang=\"ko\">받침</span>) e as mudanças de som, e desde o começo você digita com o teclado coreano padrão de dois grupos ou com um teclado de jamo na tela. As notas de pronúncia tratam dos hábitos do Brasil, como o <span lang=\"ko\">ㄹ</span> final, que nunca vira “u” como em “Brasil”, e a vogal que não se acrescenta depois de <span lang=\"ko\">밥</span>." },
+        { "title": "Os níveis de fala em ordem", "text": "Primeiro o estilo polido <span lang=\"ko\">해요체</span>, depois o formal <span lang=\"ko\">합니다체</span>, os honoríficos e a fala informal na fase 4, o estilo escrito <span lang=\"ko\">한다체</span> na fase 5 e as formas antigas e literárias na fase 8, para que você saiba que terminação usar com quem." },
+        { "title": "Correção que diz por quê", "text": "Cada resposta recebe uma correção com o motivo e um link para a regra gramatical. Cada palavra coreana pode ser tocada para ver o significado, as formas, um exemplo e o áudio." },
+        { "title": "Tradução nos dois sentidos e pronúncia", "text": "Você traduz do português para o coreano e do coreano para o português, e os exercícios de fala avaliam a sua pronúncia de frases em coreano, palavra por palavra." },
+        { "title": "Armadilhas comuns", "text": "Doze séries curtas sobre os erros frequentes de quem fala português, como <span lang=\"ko\">은/는</span> ou <span lang=\"ko\">이/가</span>, <span lang=\"ko\">안</span> ou <span lang=\"ko\">못</span>, “ter” e “estar” diante de <span lang=\"ko\">있다</span>, os dois sistemas numéricos, a separação de palavras e o konglish." }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Planos",
+      "heading": "O que é grátis e o que faz parte do Premium",
+      "columns": ["", "Grátis", "Premium"],
+      "rows": [
+        ["O curso", "Os 80 módulos em oito fases, do hangul ao nível avançado", "O mesmo"],
+        ["Referência gramatical, prática de palavras, armadilhas comuns, teste de nivelamento", "Incluídos", "Incluídos"],
+        ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
+        ["Cursos de especialização", "—", "16 cursos com 144 módulos no total"],
+        ["Simulados do TOPIK I e do TOPIK II", "—", "Dois simulados cronometrados de cada um"],
+        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 38 conversas com um personagem de IA"],
+        ["19 textos sobre como a Coreia do Sul funciona, seis séries de expressões idiomáticas e provérbios", "—", "Incluídos"],
+        ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
+        ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
+      ],
+      "note": "O Premium custa 8,99 € por mês ou 69,99 € por ano e pode ser cancelado a qualquer momento; ele continua até o fim do período pago."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Exames",
+      "heading": "Simulados do TOPIK",
+      "intro": "O curso tem simulados cronometrados das duas provas do exame de proficiência em coreano (<span lang=\"ko\">한국어능력시험</span>), com os formatos de tarefa da prova em papel, conteúdo original e as instruções em português. Nenhum cobre a prova oral, que é separada. <a href=\"/pt/exams/topik\">O que os simulados cobrem e em que diferem da prova real</a>.",
+      "items": [
+        "<b>TOPIK I</b>, níveis 1 e 2: dois simulados completos de compreensão auditiva e de leitura, para quem concluiu a fase 4.",
+        "<b>TOPIK II</b>, níveis 3 a 6: dois simulados de compreensão auditiva, escrita e leitura, para quem concluiu a fase 6; as questões mais difíceis pressupõem a fase 8."
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "Especializações",
+      "heading": "16 cursos de coreano profissional",
+      "intro": "Cada curso de especialização tem nove módulos em três etapas, escritas para o nível das fases 4, 6 e 8 do curso principal: Fundamentos, Vocabulário de trabalho e Nível profissional.",
+      "items": [
+        "Política e governo",
+        "Direito e prática jurídica",
+        "Meio ambiente e sustentabilidade",
+        "Negócios e gestão",
+        "Finanças, bancos e economia",
+        "Medicina e saúde",
+        "Software e TI",
+        "Ciência e vida acadêmica",
+        "Engenharia, indústria e energia",
+        "Jornalismo e mídia",
+        "Diplomacia e relações internacionais",
+        "Turismo e hotelaria",
+        "Esporte e fitness",
+        "Transporte e logística",
+        "Comida e culinária",
+        "Morar no exterior"
+      ]
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Perguntas",
+      "heading": "Perguntas frequentes",
+      "items": [
+        { "question": "Preciso saber hangul antes de começar?", "answer": "Não. A primeira fase começa pelas vogais e pelas primeiras consoantes, segue com os blocos silábicos, as consoantes finais e as mudanças de som, e você aprende a digitar hangul no caminho. A romanização só aparece como apoio nessa primeira fase." },
+        { "question": "Que coreano o curso ensina?", "answer": "O coreano padrão da Coreia do Sul, baseado na fala de Seul. A fase 8 também tem um módulo sobre os dialetos e o coreano da Coreia do Norte. As explicações estão em português do Brasil." },
+        { "question": "O curso prepara para o TOPIK?", "answer": "As fases seguem a gramática do TOPIK 1 ao 6, e o Premium tem dois simulados cronometrados do TOPIK I e mais dois do TOPIK II. Eles mostram a proporção de pontos que você fez, não um nível do TOPIK, e nenhum curso pode prometer um resultado." },
+        { "question": "O curso de coreano é grátis mesmo?", "answer": "Sim. Os 80 módulos, a referência gramatical, a prática de palavras, o teste de nivelamento e 5 perguntas por dia à IA são grátis. Os simulados do TOPIK, as especializações, as histórias, a prática de conversação e os outros extras fazem parte do Premium." },
+        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 38 situações e praticar a pronúncia com frases que você digita." },
+        { "question": "Já sei um pouco de coreano. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar." }
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Comece pelo hangul, ou de onde você estiver.",
+    "text": "Entre com o Google ou a Apple, faça o teste de nivelamento se já sabe um pouco de coreano e abra o módulo que ele sugerir."
+  },
+  "trademark": "O TOPIK (Test of Proficiency in Korean, <span lang=\"ko\">한국어능력시험</span>) é organizado pelo Instituto Nacional de Educação Internacional (NIIED) do Ministério da Educação da Coreia do Sul. O Glossa não tem vínculo com ele nem é endossado por ele."
+}
