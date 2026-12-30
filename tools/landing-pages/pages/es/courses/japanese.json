@@ -45,7 +45,7 @@
         ["Preguntar a la IA sobre una palabra, frase o respuesta", "5 preguntas al día", "50 preguntas al día"],
         ["Cursos de especialización", "No", "16 cursos con 144 módulos en total"],
         ["Exámenes de práctica JLPT", "No", "Dos con tiempo en cada uno de los cinco niveles, del N5 al N1"],
-        ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 38 conversaciones con un personaje de IA"],
+        ["Historias y conversación", "No", "12 historias con comentarios de la IA sobre lo que vuelves a contar y 40 conversaciones con un personaje de IA"],
         ["19 textos sobre cómo funciona Japón, seis series de modismos y refranes", "No", "Incluido"],
         ["Lecciones sobre un tema que tú eliges", "No", "Incluido"],
         ["Práctica de pronunciación con frases que escribes tú, descarga para usar sin conexión", "No", "Incluido"]
@@ -99,7 +99,7 @@
         { "question": "¿Qué japonés enseña?", "answer": "El japonés estándar, basado en el habla de Tokio. La fase 8 tiene también módulos sobre el japonés hablado y los dialectos. Las explicaciones están en un español neutro latinoamericano, con la palabra de España al lado cuando es distinta." },
         { "question": "¿Sirve para preparar el JLPT?", "answer": "Las fases siguen la gramática del N5 al N1, y Premium añade dos exámenes de práctica con tiempo en cada nivel. Muestran la proporción de puntos obtenidos, no una puntuación del JLPT, y ningún curso puede prometer un aprobado." },
         { "question": "¿El curso de japonés es gratis de verdad?", "answer": "Sí. Los 80 módulos, la gramática de referencia, la práctica de vocabulario, la prueba de nivel y 5 preguntas a la IA al día son gratuitos. Los exámenes JLPT, las especializaciones, las historias, la práctica de conversación y los demás extras forman parte de Premium." },
-        { "question": "¿Puedo practicar la expresión oral?", "answer": "Los ejercicios de expresión oral del curso revisan tu pronunciación palabra por palabra. Con Premium también puedes mantener conversaciones escritas o habladas con un personaje de IA en 38 situaciones y practicar la pronunciación con frases que escribes tú." }
+        { "question": "¿Puedo practicar la expresión oral?", "answer": "Los ejercicios de expresión oral del curso revisan tu pronunciación palabra por palabra. Con Premium también puedes mantener conversaciones escritas o habladas con un personaje de IA en 40 situaciones y practicar la pronunciación con frases que escribes tú." }
       ]
     }
   ],

@@ -46,7 +46,7 @@
         ["Perguntas à IA sobre uma palavra, frase ou resposta", "5 perguntas por dia", "50 perguntas por dia"],
         ["Cursos de especialização", "—", "16 cursos com 144 módulos no total"],
         ["Simulados do JLPT", "—", "Dois simulados cronometrados para cada um dos cinco níveis, do N5 ao N1"],
-        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 38 conversas com um personagem de IA"],
+        ["Histórias e conversação", "—", "12 histórias com comentários da IA sobre o que você reconta e 40 conversas com um personagem de IA"],
         ["19 textos sobre como o Japão funciona, seis séries de expressões idiomáticas", "—", "Incluídos"],
         ["Aulas sob medida", "—", "Aulas escritas sobre um tema que você escolhe"],
         ["Pronúncia e offline", "—", "Prática de pronúncia com frases que você digita e download dos módulos para estudar sem internet"]
@@ -99,7 +99,7 @@
         { "question": "Quantos kanji o curso ensina?", "answer": "Cerca de 1.000, passo a passo a partir da segunda fase, com furigana que você pode esconder. As antigas especificações do JLPT previam cerca de 2.000 kanji no nível que o N1 substituiu, então aprender o restante, sobretudo para a leitura, faz parte da preparação para o N1." },
         { "question": "O curso prepara para o JLPT?", "answer": "As fases seguem a gramática do N5 ao N1, e o Premium tem dois simulados cronometrados para cada nível. Eles mostram a proporção de pontos que você fez, não uma nota do JLPT, e nenhum curso pode prometer aprovação." },
         { "question": "O curso de japonês é grátis mesmo?", "answer": "Sim. Os 80 módulos, a referência gramatical, a prática de palavras, o teste de nivelamento e 5 perguntas por dia à IA são grátis. Os simulados do JLPT, as especializações, as histórias, a prática de conversação e os outros extras fazem parte do Premium." },
-        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 38 situações e praticar a pronúncia com frases que você digita." },
+        { "question": "Posso praticar a fala?", "answer": "Os exercícios de fala do curso avaliam a sua pronúncia palavra por palavra. Com o Premium, você também pode conversar por escrito ou em voz alta com um personagem de IA em 40 situações e praticar a pronúncia com frases que você digita." },
         { "question": "Já sei um pouco de japonês. Preciso começar do zero?", "answer": "Não. Faça o teste de nivelamento; ele mostra em que fase você pode começar." }
       ]
     }
